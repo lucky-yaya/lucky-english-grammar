@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语动词完全指南 | English Verbs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        secondary: '#3B82F6',
+                        accent: '#60A5FA',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .verb-highlight {
+                color: #2563EB;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #2563EB;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.15);
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-play text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语动词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">动词类型</a>
+                <a href="#tenses" class="text-gray-600 hover:text-primary transition-colors">时态变化</a>
+                <a href="#forms" class="text-gray-600 hover:text-primary transition-colors">动词形式</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语动词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握动词的分类、时态、语态和用法规则</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>动词是句子的核心，用来表示动作、状态或发生的事情</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>动词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是动词？</h4>
+                        <p class="text-gray-600 mb-4">动词(Verb)是英语句子中最重要的词类之一，用来表示<strong>动作、状态、发生或存在</strong>。每个完整的句子通常都需要一个动词，它是句子的核心，说明主语在做什么或处于什么状态。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">动词的基本功能</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示动作：<span class="italic">He <span class="verb-highlight">runs</span> fast.</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示状态：<span class="italic">She <span class="verb-highlight">seems</span> happy.</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示发生：<span class="italic">The accident <span class="verb-highlight">happened</span> yesterday.</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示存在：<span class="italic">There <span class="verb-highlight">are</span> three books on the table.</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">动词的重要性与特点</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-star text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">句子的核心成分</p>
+                                    <p class="text-sm text-gray-600">没有动词，就不能构成完整的句子</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-refresh text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">有时态变化</p>
+                                    <p class="text-sm text-gray-600">通过时态变化表示动作发生的时间</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-exchange text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">有语态变化</p>
+                                    <p class="text-sm text-gray-600">主动语态和被动语态表达不同语气</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-random text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">有人称和数的变化</p>
+                                    <p class="text-sm text-gray-600">在一般现在时中，第三人称单数有特殊形式</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-3">动词与句子结构</h5>
+                            <div class="space-y-2 text-sm">
+                                <p class="font-medium">基本句型：主语 + 动词 (+ 其他成分)</p>
+                                <p class="italic"><span class="text-gray-700">主语</span> <span class="verb-highlight">动词</span> <span class="text-gray-700">宾语</span></p>
+                                <p class="italic">She <span class="verb-highlight">reads</span> books.</p>
+                                <p class="italic">They <span class="verb-highlight">are</span> students.</p>
+                                <p class="italic">He <span class="verb-highlight">plays</span> football.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 动词的类型 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sitemap text-primary mr-3"></i>动词的类型
+            </h3>
+            
+            <p class="text-gray-600 mb-6">英语动词可以根据其功能和特点分为以下几类：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- 实义动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-cogs text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">实义动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示具体的动作或状态</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>有完整的词义，能独立作谓语</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">She <span class="verb-highlight">eats</span> breakfast every morning.</p>
+                        <p class="italic">They <span class="verb-highlight">live</span> in London.</p>
+                    </div>
+                </div>
+                
+                <!-- 系动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-link text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">系动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>连接主语和表语，说明主语的状态</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常见：</span>be, become, seem, look, feel等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He <span class="verb-highlight">is</span> a teacher.</p>
+                        <p class="italic">The flowers <span class="verb-highlight">smell</span> nice.</p>
+                    </div>
+                </div>
+                
+                <!-- 助动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-support text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">助动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>协助构成时态、语态、否定句和疑问句</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常见：</span>be, do, have, will, shall等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">They <span class="verb-highlight">are</span> playing football.</p>
+                        <p class="italic">I <span class="verb-highlight">have</span> finished my homework.</p>
+                    </div>
+                </div>
+                
+                <!-- 情态动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-shield text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">情态动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示能力、许可、推测、义务等</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常见：</span>can, may, must, should, will等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">She <span class="verb-highlight">can</span> speak three languages.</p>
+                        <p class="italic">You <span class="verb-highlight">must</span> obey the rules.</p>
+                    </div>
+                </div>
+                
+                <!-- 及物动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-arrow-right text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">及物动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>需要宾语才能表达完整意思</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>可用于被动语态</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He <span class="verb-highlight">bought</span> a new car.（car是宾语）</p>
+                        <p class="italic">A new car <span class="verb-highlight">was bought</span> by him.</p>
+                    </div>
+                </div>
+                
+                <!-- 不及物动词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-arrow-up text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">不及物动词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>不需要宾语就能表达完整意思</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>一般不用于被动语态</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">The sun <span class="verb-highlight">rises</span> in the east.</p>
+                        <p class="italic">She <span class="verb-highlight">laughed</span> loudly.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">动词类型与特点对照表</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">动词类型</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">主要特点</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">实义动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示具体动作或状态，有完整词义</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She <span class="verb-highlight">sings</span> well.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">系动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">连接主语和表语，说明主语状态</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He <span class="verb-highlight">looks</span> happy.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">助动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">协助构成时态、语态等，无实际意义</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">They <span class="verb-highlight">will</span> come tomorrow.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">情态动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示能力、许可、义务等情态意义</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">You <span class="verb-highlight">should</span> study hard.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">及物动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">需要宾语才能表达完整意思</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I <span class="verb-highlight">love</span> English.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">不及物动词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">不需要宾语就能表达完整意思</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">The bird <span class="verb-highlight">flies</span>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 动词的时态变化 -->
+        <section id="tenses" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-clock-o text-primary mr-3"></i>动词的时态变化
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">基本时态</h4>
+                    <p class="text-gray-600 mb-6">英语动词有16种时态，最常用的有以下8种基本时态：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 一般现在时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示经常性、习惯性的动作或客观事实</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">I <span class="verb-highlight">go</span> to school every day.</p>
+                                <p class="italic">He <span class="verb-highlight">likes</span> playing basketball.</p>
+                                <p class="italic">The earth <span class="verb-highlight">goes</span> around the sun.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 一般过去时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示过去发生的动作或存在的状态</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">She <span class="verb-highlight">went</span> to Beijing last year.</p>
+                                <p class="italic">They <span class="verb-highlight">played</span> football yesterday.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 一般将来时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示将来要发生的动作或存在的状态</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">We <span class="verb-highlight">will go</span> to the park tomorrow.</p>
+                                <p class="italic">She <span class="verb-highlight">is going to visit</span> her grandparents.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 现在进行时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示现在正在进行的动作</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">He <span class="verb-highlight">is reading</span> a book now.</p>
+                                <p class="italic">They <span class="verb-highlight">are playing</span> computer games.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">完成时态与进行时态</h4>
+                    <p class="text-gray-600 mb-6">完成时态强调动作的完成或对现在的影响，进行时态强调动作的持续性：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 现在完成时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示过去发生的动作对现在造成的影响或结果</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">I <span class="verb-highlight">have finished</span> my homework.</p>
+                                <p class="italic">She <span class="verb-highlight">has lived</span> here for 10 years.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 过去完成时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示过去某一时间前已经完成的动作</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">He <span class="verb-highlight">had gone</span> when I arrived.</p>
+                                <p class="italic">They <span class="verb-highlight">had finished</span> the work by 5 o'clock.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 过去进行时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示过去某一时刻正在进行的动作</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">I <span class="verb-highlight">was reading</span> when he came in.</p>
+                                <p class="italic">They <span class="verb-highlight">were playing</span> football at 3 pm yesterday.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 现在完成进行时</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示从过去开始一直持续到现在的动作</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">He <span class="verb-highlight">has been studying</span> English for 2 hours.</p>
+                                <p class="italic">They <span class="verb-highlight">have been waiting</span> here since 8 o'clock.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 动词的形式 -->
+        <section id="forms" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-font text-primary mr-3"></i>动词的形式
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">动词的基本形式</h4>
+                    <p class="text-gray-600 mb-6">英语动词有五种基本形式，掌握这些形式是学习动词变化的基础：</p>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead>
+                                <tr class="bg-light">
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">形式</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">名称</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例词(do)</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例词(go)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-600">1</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600">动词原形</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">do</span></td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">go</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-600">2</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600">第三人称单数</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">does</span></td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">goes</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-600">3</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600">过去式</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">did</span></td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">went</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-600">4</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600">过去分词</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">done</span></td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">gone</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-600">5</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600">现在分词</td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">doing</span></td>
+                                    <td class="px-4 py-3 text-sm text-gray-600"><span class="verb-highlight">going</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-light rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-2">规则动词与不规则动词</h5>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div>
+                                <p class="font-medium mb-1">规则动词</p>
+                                <p class="text-gray-600">过去式和过去分词加-ed</p>
+                                <p class="italic">work → worked → worked</p>
+                                <p class="italic">play → played → played</p>
+                            </div>
+                            <div>
+                                <p class="font-medium mb-1">不规则动词</p>
+                                <p class="text-gray-600">过去式和过去分词有特殊变化</p>
+                                <p class="italic">eat → ate → eaten</p>
+                                <p class="italic">see → saw → seen</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">动词的语态与语气</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 主动语态与被动语态</h5>
+                            <div class="grid grid-cols-2 gap-3 text-sm">
+                                <div>
+                                    <p class="font-medium mb-1">主动语态</p>
+                                    <p class="text-gray-600">主语是动作的执行者</p>
+                                    <p class="italic">She <span class="verb-highlight">wrote</span> the letter.</p>
+                                </div>
+                                <div>
+                                    <p class="font-medium mb-1">被动语态</p>
+                                    <p class="text-gray-600">主语是动作的承受者</p>
+                                    <p class="italic">The letter <span class="verb-highlight">was written</span> by her.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 虚拟语气</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示与事实相反的假设或不可能实现的愿望</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">If I <span class="verb-highlight">were</span> you, I would go.（与现在事实相反）</p>
+                                <p class="italic">I wish I <span class="verb-highlight">had</span> more time.（与现在事实相反）</p>
+                                <p class="italic">If he <span class="verb-highlight">had come</span> yesterday, we would have met.（与过去事实相反）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 非谓语动词</h5>
+                            <p class="text-sm text-gray-600 mb-2">不能作谓语的动词形式，包括不定式、动名词和分词</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">不定式：I want <span class="verb-highlight">to go</span> there.（表目的）</p>
+                                <p class="italic">动名词：She likes <span class="verb-highlight">swimming</span>.（作宾语）</p>
+                                <p class="italic">分词：The <span class="verb-highlight">broken</span> window needs repair.（作定语）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 动词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>动词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (play / plays) tennis every weekend.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：plays</p>
+                        <p class="text-gray-600">解析：主语she是第三人称单数，在一般现在时中，动词要加-s，所以用plays。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">They ______ (go / went) to the cinema yesterday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：went</p>
+                        <p class="text-gray-600">解析：时间状语yesterday表示过去，所以动词要用过去式，go的过去式是went。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (have / has) finished my homework.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：have</p>
+                        <p class="text-gray-600">解析：主语I是第一人称，现在完成时中用have + 过去分词，所以选have。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">He ______ (is reading / reads) a book now.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is reading</p>
+                        <p class="text-gray-600">解析：时间状语now表示现在正在进行的动作，所以用现在进行时is reading。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">We ______ (will go / go) to the park tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will go</p>
+                        <p class="text-gray-600">解析：时间状语tomorrow表示将来，所以用一般将来时will go。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 识别动词类型</h4>
+                        <p class="italic text-gray-700 mb-4">"She seems happy." 句中动词"seems"是：</p>
+                        <p class="italic text-gray-700 mb-4">A. 实义动词 &nbsp;&nbsp; B. 系动词 &nbsp;&nbsp; C. 助动词</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：seems在这里连接主语she和表语happy，说明主语的状态，所以是系动词。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 识别动词类型</h4>
+                        <p class="italic text-gray-700 mb-4">"They can speak English." 句中动词"can"是：</p>
+                        <p class="italic text-gray-700 mb-4">A. 情态动词 &nbsp;&nbsp; B. 助动词 &nbsp;&nbsp; C. 实义动词</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：can在这里表示能力，属于情态动词，用来修饰实义动词speak。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 转换为被动语态</h4>
+                        <p class="italic text-gray-700 mb-4">主动：He wrote the letter. → 被动：______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The letter was written by him.</p>
+                        <p class="text-gray-600">解析：被动语态的结构是"主语(原宾语) + be动词 + 过去分词 + by + 动作执行者"。原句是一般过去时，所以被动句用was written。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">If I ______ (am / were) you, I would accept the offer.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：were</p>
+                        <p class="text-gray-600">解析：这是虚拟语气，表示与现在事实相反的假设，不管主语是什么人称，be动词都用were。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (has been working / worked) here for 5 years.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has been working</p>
+                        <p class="text-gray-600">解析：时间状语for 5 years表示从过去开始一直持续到现在的动作，所以用现在完成进行时has been working。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 填写动词的过去分词</h4>
+                        <p class="italic text-gray-700 mb-4">eat → ate → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：eaten</p>
+                        <p class="text-gray-600">解析：eat是不规则动词，其三种形式分别是：eat(原形)→ate(过去式)→eaten(过去分词)。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 填写动词的现在分词</h4>
+                        <p class="italic text-gray-700 mb-4">run → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：running</p>
+                        <p class="text-gray-600">解析：以重读闭音节结尾且末尾只有一个辅音字母的动词，变现在分词时要双写末尾的辅音字母，再加-ing，所以run的现在分词是running。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">When I ______ (arrive / arrived) at the station, the train had left.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：arrived</p>
+                        <p class="text-gray-600">解析：句中"火车已经离开"发生在"我到达车站"之前，表示过去的过去，主句用过去完成时，从句用一般过去时arrived。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 识别动词类型</h4>
+                        <p class="italic text-gray-700 mb-4">"They are playing football." 句中动词"are"是：</p>
+                        <p class="italic text-gray-700 mb-4">A. 系动词 &nbsp;&nbsp; B. 助动词 &nbsp;&nbsp; C. 情态动词</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：are在这里协助构成现在进行时，没有实际意义，属于助动词。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">I enjoy ______ (swim / swimming) in the river.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：swimming</p>
+                        <p class="text-gray-600">解析：enjoy后面接动名词作宾语，所以用swimming。类似的动词还有like, finish, practice等。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用正确时态）</h4>
+                        <p class="italic text-gray-700 mb-4">他已经学习英语五年了。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He has been studying English for five years.</p>
+                        <p class="text-gray-600">解析：表示从过去开始一直持续到现在的动作，用现在完成进行时has been studying，时间状语用for five years。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（使用正确时态）</h4>
+                        <p class="italic text-gray-700 mb-4">当我看到她时，她正在哭泣。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：When I saw her, she was crying.</p>
+                        <p class="text-gray-600">解析：表示过去某一时刻正在进行的动作，主句用过去进行时was crying，时间状语从句用一般过去时saw。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（使用被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">这本书是鲁迅写的。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This book was written by Lu Xun.</p>
+                        <p class="text-gray-600">解析：表示过去发生的被动动作，用一般过去时的被动语态was written，动作执行者用by引出。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（使用情态动词）</h4>
+                        <p class="italic text-gray-700 mb-4">你应该每天练习说英语。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：You should practice speaking English every day.</p>
+                        <p class="text-gray-600">解析：表示建议或义务用情态动词should，practice后面接动名词speaking作宾语。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（使用虚拟语气）</h4>
+                        <p class="italic text-gray-700 mb-4">如果我有很多钱，我会买一栋大房子。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：If I had a lot of money, I would buy a big house.</p>
+                        <p class="text-gray-600">解析：这是与现在事实相反的虚拟语气，从句用一般过去时had，主句用would + 动词原形buy。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-play text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语动词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握动词的分类、时态、语态和用法规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

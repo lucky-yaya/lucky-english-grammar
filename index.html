@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语语法学习中心 | English Grammar Learning Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .gradient-bg {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-graduation-cap text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-dark">英语语法学习中心</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#basics" class="hover:text-primary transition-colors">基础语法</a>
+                <a href="#sentences" class="hover:text-primary transition-colors">句子结构</a>
+                <a href="#clauses" class="hover:text-primary transition-colors">从句</a>
+                <a href="#parts" class="hover:text-primary transition-colors">词类</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none" id="mobileMenuBtn">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4 space-y-2">
+                <a href="#basics" class="block py-2 hover:text-primary transition-colors">基础语法</a>
+                <a href="#sentences" class="block py-2 hover:text-primary transition-colors">句子结构</a>
+                <a href="#clauses" class="block py-2 hover:text-primary transition-colors">从句</a>
+                <a href="#parts" class="block py-2 hover:text-primary transition-colors">词类</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-purple-600/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4 text-shadow">英语语法学习中心</h2>
+                <p class="text-lg md:text-xl opacity-90 mb-4">系统学习英语语法，从基础到进阶，全面提升语法水平</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-lightbulb-o mr-2"></i>
+                    <span>涵盖句子成分、时态、语态、从句、词类等核心语法知识</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 基础语法部分 -->
+        <section id="basics" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-book mr-3"></i>基础语法
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="1-1_sentence_components.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-puzzle-piece text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">句子成分</h4>
+                    </div>
+                    <p class="text-gray-600">学习主语、谓语、宾语、定语、状语、补语等六大句子成分</p>
+                </a>
+                <a href="1-2_five_basic_sentence_patterns.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-sitemap text-secondary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">基本句型</h4>
+                    </div>
+                    <p class="text-gray-600">掌握英语五大基本句型结构</p>
+                </a>
+                <a href="2_there_be.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-map-marker text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">There be 句型</h4>
+                    </div>
+                    <p class="text-gray-600">学习表示存在、方位的There be句型</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 句子结构部分 -->
+        <section id="sentences" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-file-text-o mr-3"></i>句子结构
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="3_sentence_types.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-list text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">句子种类</h4>
+                    </div>
+                    <p class="text-gray-600">学习陈述句、疑问句、祈使句、感叹句等句子类型</p>
+                </a>
+                <a href="3-2_interrogative_sentences.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-question-circle text-secondary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">疑问句</h4>
+                    </div>
+                    <p class="text-gray-600">深入学习各种疑问句的构成和用法</p>
+                </a>
+                <a href="4_tenses.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-clock-o text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">时态</h4>
+                    </div>
+                    <p class="text-gray-600">掌握16种英语时态的用法和构成</p>
+                </a>
+                <a href="5_passive_voice.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-purple-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-exchange text-purple-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">被动语态</h4>
+                    </div>
+                    <p class="text-gray-600">学习主动语态与被动语态的转换</p>
+                </a>
+                <a href="6_subject-verb_agreement.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-indigo-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-handshake-o text-indigo-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">主谓一致</h4>
+                    </div>
+                    <p class="text-gray-600">掌握主语和谓语动词在人称和数上的一致规则</p>
+                </a>
+                <a href="7_compound_sentences.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-pink-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-link text-pink-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">并列句</h4>
+                    </div>
+                    <p class="text-gray-600">学习并列连词连接的并列句结构</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 从句部分 -->
+        <section id="clauses" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-code-branch mr-3"></i>从句
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="8_Object_clauses.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-cube text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">宾语从句</h4>
+                    </div>
+                    <p class="text-gray-600">学习在句子中充当宾语的从句</p>
+                </a>
+                <a href="9_Relative_clauses.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-tag text-secondary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">定语从句</h4>
+                    </div>
+                    <p class="text-gray-600">掌握修饰名词或代词的定语从句</p>
+                </a>
+                <a href="10_Adverbial_clauses.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-info-circle text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">状语从句</h4>
+                    </div>
+                    <p class="text-gray-600">学习表示时间、地点、原因、条件等状语从句</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 词类部分 -->
+        <section id="parts" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-tags mr-3"></i>词类
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <a href="11_Verbs.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-play-circle text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">动词</h4>
+                    </div>
+                    <p class="text-gray-600">学习动词的分类、时态、语态等用法</p>
+                </a>
+                <a href="12_Nouns.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-bookmark text-secondary text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">名词</h4>
+                    </div>
+                    <p class="text-gray-600">掌握可数名词、不可数名词、专有名词等</p>
+                </a>
+                <a href="13_Articles.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-certificate text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">冠词</h4>
+                    </div>
+                    <p class="text-gray-600">学习定冠词、不定冠词和零冠词的用法</p>
+                </a>
+                <a href="14_Numbers.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-purple-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-sort-numeric-asc text-purple-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">数词</h4>
+                    </div>
+                    <p class="text-gray-600">学习基数词和序数词的用法</p>
+                </a>
+                <a href="15_Pronouns.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-indigo-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-user text-indigo-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">代词</h4>
+                    </div>
+                    <p class="text-gray-600">掌握人称代词、物主代词、指示代词等</p>
+                </a>
+                <a href="16_Indefinite_pronouns.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-pink-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-users text-pink-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">不定代词</h4>
+                    </div>
+                    <p class="text-gray-600">学习some、any、no、every等不定代词</p>
+                </a>
+                <a href="17_Adjectives.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-star text-teal-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">形容词</h4>
+                    </div>
+                    <p class="text-gray-600">学习形容词的用法和比较级、最高级</p>
+                </a>
+                <a href="18_Adverbs.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-cyan-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-adjust text-cyan-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">副词</h4>
+                    </div>
+                    <p class="text-gray-600">掌握副词的分类和用法</p>
+                </a>
+                <a href="19_Prepositions.html" class="bg-white rounded-xl shadow-md p-6 card-hover block">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-500/10 p-3 rounded-lg mr-4">
+                            <i class="fa fa-map-marker text-green-600 text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">介词</h4>
+                    </div>
+                    <p class="text-gray-600">学习表示时间、地点、方式等关系的介词</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 底部统计 -->
+        <div class="bg-white rounded-xl shadow-md p-8 text-center mb-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div>
+                    <div class="text-3xl font-bold text-primary mb-2">21</div>
+                    <div class="text-gray-600">语法专题</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-secondary mb-2">4</div>
+                    <div class="text-gray-600">主要分类</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-accent mb-2">系统</div>
+                    <div class="text-gray-600">学习体系</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-purple-600 mb-2">全面</div>
+                    <div class="text-gray-600">知识覆盖</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400 mb-2">英语语法学习中心</p>
+            <p class="text-sm text-gray-500">© 2025 系统化英语语法学习平台</p>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobileMenuBtn')?.addEventListener('click', function() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // 关闭移动端菜单
+                    document.getElementById('mobileMenu')?.classList.add('hidden');
+                }
+            });
+        });
+
+        // 页面加载动画
+        window.addEventListener('load', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    card.style.transition = 'all 0.5s ease';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 50);
+                }, index * 50);
+            });
+        });
+    </script>
+</body>
+</html>
+

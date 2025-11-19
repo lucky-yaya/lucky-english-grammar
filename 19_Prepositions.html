@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语介词完全指南 | English Prepositions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#34D399',
+                        accent: '#A7F3D0',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .preposition-highlight {
+                color: #10B981;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #10B981;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-map-marker text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语介词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">分类</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法</a>
+                <a href="#phrases" class="text-gray-600 hover:text-primary transition-colors">介词短语</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语介词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握介词的分类、用法与常见搭配</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>介词用来表示名词或代词与句中其他词之间的关系，如时间、地点、方式等</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>介词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是介词？</h4>
+                        <p class="text-gray-600 mb-4">介词(Preposition)是一种用来表示名词或代词与句中其他词之间关系的词类，通常用于说明时间、地点、方向、方式、原因、目的等。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">介词的主要特征</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>不能单独作句子成分，必须和名词或代词等构成介词短语</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>后面通常接名词、代词、动名词作宾语：<span class="italic"><span class="preposition-highlight">in</span> the room</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>有些介词由两个或多个词组成，称为复合介词：<span class="italic"><span class="preposition-highlight">because of</span>, <span class="preposition-highlight">instead of</span></span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>同一个介词常具有多种含义，需根据上下文判断</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">介词的基本功能</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 表示关系</h5>
+                                <p class="text-gray-600 mb-2">介词最主要的功能是表示词与词之间的关系：</p>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li>• 时间关系：<span class="italic">We meet <span class="preposition-highlight">at</span> 3 o'clock.</span></li>
+                                    <li>• 空间关系：<span class="italic">The cat is <span class="preposition-highlight">on</span> the table.</span></li>
+                                    <li>• 因果关系：<span class="italic">He was late <span class="preposition-highlight">because of</span> the rain.</span></li>
+                                    <li>• 方式关系：<span class="italic">She goes to school <span class="preposition-highlight">by</span> bike.</span></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 构成介词短语</h5>
+                                <p class="text-gray-600 mb-2">介词+宾语构成介词短语，在句中可作多种成分：</p>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li>• 作定语：<span class="italic">the book <span class="preposition-highlight">on</span> the desk</span></li>
+                                    <li>• 作状语：<span class="italic">She arrived <span class="preposition-highlight">in</span> Beijing.</span></li>
+                                    <li>• 作表语：<span class="italic">The meeting is <span class="preposition-highlight">at</span> 9 a.m.</span></li>
+                                    <li>• 作宾语补足语：<span class="italic">We consider him <span class="preposition-highlight">as</span> our friend.</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 介词分类 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-th-list text-primary mr-3"></i>介词的分类
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 时间介词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 时间介词 (Prepositions of Time)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示时间的介词，用于说明动作发生的时间点、时间段或时间关系。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常用时间介词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="preposition-highlight">at</span>：用于具体时间点
+                                    <span class="italic">at 8 o'clock, at noon, at night</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">in</span>：用于较长时间段
+                                    <span class="italic">in 2025, in March, in the morning</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">on</span>：用于具体日期或星期
+                                    <span class="italic">on Monday, on March 8th, on my birthday</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">for</span>：表示持续一段时间
+                                    <span class="italic">for three days, for a week</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">since</span>：表示从过去某时到现在
+                                    <span class="italic">since 2010, since last month</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">before</span>, <span class="preposition-highlight">after</span>, <span class="preposition-highlight">during</span>
+                                    <span class="italic">before dinner, after school, during the holiday</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 地点介词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 地点介词 (Prepositions of Place)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示位置或地点的介词，用于说明人或事物所处的位置。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常用地点介词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="preposition-highlight">in</span>：表示在...里面
+                                    <span class="italic">in the room, in the box, in China</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">on</span>：表示在...上面
+                                    <span class="italic">on the table, on the wall, on the street</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">at</span>：表示在...地点
+                                    <span class="italic">at the station, at school, at home</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">under</span>, <span class="preposition-highlight">above</span>, <span class="preposition-highlight">beside</span>
+                                    <span class="italic">under the bed, above the shelf, beside the window</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">between</span>, <span class="preposition-highlight">among</span>
+                                    <span class="italic">between two trees, among the students</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 方向介词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 方向介词 (Prepositions of Direction)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示移动方向的介词，用于说明动作的方向或目的地。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常用方向介词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="preposition-highlight">to</span>：表示到...去
+                                    <span class="italic">go to school, fly to Paris</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">towards</span>：表示朝...方向
+                                    <span class="italic">walk towards the park</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">into</span>：表示进入...里面
+                                    <span class="italic">jump into the water</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">out of</span>：表示从...出来
+                                    <span class="italic">come out of the house</span>
+                                </li>
+                                <li>• <span class="preposition-highlight">up</span>, <span class="preposition-highlight">down</span>, <span class="preposition-highlight">along</span>
+                                    <span class="italic">climb up the hill, walk down the street, go along the road</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 其他类型介词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 其他类型介词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">方式介词 (Prepositions of Manner)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示动作的方式：<span class="preposition-highlight">by</span>, <span class="preposition-highlight">with</span>, <span class="preposition-highlight">in</span></li>
+                                <li class="italic">travel <span class="preposition-highlight">by</span> plane, write <span class="preposition-highlight">with</span> a pen</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">原因介词 (Prepositions of Cause)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示动作的原因：<span class="preposition-highlight">because of</span>, <span class="preposition-highlight">due to</span>, <span class="preposition-highlight">for</span></li>
+                                <li class="italic">late <span class="preposition-highlight">because of</span> the rain, famous <span class="preposition-highlight">for</span> its beauty</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">复合介词 (Compound Prepositions)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 由两个或多个词组成：<span class="preposition-highlight">in front of</span>, <span class="preposition-highlight">instead of</span>, <span class="preposition-highlight">in spite of</span></li>
+                                <li class="italic">a tree <span class="preposition-highlight">in front of</span> the house</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 介词的用法 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>介词的常见用法与搭配
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 时间介词的用法区别 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 时间介词at, in, on的区别</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">at的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于具体的时间点：
+                                    <span class="italic">at 9:30, at noon, at midnight</span>
+                                </li>
+                                <li>• 用于传统节日前：
+                                    <span class="italic">at Christmas, at New Year</span>
+                                </li>
+                                <li>• 用于固定短语中：
+                                    <span class="italic">at the moment, at the same time</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">in的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于较长的时间段（年、月、季节、上午/下午/晚上）：
+                                    <span class="italic">in 2025, in April, in spring, in the morning</span>
+                                </li>
+                                <li>• 用于一段时间之后：
+                                    <span class="italic">in a week, in three days</span>
+                                </li>
+                                <li>• 用于固定短语中：
+                                    <span class="italic">in the past, in the future</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">on的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于具体日期：
+                                    <span class="italic">on May 5th, on my birthday</span>
+                                </li>
+                                <li>• 用于星期几：
+                                    <span class="italic">on Monday, on weekends</span>
+                                </li>
+                                <li>• 用于特定的上午/下午/晚上：
+                                    <span class="italic">on a cold morning, on the evening of June 1st</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 地点介词的用法区别 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 地点介词at, in, on的区别</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">at的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于较小的地点或具体位置：
+                                    <span class="italic">at the bus stop, at the door, at the corner</span>
+                                </li>
+                                <li>• 用于机构名称前（强调该机构的功能）：
+                                    <span class="italic">at school (在上学), at hospital (在看病)</span>
+                                </li>
+                                <li>• 用于事件场合：
+                                    <span class="italic">at the party, at the meeting</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">in的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于较大的地方（国家、城市等）：
+                                    <span class="italic">in China, in Beijing, in Europe</span>
+                                </li>
+                                <li>• 用于封闭空间内部：
+                                    <span class="italic">in the room, in the box, in the car</span>
+                                </li>
+                                <li>• 用于机构名称前（强调在该场所内）：
+                                    <span class="italic">in school (在学校里), in hospital (在医院里)</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">on的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于物体表面：
+                                    <span class="italic">on the table, on the wall, on the floor</span>
+                                </li>
+                                <li>• 用于街道名称：
+                                    <span class="italic">on Main Street, on Park Road</span>
+                                </li>
+                                <li>• 用于交通工具（强调在上面）：
+                                    <span class="italic">on the bus, on the plane, on the ship</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 常见介词搭配 -->
+                <div class="bg-white rounded-xl shadow-md p-6 md:col-span-2">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 常见动词与介词搭配</h4>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与to搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• belong <span class="preposition-highlight">to</span>（属于）</li>
+                                <li>• listen <span class="preposition-highlight">to</span>（听）</li>
+                                <li>• talk <span class="preposition-highlight">to</span>（与...交谈）</li>
+                                <li>• write <span class="preposition-highlight">to</span>（给...写信）</li>
+                                <li>• go <span class="preposition-highlight">to</span>（去）</li>
+                                <li>• come <span class="preposition-highlight">to</span>（来）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与in搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• believe <span class="preposition-highlight">in</span>（相信）</li>
+                                <li>• consist <span class="preposition-highlight">in</span>（在于）</li>
+                                <li>• engage <span class="preposition-highlight">in</span>（从事）</li>
+                                <li>• succeed <span class="preposition-highlight">in</span>（成功）</li>
+                                <li>• participate <span class="preposition-highlight">in</span>（参与）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与with搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• agree <span class="preposition-highlight">with</span>（同意）</li>
+                                <li>• deal <span class="preposition-highlight">with</span>（处理）</li>
+                                <li>• help <span class="preposition-highlight">with</span>（帮助）</li>
+                                <li>• compare <span class="preposition-highlight">with</span>（比较）</li>
+                                <li>• connect <span class="preposition-highlight">with</span>（连接）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与for搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• ask <span class="preposition-highlight">for</span>（请求）</li>
+                                <li>• look <span class="preposition-highlight">for</span>（寻找）</li>
+                                <li>• wait <span class="preposition-highlight">for</span>（等待）</li>
+                                <li>• prepare <span class="preposition-highlight">for</span>（准备）</li>
+                                <li>• pay <span class="preposition-highlight">for</span>（支付）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与of搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• think <span class="preposition-highlight">of</span>（想起）</li>
+                                <li>• approve <span class="preposition-highlight">of</span>（赞成）</li>
+                                <li>• consist <span class="preposition-highlight">of</span>（由...组成）</li>
+                                <li>• hear <span class="preposition-highlight">of</span>（听说）</li>
+                                <li>• accuse <span class="preposition-highlight">of</span>（指控）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-3">与from搭配的动词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• differ <span class="preposition-highlight">from</span>（不同于）</li>
+                                <li>• protect <span class="preposition-highlight">from</span>（保护）</li>
+                                <li>• suffer <span class="preposition-highlight">from</span>（遭受）</li>
+                                <li>• come <span class="preposition-highlight">from</span>（来自）</li>
+                                <li>• learn <span class="preposition-highlight">from</span>（向...学习）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 介词短语 -->
+        <section id="phrases" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-link text-primary mr-3"></i>介词短语
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 介词短语的构成与功能 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 介词短语的构成与功能</h4>
+                    
+                    <p class="text-gray-600 mb-4">介词短语由"介词+宾语"构成，宾语通常是名词、代词、动名词或名词性从句。</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">介词短语的构成</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 介词+名词：<span class="italic"><span class="preposition-highlight">in</span> the morning</span></li>
+                                <li>• 介词+代词：<span class="italic"><span class="preposition-highlight">with</span> me</span></li>
+                                <li>• 介词+动名词：<span class="italic"><span class="preposition-highlight">after</span> finishing homework</span></li>
+                                <li>• 介词+名词性从句：<span class="italic"><span class="preposition-highlight">about</span> what he said</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">介词短语在句中的功能</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 作定语：
+                                    <span class="italic">The book <span class="preposition-highlight">on</span> the desk is mine.</span>
+                                </li>
+                                <li>• 作状语：
+                                    <span class="italic">She works <span class="preposition-highlight">in</span> a hospital.（地点状语）</span>
+                                </li>
+                                <li>• 作表语：
+                                    <span class="italic">The meeting is <span class="preposition-highlight">at</span> 3 p.m.</span>
+                                </li>
+                                <li>• 作宾语补足语：
+                                    <span class="italic">We found him <span class="preposition-highlight">in</span> the garden.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 常见介词短语 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 常见介词短语</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示时间的介词短语</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• <span class="preposition-highlight">in advance</span>（提前）</li>
+                                <li>• <span class="preposition-highlight">on time</span>（准时）</li>
+                                <li>• <span class="preposition-highlight">at first</span>（起初）</li>
+                                <li>• <span class="preposition-highlight">in the end</span>（最后）</li>
+                                <li>• <span class="preposition-highlight">for the time being</span>（暂时）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示地点的介词短语</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• <span class="preposition-highlight">in front of</span>（在...前面）</li>
+                                <li>• <span class="preposition-highlight">at the back of</span>（在...后面）</li>
+                                <li>• <span class="preposition-highlight">on top of</span>（在...顶部）</li>
+                                <li>• <span class="preposition-highlight">in the middle of</span>（在...中间）</li>
+                                <li>• <span class="preposition-highlight">by the side of</span>（在...旁边）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">其他常用介词短语</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• <span class="preposition-highlight">in addition to</span>（除...之外）</li>
+                                <li>• <span class="preposition-highlight">instead of</span>（代替）</li>
+                                <li>• <span class="preposition-highlight">because of</span>（因为）</li>
+                                <li>• <span class="preposition-highlight">in spite of</span>（尽管）</li>
+                                <li>• <span class="preposition-highlight">according to</span>（根据）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 介词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>介词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的时间介词</h4>
+                        <p class="italic text-gray-700 mb-4">We will have a meeting ______ (at / on) 3 o'clock.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：at</p>
+                        <p class="text-gray-600">解析：at用于具体的时间点前，3 o'clock是具体时间点，所以用at。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的时间介词</h4>
+                        <p class="italic text-gray-700 mb-4">She was born ______ (in / on) 1990.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in</p>
+                        <p class="text-gray-600">解析：in用于年份前，1990是年份，所以用in。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的时间介词</h4>
+                        <p class="italic text-gray-700 mb-4">We usually go shopping ______ (in / on) Sundays.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：on</p>
+                        <p class="text-gray-600">解析：on用于星期几前，Sundays是星期日，所以用on。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的地点介词</h4>
+                        <p class="italic text-gray-700 mb-4">The cat is sleeping ______ (in / on) the sofa.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：on</p>
+                        <p class="text-gray-600">解析：on表示在物体表面，猫睡在沙发表面，所以用on。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的地点介词</h4>
+                        <p class="italic text-gray-700 mb-4">There is a book ______ (in / on) the box.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in</p>
+                        <p class="text-gray-600">解析：in表示在物体内部，书在盒子里面，所以用in。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的地点介词</h4>
+                        <p class="italic text-gray-700 mb-4">She works ______ (at / in) a hospital.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in</p>
+                        <p class="text-gray-600">解析：in用于较大的场所或封闭空间，hospital是较大的场所，所以用in。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">He goes to school ______ (by / with) bike every day.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：by</p>
+                        <p class="text-gray-600">解析：by用于表示交通方式，by bike表示"骑自行车"，是固定搭配，所以用by。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">I'm interested ______ (in / on) playing football.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in</p>
+                        <p class="text-gray-600">解析：be interested in是固定搭配，表示"对...感兴趣"，所以用in。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">She is good ______ (at / in) playing the piano.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：at</p>
+                        <p class="text-gray-600">解析：be good at是固定搭配，表示"擅长..."，所以用at。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">He was late ______ (because / because of) the heavy rain.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：because of</p>
+                        <p class="text-gray-600">解析：because后面接从句，because of后面接名词或名词短语，the heavy rain是名词短语，所以用because of。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">There is a bridge ______ (between / among) the two villages.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：between</p>
+                        <p class="text-gray-600">解析：between用于两者之间，among用于三者或三者以上之间，the two villages表示两者，所以用between。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">We have been here ______ (for / since) three days.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：for</p>
+                        <p class="text-gray-600">解析：for用于表示一段时间，since用于表示从过去某时到现在，three days是一段时间，所以用for。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">He has lived here ______ (for / since) 2010.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：since</p>
+                        <p class="text-gray-600">解析：since用于表示从过去某时到现在，2010是过去的一个时间点，所以用since。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">She is looking forward ______ (to / for) meeting you.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：to</p>
+                        <p class="text-gray-600">解析：look forward to是固定搭配，表示"期待..."，其中to是介词，后面接动名词，所以用to。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">The book ______ (of / about) history is very interesting.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：about</p>
+                        <p class="text-gray-600">解析：about表示"关于"，of表示"属于"，本句表示"关于历史的书"，所以用about。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">He is afraid ______ (of / from) snakes.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：of</p>
+                        <p class="text-gray-600">解析：be afraid of是固定搭配，表示"害怕..."，所以用of。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意介词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">他在学校学习英语。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He studies English at school.</p>
+                        <p class="text-gray-600">解析："在学校"表示在学校学习，用at school，是固定搭配，所以正确翻译是He studies English at school。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意介词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">我将在周一上午到达北京。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I will arrive in Beijing on Monday morning.</p>
+                        <p class="text-gray-600">解析："到达大地方"用arrive in，"在周一上午"用on Monday morning，所以正确翻译是I will arrive in Beijing on Monday morning。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (In spite of / Although) the rain, we went out.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：In spite of</p>
+                        <p class="text-gray-600">解析：in spite of是介词短语，后面接名词或名词短语；although是连词，后面接从句。the rain是名词短语，所以用In spite of。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的介词</h4>
+                        <p class="italic text-gray-700 mb-4">She is different ______ (from / than) her sister.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：from</p>
+                        <p class="text-gray-600">解析：be different from是固定搭配，表示"与...不同"，这是英语中的标准用法，所以用from。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-map-marker text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语介词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握介词的分类、用法与常见搭配</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

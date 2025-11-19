@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语There be句型完全指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .example-highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 3px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .rule-box {
+                border-left: 4px solid #3B82F6;
+                padding-left: 1rem;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-map-marker text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-dark">There be句型</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#basics" class="hover:text-primary transition-colors">基础讲解</a>
+                <a href="#details" class="hover:text-primary transition-colors">用法细节</a>
+                <a href="#examples" class="hover:text-primary transition-colors">情景例句</a>
+                <a href="#test" class="hover:text-primary transition-colors">练习题</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部介绍 -->
+        <div class="text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-dark mb-4 text-shadow">There be句型详解</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto text-lg">There be句型是英语中表示"存在"的特殊结构，用于描述某地有某物。本指南将系统讲解其基本用法、时态变化、常见错误及应用场景。</p>
+        </div>
+
+        <!-- 基础讲解部分 -->
+        <section id="basics" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-graduation-cap mr-3"></i>基础概念与结构
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-10">
+                <h4 class="text-xl font-semibold mb-4 text-dark">什么是There be句型？</h4>
+                <p class="mb-6">There be句型是英语中专门用来表示"某地有某物"或"存在某物"的特殊结构，它不同于一般的主谓宾结构，其中there本身没有实际意义，只起到引导作用。</p>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-semibold text-lg mb-3 text-primary">基本结构</h5>
+                        <div class="bg-gray-50 p-4 rounded-lg font-mono text-center text-lg mb-4">
+                            There + be动词 + 主语 + 地点/时间状语
+                        </div>
+                        <p class="text-gray-600 mb-2"><span class="font-medium">说明：</span></p>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                            <li>"There"是引导词，无实际含义</li>
+                            <li>"be动词"是谓语，随主语单复数和时态变化</li>
+                            <li>"主语"是真正的句子核心，表示存在的人或物</li>
+                            <li>"地点/时间状语"说明存在的位置或时间</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-semibold text-lg mb-3 text-primary">与have的区别</h5>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="font-medium">There be：表示"存在"，强调某地有某物</p>
+                                <p class="text-gray-600 italic example"><span class="example-highlight">There is</span> a book <span class="example-highlight">on the desk</span>.</p>
+                            </div>
+                            <div>
+                                <p class="font-medium">have/has：表示"拥有"，强调所属关系</p>
+                                <p class="text-gray-600 italic example">I <span class="example-highlight">have</span> a book.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 核心规则 -->
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-semibold mb-4 text-dark">There be句型的核心规则</h4>
+                
+                <div class="rule-box">
+                    <h5 class="font-medium mb-2">1. 主谓一致原则（就近原则）</h5>
+                    <p class="text-gray-600 mb-2">be动词的形式由最靠近它的主语的单复数决定：</p>
+                    <div class="grid md:grid-cols-2 gap-4 mb-2">
+                        <p class="italic"><span class="example-highlight">There is</span> a cat and two dogs in the yard.</p>
+                        <p class="italic"><span class="example-highlight">There are</span> two dogs and a cat in the yard.</p>
+                    </div>
+                </div>
+                
+                <div class="rule-box">
+                    <h5 class="font-medium mb-2">2. 否定形式</h5>
+                    <p class="text-gray-600 mb-2">在be动词后加not构成否定：</p>
+                    <div class="grid md:grid-cols-2 gap-4 mb-2">
+                        <p class="italic"><span class="example-highlight">There is not</span> a park near here.</p>
+                        <p class="italic"><span class="example-highlight">There are not</span> any students in the classroom.</p>
+                    </div>
+                    <p class="text-gray-600 text-sm">缩写形式：isn't = is not；aren't = are not</p>
+                </div>
+                
+                <div class="rule-box">
+                    <h5 class="font-medium mb-2">3. 疑问形式</h5>
+                    <p class="text-gray-600 mb-2">将be动词提到there之前构成疑问句：</p>
+                    <div class="grid md:grid-cols-2 gap-4 mb-2">
+                        <p class="italic"><span class="example-highlight">Is there</span> a bank in this street?</p>
+                        <p class="italic"><span class="example-highlight">Are there</span> any books on the shelf?</p>
+                    </div>
+                    <p class="text-gray-600 text-sm">肯定回答：Yes, there is/are. 否定回答：No, there isn't/aren't.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 用法细节部分 -->
+        <section id="details" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-cogs mr-3"></i>时态变化与特殊用法
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <!-- 时态变化 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">时态变化</h4>
+                    
+                    <ul class="space-y-4">
+                        <li>
+                            <p class="font-medium">一般现在时：there is/are</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">is</span> a supermarket next to our school.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">一般过去时：there was/were</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">was</span> a big tree in front of the house last year.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">一般将来时：there will be / there is/are going to be</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">will be</span> a meeting tomorrow afternoon.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">现在完成时：there has/have been</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">have been</span> many changes in this city since 2010.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">过去完成时：there had been</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">had been</span> three accidents at this crossroads before last month.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 特殊用法 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">特殊用法</h4>
+                    
+                    <ul class="space-y-4">
+                        <li>
+                            <p class="font-medium">与情态动词连用</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">must be</span> something wrong with the machine.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">与不定代词连用</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">is someone</span> waiting for you at the gate.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">主语后接不定式</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">are many things</span> to do today.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">主语后接分词</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">is a car</span> waiting outside.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium">There be + 主语 + 定语从句</p>
+                            <p class="text-gray-600 italic">There <span class="example-highlight">are some books</span> that might interest you.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 常见错误 -->
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                    <i class="fa fa-exclamation-triangle text-accent mr-2"></i>常见错误与纠正
+                </h4>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="font-medium mb-2">错误1：误用have表示存在</p>
+                        <p class="text-red-500 italic mb-1">There has a library in our school.</p>
+                        <p class="text-green-600 italic">There is a library in our school.</p>
+                    </div>
+                    
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="font-medium mb-2">错误2：违背就近原则</p>
+                        <p class="text-red-500 italic mb-1">There are a pen and two pencils on the desk.</p>
+                        <p class="text-green-600 italic">There is a pen and two pencils on the desk.</p>
+                    </div>
+                    
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="font-medium mb-2">错误3：疑问句结构错误</p>
+                        <p class="text-red-500 italic mb-1">There are any students in the classroom?</p>
+                        <p class="text-green-600 italic">Are there any students in the classroom?</p>
+                    </div>
+                    
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="font-medium mb-2">错误4：否定句中用some</p>
+                        <p class="text-red-500 italic mb-1">There isn't some milk in the bottle.</p>
+                        <p class="text-green-600 italic">There isn't any milk in the bottle.</p>
+                    </div>
+                    
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="font-medium mb-2">错误5：多余的there</p>
+                        <p class="text-red-500 italic mb-1">There is a park there near the river.</p>
+                        <p class="text-green-600 italic">There is a park near the river.</p>
+                    </div>
+                    
+                    <div>
+                        <p class="font-medium mb-2">错误6：时态使用错误</p>
+                        <p class="text-red-500 italic mb-1">There is a football match last night.</p>
+                        <p class="text-green-600 italic">There was a football match last night.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 情景例句部分 -->
+        <section id="examples" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-file-text-o mr-3"></i>情景例句
+            </h3>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 日常生活场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-home text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">日常生活场景</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="italic">There <span class="example-highlight">is</span> a big kitchen in my house.</li>
+                        <li class="italic">There <span class="example-highlight">are</span> three bedrooms upstairs.</li>
+                        <li class="italic">There <span class="example-highlight">isn't</span> any milk in the fridge.</li>
+                        <li class="italic">Are there <span class="example-highlight">any clean plates</span> in the cupboard?</li>
+                        <li class="italic">There <span class="example-highlight">was</span> a strange noise in the night.</li>
+                    </ul>
+                </div>
+                
+                <!-- 学校场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-university text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">学校场景</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="italic">There <span class="example-highlight">are</span> 30 students in our class.</li>
+                        <li class="italic">There <span class="example-highlight">is</span> a new library in our school.</li>
+                        <li class="italic">There <span class="example-highlight">will be</span> a math test tomorrow.</li>
+                        <li class="italic">How many classrooms <span class="example-highlight">are there</span> in this building?</li>
+                        <li class="italic">There <span class="example-highlight">have been</span> many changes since last year.</li>
+                    </ul>
+                </div>
+                
+                <!-- 公共场所场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-building text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">公共场所场景</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="italic">There <span class="example-highlight">is</span> a bank on the corner.</li>
+                        <li class="italic">There <span class="example-highlight">are</span> many people in the park.</li>
+                        <li class="italic">There <span class="example-highlight">was</span> an accident at this intersection yesterday.</li>
+                        <li class="italic">Is there <span class="example-highlight">a restroom</span> in this shopping mall?</li>
+                        <li class="italic">There <span class="example-highlight">will be</span> a concert in the square next week.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 练习题部分 -->
+        <section id="test" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-pencil mr-3"></i>练习题（共15题）
+            </h3>
+            
+            <!-- 1-5题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">1. 用适当的be动词填空</h3>
+                        <p class="italic text-gray-700 mb-4">______ there a post office near here?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Is</p>
+                        <p class="text-gray-600">解析：主语是a post office（单数），且是疑问句，所以用Is开头。</p>
+                    </div>
+                </div>
+
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">2. 用适当的be动词填空</h3>
+                        <p class="italic text-gray-700 mb-4">There ______ two cats and a dog in the garden.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：are</p>
+                        <p class="text-gray-600">解析：根据就近原则，最靠近be动词的主语是two cats（复数），所以用are。</p>
+                    </div>
+                </div>
+
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">3. 将句子改为否定句</h3>
+                        <p class="italic text-gray-700 mb-4">There are some books on the shelf.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are not any books on the shelf.</p>
+                        <p class="text-gray-600">解析：否定句中some要改为any，在are后加not，可缩写为aren't。</p>
+                    </div>
+                </div>
+
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">4. 将句子改为一般疑问句</h3>
+                        <p class="italic text-gray-700 mb-4">There was a meeting yesterday afternoon.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Was there a meeting yesterday afternoon?</p>
+                        <p class="text-gray-600">解析：一般过去时的疑问句将was提到there之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">5. 选择正确的句子</h3>
+                        <p class="italic text-gray-700 mb-2">A. There have a beautiful garden in our school.</p>
+                        <p class="italic text-gray-700 mb-4">B. There is a beautiful garden in our school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：There be句型中不能用have/has表示存在，应该用be动词。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6-10题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">6. 用适当的be动词填空（一般将来时）</h3>
+                        <p class="italic text-gray-700 mb-4">There ______ a party at our house next Saturday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will be / is going to be</p>
+                        <p class="text-gray-600">解析：一般将来时的There be句型可以用"there will be"或"there is going to be"。</p>
+                    </div>
+                </div>
+
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">7. 对划线部分提问</h3>
+                        <p class="italic text-gray-700 mb-4">There are <span class="text-red-500">five people</span> in my family.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How many people are there in your family?</p>
+                        <p class="text-gray-600">解析：对数量提问用how many，后面接一般疑问句结构。</p>
+                    </div>
+                </div>
+
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">8. 用适当的be动词填空（现在完成时）</h3>
+                        <p class="italic text-gray-700 mb-4">There ______ many changes in this town since 2015.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：have been</p>
+                        <p class="text-gray-600">解析：现在完成时中，主语是many changes（复数），所以用have been。</p>
+                    </div>
+                </div>
+
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">9. 完成句子</h3>
+                        <p class="italic text-gray-700 mb-4">______ ______ some water in the bottle.（瓶子里有一些水。）</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There is</p>
+                        <p class="text-gray-600">解析：water是不可数名词，视为单数，所以用there is。</p>
+                    </div>
+                </div>
+
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">10. 改正句子中的错误</h3>
+                        <p class="italic text-gray-700 mb-4">There is two libraries in our school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are two libraries in our school.</p>
+                        <p class="text-gray-600">解析：主语是two libraries（复数），be动词应该用are，而非is。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11-15题 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">11. 用There be句型翻译句子</h3>
+                        <p class="italic text-gray-700 mb-4">昨天这个时候，会议室里有很多人。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There were many people in the meeting room at this time yesterday.</p>
+                        <p class="text-gray-600">解析："昨天这个时候"表示过去的时间，主语是many people（复数），所以用there were。</p>
+                    </div>
+                </div>
+
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">12. 选择正确的回答</h3>
+                        <p class="italic text-gray-700 mb-2">— Are there any restaurants near here?</p>
+                        <p class="italic text-gray-700 mb-4">— ______</p>
+                        <p class="italic text-gray-700 mb-2">A. Yes, there is. B. No, there aren't. C. No, they aren't.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：There be句型的一般疑问句回答仍用there，且原句用are提问，回答也用are。</p>
+                    </div>
+                </div>
+
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">13. 用适当的be动词填空</h3>
+                        <p class="italic text-gray-700 mb-4">There ______ a book, two pens and a notebook on the desk.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is</p>
+                        <p class="text-gray-600">解析：根据就近原则，最靠近be动词的主语是a book（单数），所以用is。</p>
+                    </div>
+                </div>
+
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">14. 用There be句型和所给词造句</h3>
+                        <p class="italic text-gray-700 mb-4">many students / in the playground / now</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are many students in the playground now.</p>
+                        <p class="text-gray-600">解析：主语是many students（复数），时间状语是now（现在），所以用there are。</p>
+                    </div>
+                </div>
+
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover md:col-span-2">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">15. 用There be句型描述你的教室（至少5句）</h3>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-2">参考范文：</p>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                            <li>There are forty desks and chairs in my classroom.</li>
+                            <li>There is a big blackboard at the front of the classroom.</li>
+                            <li>There is a teacher's desk near the blackboard.</li>
+                            <li>There are some beautiful pictures on the walls.</li>
+                            <li>There aren't any windows on the north wall.</li>
+                            <li>Is there a computer in your classroom?（疑问句示例）</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-map-marker text-primary text-xl"></i>
+                        <span class="font-bold">There be句型学习指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">掌握存在句，描述周围世界</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-question-circle"></i> 帮助
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-envelope"></i> 联系我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 解析答案的显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

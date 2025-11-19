@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语被动语态完全指南 | Passive Voice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#EC4899',
+                        accent: '#10B981',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .voice-icon {
+                width: 12px;
+                height: 12px;
+                border-radius: 50%;
+                display: inline-block;
+                margin-right: 6px;
+            }
+            .rule-box {
+                border-left: 4px solid #8B5CF6;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.15);
+            }
+            .highlight {
+                background-color: rgba(139, 92, 246, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .compare-box {
+                position: relative;
+            }
+            .compare-box::after {
+                content: "→";
+                position: absolute;
+                right: -20px;
+                top: 50%;
+                transform: translateY(-50%);
+                color: #8B5CF6;
+                font-weight: bold;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 160px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                .compare-box::after {
+                    content: "↓";
+                    right: 50%;
+                    top: -10px;
+                    transform: translateX(50%);
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-exchange text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语被动语态指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#formation" class="text-gray-600 hover:text-primary transition-colors">构成</a>
+                <a href="#tenses" class="text-gray-600 hover:text-primary transition-colors">时态变化</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语被动语态详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握被动语态的构成、时态变化和实际应用场景</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>被动语态强调动作的承受者而非执行者</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>被动语态概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是被动语态？</h4>
+                        <p class="text-gray-600 mb-4">被动语态(Passive Voice)是英语中两种主要语态之一，与主动语态(Active Voice)相对应。</p>
+                        <p class="text-gray-600 mb-4">在被动语态中，句子的主语是动作的<strong>承受者</strong>（动作的对象），而不是动作的执行者。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">主动语态 vs 被动语态</h5>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">主动语态 (强调动作执行者)</p>
+                                    <p class="italic"><span class="highlight">She</span> <span class="text-secondary">wrote</span> <span class="text-accent">the letter</span>.</p>
+                                    <p class="text-xs text-gray-500 mt-1">主语(执行者) + 谓语 + 宾语(承受者)</p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">被动语态 (强调动作承受者)</p>
+                                    <p class="italic"><span class="text-accent">The letter</span> <span class="text-secondary">was written</span> <span class="highlight">by her</span>.</p>
+                                    <p class="text-xs text-gray-500 mt-1">主语(承受者) + 被动谓语 + by + 执行者</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">被动语态的核心特点</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">强调动作的承受者</p>
+                                    <p class="text-sm text-gray-600">当动作的承受者比执行者更重要或更需要强调时使用</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">执行者不明确或不重要</p>
+                                    <p class="text-sm text-gray-600">当不知道谁是动作的执行者，或执行者对读者来说不重要时使用</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">结构特点</p>
+                                    <p class="text-sm text-gray-600">由"be动词 + 动词过去分词"构成，动作执行者通常由by引出</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">适用于特定文体</p>
+                                    <p class="text-sm text-gray-600">在科技文献、新闻报道、正式通知等文体中使用频繁</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="p-5 bg-light rounded-lg">
+                    <h4 class="font-semibold mb-4 text-gray-800">为什么使用被动语态？</h4>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <div class="text-primary text-center mb-2">
+                                <i class="fa fa-star text-xl"></i>
+                            </div>
+                            <p class="text-sm text-center">强调动作的承受者</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <div class="text-primary text-center mb-2">
+                                <i class="fa fa-question text-xl"></i>
+                            </div>
+                            <p class="text-sm text-center">执行者未知或不重要</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <div class="text-primary text-center mb-2">
+                                <i class="fa fa-balance-scale text-xl"></i>
+                            </div>
+                            <p class="text-sm text-center">保持句子平衡</p>
+                        </div>
+                        <div class="bg-white p-4 rounded shadow-sm">
+                            <div class="text-primary text-center mb-2">
+                                <i class="fa fa-file-text text-xl"></i>
+                            </div>
+                            <p class="text-sm text-center">符合正式文体要求</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 被动语态的构成 -->
+        <section id="formation" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>被动语态的构成
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8 mb-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">基本结构</h4>
+                        <p class="text-gray-600 mb-6">被动语态的基本结构由"be动词 + 动词的过去分词"构成，时态通过be动词的变化来体现。</p>
+                        
+                        <div class="rule-box pl-4 py-1 mb-6">
+                            <p class="text-gray-600 font-mono bg-light p-3 rounded-lg">主语(动作承受者) + be动词(相应时态) + 过去分词 + (by + 动作执行者)</p>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h5 class="font-medium text-gray-700 mb-2">关键组成部分</h5>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start">
+                                        <span class="voice-icon bg-primary mt-1.5"></span>
+                                        <span><strong>be动词</strong>：根据时态、人称和数进行变化</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="voice-icon bg-primary mt-1.5"></span>
+                                        <span><strong>过去分词</strong>：规则动词加-ed，不规则动词有特殊形式</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="voice-icon bg-primary mt-1.5"></span>
+                                        <span><strong>by短语</strong>：引出动作执行者，可省略</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">主动语态变被动语态的步骤</h4>
+                        
+                        <div class="relative pl-6 pb-6 border-l-2 border-primary/30 space-y-6">
+                            <div class="relative">
+                                <div class="absolute -left-8 top-0 w-6 h-6 rounded-full bg-primary text-white text-xs flex items-center justify-center">1</div>
+                                <h5 class="font-medium text-gray-800 mb-1">确定动作承受者</h5>
+                                <p class="text-gray-600 text-sm">将主动句中的宾语(动作承受者)作为被动句的主语</p>
+                            </div>
+                            
+                            <div class="relative">
+                                <div class="absolute -left-8 top-0 w-6 h-6 rounded-full bg-primary text-white text-xs flex items-center justify-center">2</div>
+                                <h5 class="font-medium text-gray-800 mb-1">改变动词形式</h5>
+                                <p class="text-gray-600 text-sm">将主动句的谓语动词改为"be + 过去分词"形式，be动词的时态与主动句保持一致</p>
+                            </div>
+                            
+                            <div class="relative">
+                                <div class="absolute -left-8 top-0 w-6 h-6 rounded-full bg-primary text-white text-xs flex items-center justify-center">3</div>
+                                <h5 class="font-medium text-gray-800 mb-1">处理动作执行者</h5>
+                                <p class="text-gray-600 text-sm">将主动句的主语(动作执行者)用by引出，置于句末；如果不需要强调执行者，可以省略</p>
+                            </div>
+                            
+                            <div class="relative">
+                                <div class="absolute -left-8 top-0 w-6 h-6 rounded-full bg-primary text-white text-xs flex items-center justify-center">4</div>
+                                <h5 class="font-medium text-gray-800 mb-1">保持时态一致</h5>
+                                <p class="text-gray-600 text-sm">被动句中be动词的时态要与主动句中动词的时态保持一致</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 p-3 bg-primary/5 rounded text-sm">
+                            <p class="italic"><i class="fa fa-lightbulb-o text-primary mr-2"></i>提示：只有及物动词才有被动语态，不及物动词(如happen, appear, rise等)没有被动形式。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">主动变被动示例</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">主动语态</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">被动语态</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">They build a house.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">A house is built by them.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">She wrote a letter.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">A letter was written by her.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">He will finish the work.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">The work will be finished by him.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">We are eating dinner.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Dinner is being eaten by us.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">They have completed the project.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">The project has been completed by them.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 不同时态的被动语态 -->
+        <section id="tenses" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-clock-o text-primary mr-3"></i>不同时态的被动语态
+            </h3>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 一般现在时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>一般现在时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">am/is/are + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>This book <span class="highlight">is written</span> by him.</em></li>
+                                <li><em>English <span class="highlight">is spoken</span> all over the world.</em></li>
+                                <li><em>These cars <span class="highlight">are made</span> in Japan.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 一般过去时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>一般过去时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">was/were + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The letter <span class="highlight">was written</span> yesterday.</em></li>
+                                <li><em>The windows <span class="highlight">were broken</span> by the children.</em></li>
+                                <li><em>The meeting <span class="highlight">was held</span> last week.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 一般将来时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>一般将来时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">will be + 过去分词</p>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded mt-1">am/is/are going to be + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The work <span class="highlight">will be finished</span> tomorrow.</em></li>
+                                <li><em>A new hospital <span class="highlight">is going to be built</span> here.</em></li>
+                                <li><em>The problem <span class="highlight">will be solved</span> soon.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 现在进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-spinner mr-2"></i>现在进行时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">am/is/are being + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The house <span class="highlight">is being built</span> now.</em></li>
+                                <li><em>The report <span class="highlight">is being written</span> by her.</em></li>
+                                <li><em>The trees <span class="highlight">are being planted</span> in the park.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 过去进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-spinner mr-2"></i>过去进行时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">was/were being + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The bridge <span class="highlight">was being repaired</span> last month.</em></li>
+                                <li><em>The letters <span class="highlight">were being typed</span> when I came in.</em></li>
+                                <li><em>A new road <span class="highlight">was being built</span> here last year.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 现在完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>现在完成时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">has/have been + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The work <span class="highlight">has been finished</span>.</em></li>
+                                <li><em>The books <span class="highlight">have been borrowed</span> by the students.</em></li>
+                                <li><em>This car <span class="highlight">has been repaired</span> twice.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 过去完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>过去完成时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">had been + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The house <span class="highlight">had been built</span> before 2010.</em></li>
+                                <li><em>The work <span class="highlight">had been completed</span> when I arrived.</em></li>
+                                <li><em>The letters <span class="highlight">had been sent</span> by noon.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 将来完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>将来完成时
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">will have been + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>The project <span class="highlight">will have been finished</span> by next month.</em></li>
+                                <li><em>The new bridge <span class="highlight">will have been built</span> by 2025.</em></li>
+                                <li><em>All the work <span class="highlight">will have been completed</span> by Friday.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 情态动词的被动语态 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold flex items-center">
+                            <i class="fa fa-shield mr-2"></i>情态动词
+                        </h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="rule-box pl-4 py-1 mb-4">
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">情态动词 + be + 过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><em>This work <span class="highlight">must be finished</span> today.</em></li>
+                                <li><em>The problem <span class="highlight">can be solved</span> easily.</em></li>
+                                <li><em>This book <span class="highlight">should be read</span> by everyone.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 被动语态的用法 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-puzzle-piece text-primary mr-3"></i>被动语态的用法
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 text-gray-800">何时使用被动语态</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">1</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">强调动作的承受者</h5>
+                                    <p class="text-gray-600 text-sm">当动作的承受者比执行者更重要或需要突出强调时</p>
+                                    <p class="text-sm italic mt-2"><em>The Mona Lisa <span class="highlight">was painted</span> by Leonardo da Vinci.</em></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">2</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">动作执行者不明确</h5>
+                                    <p class="text-gray-600 text-sm">当不知道谁是动作的执行者，或执行者难以说明时</p>
+                                    <p class="text-sm italic mt-2"><em>The window <span class="highlight">was broken</span> last night.</em></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">3</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">动作执行者不重要</h5>
+                                    <p class="text-gray-600 text-sm">当执行者对读者来说不重要或显而易见时</p>
+                                    <p class="text-sm italic mt-2"><em>The new law <span class="highlight">was passed</span> last month.</em></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 text-gray-800">适用场景与注意事项</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">4</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">正式文体与学术写作</h5>
+                                    <p class="text-gray-600 text-sm">科技文献、学术论文、新闻报道等正式文体中常用</p>
+                                    <p class="text-sm italic mt-2"><em>Experiments <span class="highlight">were conducted</span> to test the theory.</em></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">5</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">避免说出执行者</h5>
+                                    <p class="text-gray-600 text-sm">有时为了委婉或避免责任而不提及执行者</p>
+                                    <p class="text-sm italic mt-2"><em>Mistakes <span class="highlight">were made</span> in the process.</em></p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg mt-4">
+                                <h5 class="font-medium text-gray-800 mb-3">使用被动语态的注意事项</h5>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start">
+                                        <i class="fa fa-exclamation-circle text-secondary mt-1 mr-2"></i>
+                                        <span>不要过度使用被动语态，否则会使文章显得生硬和冗长</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fa fa-exclamation-circle text-secondary mt-1 mr-2"></i>
+                                        <span>只有及物动词才能用于被动语态，不及物动词没有被动形式</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fa fa-exclamation-circle text-secondary mt-1 mr-2"></i>
+                                        <span>被动语态中，by短语只在需要强调动作执行者时使用</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 被动语态练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>被动语态练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 将下列主动句改为被动句</h4>
+                        <p class="italic text-gray-700 mb-4">She writes a letter.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A letter is written by her.</p>
+                        <p class="text-gray-600">解析：一般现在时的被动语态结构为"am/is/are + 过去分词"，此处主语是单数，用is written。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 将下列主动句改为被动句</h4>
+                        <p class="italic text-gray-700 mb-4">They built a new school last year.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A new school was built by them last year.</p>
+                        <p class="text-gray-600">解析：一般过去时的被动语态结构为"was/were + 过去分词"，此处主语是单数，用was built。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 将下列主动句改为被动句</h4>
+                        <p class="italic text-gray-700 mb-4">We will finish the work tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The work will be finished by us tomorrow.</p>
+                        <p class="text-gray-600">解析：一般将来时的被动语态结构为"will be + 过去分词"，此处用will be finished。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 将下列主动句改为被动句</h4>
+                        <p class="italic text-gray-700 mb-4">They are painting the house now.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The house is being painted by them now.</p>
+                        <p class="text-gray-600">解析：现在进行时的被动语态结构为"am/is/are being + 过去分词"，此处用is being painted。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 将下列主动句改为被动句</h4>
+                        <p class="italic text-gray-700 mb-4">He has written three books.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Three books have been written by him.</p>
+                        <p class="text-gray-600">解析：现在完成时的被动语态结构为"has/have been + 过去分词"，此处主语是复数，用have been written。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 用括号内动词的适当形式填空（被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">This song ______ (sing) by many people.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is sung</p>
+                        <p class="text-gray-600">解析：本句描述的是一般情况，用一般现在时的被动语态，主语是单数，所以用is sung。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 用括号内动词的适当形式填空（被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">The meeting ______ (hold) yesterday afternoon.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：was held</p>
+                        <p class="text-gray-600">解析：由yesterday afternoon可知，本句用一般过去时的被动语态，主语是单数，所以用was held。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 用括号内动词的适当形式填空（被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">A new bridge ______ (build) over the river next year.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will be built</p>
+                        <p class="text-gray-600">解析：由next year可知，本句用一般将来时的被动语态，所以用will be built。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 用括号内动词的适当形式填空（被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">The problem ______ (discuss) at the moment.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is being discussed</p>
+                        <p class="text-gray-600">解析：由at the moment可知，本句用现在进行时的被动语态，所以用is being discussed。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 用括号内动词的适当形式填空（被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">All the tickets ______ (sell) out when we arrived.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：had been sold</p>
+                        <p class="text-gray-600">解析：表示在过去某个动作(arrived)之前已经完成的被动动作，用过去完成时的被动语态。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的被动语态形式</h4>
+                        <p class="italic text-gray-700 mb-4">The book ______ (was written / wrote) by J.K. Rowling.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：was written</p>
+                        <p class="text-gray-600">解析：本句需要用被动语态，一般过去时的被动语态结构为"was/were + 过去分词"，所以选择was written。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的被动语态形式</h4>
+                        <p class="italic text-gray-700 mb-4">The project ______ (has completed / has been completed) on time.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has been completed</p>
+                        <p class="text-gray-600">解析：本句需要用被动语态，现在完成时的被动语态结构为"has/have been + 过去分词"，所以选择has been completed。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的被动语态形式</h4>
+                        <p class="italic text-gray-700 mb-4">This work ______ (must finish / must be finished) by Friday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：must be finished</p>
+                        <p class="text-gray-600">解析：情态动词后的被动语态结构为"情态动词 + be + 过去分词"，所以选择must be finished。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 翻译句子（使用被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">这部电影是去年拍摄的。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This movie was filmed last year.</p>
+                        <p class="text-gray-600">解析：本句需要用一般过去时的被动语态，结构为"was + 过去分词"，所以翻译为was filmed。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 翻译句子（使用被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">这个问题正在被讨论。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This problem is being discussed.</p>
+                        <p class="text-gray-600">解析：本句需要用现在进行时的被动语态，结构为"is being + 过去分词"，所以翻译为is being discussed。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用被动语态）</h4>
+                        <p class="italic text-gray-700 mb-4">这些规则必须被遵守。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：These rules must be followed.</p>
+                        <p class="text-gray-600">解析：本句需要用情态动词must的被动语态，结构为"must be + 过去分词"，所以翻译为must be followed。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 指出句子使用的被动语态时态</h4>
+                        <p class="italic text-gray-700 mb-4">The house has been built for two years.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：现在完成时被动语态</p>
+                        <p class="text-gray-600">解析：句子结构为"has been + 过去分词"，这是现在完成时被动语态的典型结构。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 指出句子使用的被动语态时态</h4>
+                        <p class="italic text-gray-700 mb-4">The report will be submitted by Friday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：一般将来时被动语态</p>
+                        <p class="text-gray-600">解析：句子结构为"will be + 过去分词"，这是一般将来时被动语态的典型结构。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 将下列被动句改为主动句</h4>
+                        <p class="italic text-gray-700 mb-4">The cake was made by my mother.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：My mother made the cake.</p>
+                        <p class="text-gray-600">解析：将被动句中的by短语中的动作执行者(my mother)作为主动句的主语，动词还原为过去式made。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 将下列被动句改为主动句</h4>
+                        <p class="italic text-gray-700 mb-4">The homework must be finished before class.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：We must finish the homework before class.</p>
+                        <p class="text-gray-600">解析：被动句中没有明确的动作执行者，改为主动句时需要补充适当的主语(如we)，动词还原为原形finish。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-exchange text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语被动语态指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握被动语态的构成、时态变化与用法</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语不定代词完全指南 | English Indefinite Pronouns</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366F1',
+                        secondary: '#818CF8',
+                        accent: '#C7D2FE',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .pronoun-highlight {
+                color: #6366F1;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #6366F1;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-circle-o text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语不定代词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#classification" class="text-gray-600 hover:text-primary transition-colors">分类</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语不定代词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握不定代词的分类、用法与区别</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>不定代词用来指代不确定的人、事物或数量，是英语中最灵活的代词类别之一</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>不定代词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是不定代词？</h4>
+                        <p class="text-gray-600 mb-4">不定代词(Indefinite Pronouns)是用来指代不确定的人、事物、数量或程度的代词。它们不特指某一特定的人或事物，而是泛指一类人或事物中的一个或一部分。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">不定代词的主要特点</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>不特指某一特定对象，具有不确定性</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>可单独使用，也可修饰名词</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>部分不定代词有单数/复数之分，影响主谓一致</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>有些不定代词既可指人也可指物，有些则有特定指向</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">不定代词的功能与作用</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 句子成分功能</h5>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 作主语：<span class="pronoun-highlight">Everyone</span> is here.</li>
+                                    <li>• 作宾语：I know <span class="pronoun-highlight">something</span> about it.</li>
+                                    <li>• 作表语：That's <span class="pronoun-highlight">nothing</span>.</li>
+                                    <li>• 作定语：He has <span class="pronoun-highlight">some</span> books.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 语言表达作用</h5>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 表达不确定的数量：<span class="pronoun-highlight">many</span>, <span class="pronoun-highlight">few</span>, <span class="pronoun-highlight">some</span></li>
+                                    <li>• 表达全部或部分：<span class="pronoun-highlight">all</span>, <span class="pronoun-highlight">both</span>, <span class="pronoun-highlight">none</span></li>
+                                    <li>• 表达选择关系：<span class="pronoun-highlight">either</span>, <span class="pronoun-highlight">neither</span></li>
+                                    <li>• 表达泛指的人或物：<span class="pronoun-highlight">someone</span>, <span class="pronoun-highlight">anything</span></li>
+                                    <li>• 使语言表达更简洁、灵活</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 不定代词分类 -->
+        <section id="classification" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-th-list text-primary mr-3"></i>不定代词的分类
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 指人不定代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 指人不定代词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示"某人"的不定代词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">someone</span>（某人，用于肯定句）</li>
+                                <li class="italic">There is <span class="pronoun-highlight">someone</span> at the door.</li>
+                                <li><span class="pronoun-highlight">somebody</span>（某人，用于肯定句，与someone基本同义）</li>
+                                <li class="italic"><span class="pronoun-highlight">Somebody</span> called you this morning.</li>
+                                <li><span class="pronoun-highlight">anyone</span>（任何人，用于否定句、疑问句和条件句）</li>
+                                <li class="italic">Did you see <span class="pronoun-highlight">anyone</span> in the room?</li>
+                                <li><span class="pronoun-highlight">anybody</span>（任何人，与anyone基本同义）</li>
+                                <li class="italic">I don't know <span class="pronoun-highlight">anybody</span> here.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示"每个人"和"没有人"的不定代词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">everyone</span>（每个人，所有人）</li>
+                                <li class="italic"><span class="pronoun-highlight">Everyone</span> wants to be happy.</li>
+                                <li><span class="pronoun-highlight">everybody</span>（每个人，与everyone基本同义）</li>
+                                <li class="italic"><span class="pronoun-highlight">Everybody</span> should obey the rules.</li>
+                                <li><span class="pronoun-highlight">no one</span>（没有人）</li>
+                                <li class="italic"><span class="pronoun-highlight">No one</span> agreed with him.</li>
+                                <li><span class="pronoun-highlight">nobody</span>（没有人，与no one基本同义）</li>
+                                <li class="italic"><span class="pronoun-highlight">Nobody</span> knows the answer.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 指物不定代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 指物不定代词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示"某物"的不定代词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">something</span>（某物，某事，用于肯定句）</li>
+                                <li class="italic">I have <span class="pronoun-highlight">something</span> to tell you.</li>
+                                <li><span class="pronoun-highlight">anything</span>（任何事物，用于否定句、疑问句和条件句）</li>
+                                <li class="italic">Do you have <span class="pronoun-highlight">anything</span> to drink?</li>
+                                <li><span class="pronoun-highlight">everything</span>（一切事物）</li>
+                                <li class="italic"><span class="pronoun-highlight">Everything</span> is ready.</li>
+                                <li><span class="pronoun-highlight">nothing</span>（没有事物）</li>
+                                <li class="italic">He said <span class="pronoun-highlight">nothing</span> about it.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 表示数量的不定代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 表示数量的不定代词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示"多少"的不定代词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">some</span>（一些，用于肯定句）</li>
+                                <li><span class="pronoun-highlight">any</span>（一些，任何，用于否定句、疑问句）</li>
+                                <li><span class="pronoun-highlight">many</span>（许多，修饰可数名词复数）</li>
+                                <li><span class="pronoun-highlight">much</span>（许多，修饰不可数名词）</li>
+                                <li><span class="pronoun-highlight">few</span>（很少，几乎没有，修饰可数名词，表否定）</li>
+                                <li><span class="pronoun-highlight">a few</span>（一些，修饰可数名词，表肯定）</li>
+                                <li><span class="pronoun-highlight">little</span>（很少，几乎没有，修饰不可数名词，表否定）</li>
+                                <li><span class="pronoun-highlight">a little</span>（一些，修饰不可数名词，表肯定）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 表示全部、部分和选择的不定代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 表示全部、部分和选择的不定代词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示全部或部分</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">all</span>（全部，所有）</li>
+                                <li><span class="pronoun-highlight">both</span>（两者都）</li>
+                                <li><span class="pronoun-highlight">none</span>（没有一个，毫无）</li>
+                                <li><span class="pronoun-highlight">each</span>（每个，各自）</li>
+                                <li><span class="pronoun-highlight">every</span>（每个，一切）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">表示选择关系</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li><span class="pronoun-highlight">either</span>（两者中的任何一个）</li>
+                                <li class="italic">You can take <span class="pronoun-highlight">either</span> of the two books.</li>
+                                <li><span class="pronoun-highlight">neither</span>（两者都不）</li>
+                                <li class="italic"><span class="pronoun-highlight">Neither</span> of the answers is correct.</li>
+                                <li><span class="pronoun-highlight">another</span>（另一个，再一个）</li>
+                                <li class="italic">I need <span class="pronoun-highlight">another</span> pen.</li>
+                                <li><span class="pronoun-highlight">other</span>（其他的）</li>
+                                <li class="italic">Do you have any <span class="pronoun-highlight">other</span> ideas?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 不定代词的用法 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>不定代词的用法要点
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 语法要点1 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 肯定句与否定句的使用</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">肯定句中常用的不定代词</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• some, someone, somebody, something</li>
+                                <li>• all, both, many, much, a few, a little</li>
+                                <li class="italic">Examples: I have <span class="pronoun-highlight">some</span> friends. / <span class="pronoun-highlight">Someone</span> is waiting for you.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">否定句和疑问句中常用的不定代词</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• any, anyone, anybody, anything</li>
+                                <li>• no, no one, nobody, nothing</li>
+                                <li class="italic">Examples: I don't have <span class="pronoun-highlight">any</span> money. / Did you see <span class="pronoun-highlight">anyone</span> there?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">特殊情况</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• some和some构成的不定代词可用于表示请求、建议或希望得到肯定回答的疑问句中</li>
+                                <li class="italic">Could you give me <span class="pronoun-highlight">some</span> help? / Would you like <span class="pronoun-highlight">something</span> to eat?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 语法要点2 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 主谓一致</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">作主语时的单复数问题</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 单数形式的不定代词作主语时，谓语动词用单数：
+                                    <span class="italic">Everyone <span class="pronoun-highlight">is</span> here. / Something <span class="pronoun-highlight">is</span> wrong.</span>
+                                </li>
+                                <li>• 复数形式的不定代词作主语时，谓语动词用复数：
+                                    <span class="italic">Many <span class="pronoun-highlight">are</span> coming. / Both <span class="pronoun-highlight">were</span> late.</span>
+                                </li>
+                                <li>• all, some, any等既可表示单数也可表示复数，根据其所指代的内容而定：
+                                    <span class="italic">All <span class="pronoun-highlight">is</span> going well.（指不可数）/ All <span class="pronoun-highlight">are</span> present.（指可数）</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 语法要点3 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 修饰与指代</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">不定代词的修饰语位置</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 形容词修饰不定代词时，形容词通常放在不定代词之后</li>
+                                <li class="italic">I have <span class="pronoun-highlight">something important</span> to do.（不说important something）</li>
+                                <li class="italic">He said <span class="pronoun-highlight">nothing interesting</span>.</li>
+                                <li>• 动词不定式修饰不定代词时，也放在不定代词之后</li>
+                                <li class="italic">There is <span class="pronoun-highlight">nothing to eat</span> in the fridge.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">所有格形式</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 指人不定代词的所有格形式加-'s</li>
+                                <li class="italic">This must be <span class="pronoun-highlight">someone's</span> book.</li>
+                                <li class="italic">It's <span class="pronoun-highlight">everyone's</span> responsibility.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 语法要点4 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 易混淆不定代词辨析</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">few / a few / little / a little</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• few和a few修饰可数名词：
+                                    <span class="italic">He has <span class="pronoun-highlight">a few</span> friends.（肯定）/ He has <span class="pronoun-highlight">few</span> friends.（否定）</span>
+                                </li>
+                                <li>• little和a little修饰不可数名词：
+                                    <span class="italic">There is <span class="pronoun-highlight">a little</span> water left.（肯定）/ There is <span class="pronoun-highlight">little</span> water left.（否定）</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">each / every</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• each强调个体，可用于两者或两者以上；every强调整体，用于三者或三者以上
+                                    <span class="italic">There are trees on <span class="pronoun-highlight">each</span> side of the road. / <span class="pronoun-highlight">Every</span> student must attend.</span>
+                                </li>
+                                <li>• each可单独使用，every不能，必须修饰名词</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">both / all</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• both指两者都；all指三者或三者以上都
+                                    <span class="italic"><span class="pronoun-highlight">Both</span> of my parents are teachers. / <span class="pronoun-highlight">All</span> of us agree with you.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 不定代词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>不定代词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">I have ______ (some / any) good news to tell you.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：some</p>
+                        <p class="text-gray-600">解析：some常用于肯定句中，表示"一些"，本句是肯定句，所以用some；any常用于否定句和疑问句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">Do you have ______ (some / any) brothers or sisters?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：any</p>
+                        <p class="text-gray-600">解析：any常用于疑问句中，表示"一些"，本句是疑问句，所以用any；some常用于肯定句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Someone / Anyone) called you when you were out.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Someone</p>
+                        <p class="text-gray-600">解析：someone常用于肯定句中，表示"某人"；anyone常用于否定句和疑问句。本句是肯定句，所以用someone。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">I don't know ______ (nothing / anything) about it.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：anything</p>
+                        <p class="text-gray-600">解析：anything用于否定句中，表示"任何事物"；nothing本身表示否定意义，不能与否定词don't连用，否则会构成双重否定。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">There are ______ (few / a few) books on the shelf. You can borrow one.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a few</p>
+                        <p class="text-gray-600">解析：a few表示"一些"，表肯定意义；few表示"很少，几乎没有"，表否定意义。根据句意"你可以借一本"，可知书架上有一些书，所以用a few。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">There is ______ (little / a little) milk in the bottle. We need to buy some more.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：little</p>
+                        <p class="text-gray-600">解析：little表示"很少，几乎没有"，表否定意义；a little表示"一些"，表肯定意义。根据句意"我们需要再买一些"，可知瓶子里几乎没有牛奶了，所以用little。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Both / All) of my parents are doctors.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Both</p>
+                        <p class="text-gray-600">解析：both用于指两者都；all用于指三者或三者以上都。"父母"是两个人，所以用both。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Either / Neither) of the two books is interesting. I don't like them.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Neither</p>
+                        <p class="text-gray-600">解析：neither表示"两者都不"；either表示"两者中的任何一个"。根据句意"我不喜欢它们"，可知两本书都没有趣，所以用neither。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Each / Every) student has a dictionary.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Each</p>
+                        <p class="text-gray-600">解析：each可以作代词单独使用，也可以修饰名词；every只能修饰名词，不能单独使用。本句中需要一个可以作定语的不定代词，each和every都可以，但each更强调个体，这里用each更合适。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">Would you like ______ (something / anything) to drink?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：something</p>
+                        <p class="text-gray-600">解析：虽然本句是疑问句，但这是一个表示请求的句子，希望得到肯定回答，这时用something而不用anything。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">I need ______ (another / other) five minutes to finish the work.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：another</p>
+                        <p class="text-gray-600">解析：another表示"再一个，又一个"，可以放在数词前；other表示"其他的"，通常放在名词前。本句表示"再需要五分钟"，所以用another。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Everything / All) is ready for the party.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Everything</p>
+                        <p class="text-gray-600">解析：everything是单数形式的不定代词，作主语时谓语动词用单数；all表示"所有"，既可指人也可指物，作主语时谓语动词的单复数取决于其所指代的内容。本句中谓语动词是is（单数），所以用everything。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (No one / None) of the students passed the exam.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：None</p>
+                        <p class="text-gray-600">解析：none可以与of连用，表示"没有一个"；no one不能与of连用，只能单独使用。本句中有of，所以用none。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">She has two sons. ______ (Both / All) of them are teachers.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Both</p>
+                        <p class="text-gray-600">解析：both用于指两者都；all用于指三者或三者以上都。本句中提到"两个儿子"，所以用both。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">There is ______ (much / many) water in the bottle.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：much</p>
+                        <p class="text-gray-600">解析：much用于修饰不可数名词；many用于修饰可数名词复数。water是不可数名词，所以用much。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">I have ______ (something important / important something) to tell you.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：something important</p>
+                        <p class="text-gray-600">解析：形容词修饰不定代词时，形容词要放在不定代词之后，这是英语中的固定用法，所以正确形式是something important。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意不定代词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">每个人都有自己的梦想。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Everyone has his or her own dream.</p>
+                        <p class="text-gray-600">解析："每个人"用everyone表示，作主语时谓语动词用单数has；"自己的"用his or her表示，避免性别偏见。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意不定代词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">我没有时间做这件事。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I have no time to do it. 或 I don't have any time to do it.</p>
+                        <p class="text-gray-600">解析："没有时间"可以用no time或not any time表示，no直接修饰名词，not any则需要与助动词连用构成否定。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Someone's / Someones') bag was left in the classroom.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Someone's</p>
+                        <p class="text-gray-600">解析：不定代词someone的所有格形式是在词尾加-'s，即someone's，而不是someones'，因为someone是单数形式。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的不定代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (All / Both) of the three boys are my friends.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：All</p>
+                        <p class="text-gray-600">解析：all用于指三者或三者以上都；both用于指两者都。本句中提到"三个男孩"，所以用all。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-circle-o text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语不定代词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握不定代词的分类、用法与区别</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

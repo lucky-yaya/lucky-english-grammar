@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语宾语从句完全指南 | Object Clauses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E40AF',
+                        secondary: '#3B82F6',
+                        accent: '#60A5FA',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .clause-highlight {
+                background-color: rgba(30, 64, 175, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+            }
+            .rule-box {
+                border-left: 4px solid #1E40AF;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(30, 64, 175, 0.15);
+            }
+            .subordinator {
+                color: #1E40AF;
+                font-weight: bold;
+            }
+            .main-clause {
+                position: relative;
+                padding: 0 8px;
+            }
+            .object-clause {
+                position: relative;
+                padding: 0 8px;
+            }
+            .object-clause:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 2px;
+                background-color: #3B82F6;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-chevron-right text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语宾语从句指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#structure" class="text-gray-600 hover:text-primary transition-colors">结构</a>
+                <a href="#connectives" class="text-gray-600 hover:text-primary transition-colors">连接词</a>
+                <a href="#rules" class="text-gray-600 hover:text-primary transition-colors">规则</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语宾语从句详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握宾语从句的构成、连接词用法和语序规则</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>宾语从句在复合句中充当宾语，通常跟在动词、介词或形容词后</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>宾语从句概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是宾语从句？</h4>
+                        <p class="text-gray-600 mb-4">宾语从句(Object Clause)是一种<strong>名词性从句</strong>，在复合句中充当宾语成分，通常位于及物动词、介词或某些形容词之后。</p>
+                        <p class="text-gray-600 mb-4">宾语从句本身具有完整的主谓结构，但不能独立成句，必须依赖主句而存在，用来表达一个完整的事实、疑问或愿望。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">宾语从句的功能</h5>
+                            <p class="text-gray-600 mb-2">宾语从句在句中代替一个名词的作用，回答"什么"的问题：</p>
+                            <ul class="space-y-2 text-sm">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i>表示一个事实或陈述</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i>表示一个疑问（包括一般疑问和特殊疑问）</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i>表示一个建议、请求或愿望</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">宾语从句的位置与类型</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 动词后的宾语从句</h5>
+                                <p class="text-sm text-gray-600 mb-2">最常见的宾语从句位置，位于及物动词之后</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="main-clause">She said</span> <span class="object-clause">that she was happy.</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 介词后的宾语从句</h5>
+                                <p class="text-sm text-gray-600 mb-2">位于介词之后，充当介词的宾语</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="main-clause">We talked about</span> <span class="object-clause">what we would do next.</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">3. 形容词后的宾语从句</h5>
+                                <p class="text-sm text-gray-600 mb-2">位于某些形容词之后，如sure, happy, afraid等</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="main-clause">I am sure</span> <span class="object-clause">that he will come.</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-3 bg-light rounded text-sm">
+                            <p class="italic"><i class="fa fa-lightbulb-o text-primary mr-2"></i>提示：宾语从句使我们能够将复杂信息融入一个句子中，表达更丰富的内容和思想。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 宾语从句的结构 -->
+        <section id="structure" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>宾语从句的结构
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8 mb-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">基本结构</h4>
+                        <p class="text-gray-600 mb-6">宾语从句是复合句的一种，由主句和从句两部分构成，基本结构如下：</p>
+                        
+                        <div class="rule-box pl-4 py-1 mb-6">
+                            <p class="text-gray-600 font-mono bg-light p-3 rounded-lg">主句 + 连接词 + 宾语从句（陈述句语序）</p>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <p class="font-medium text-sm text-gray-500">主句 (Main Clause)</p>
+                                <p class="italic">She <span class="highlight">told me</span> ...</p>
+                                <p class="text-xs text-gray-600 mt-1">包含主语和谓语动词，是句子的主体部分</p>
+                            </div>
+                            
+                            <div>
+                                <p class="font-medium text-sm text-gray-500">连接词 (Subordinator)</p>
+                                <p class="italic">... <span class="subordinator">that</span> ...</p>
+                                <p class="text-xs text-gray-600 mt-1">连接主句和从句的词，如that, if, whether, what等</p>
+                            </div>
+                            
+                            <div>
+                                <p class="font-medium text-sm text-gray-500">宾语从句 (Object Clause)</p>
+                                <p class="italic">... <span class="clause-highlight">she would come</span>.</p>
+                                <p class="text-xs text-gray-600 mt-1">具有完整主谓结构，但必须用陈述句语序</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">语序规则</h4>
+                        <p class="text-gray-600 mb-4">宾语从句最重要的规则之一是<strong>必须使用陈述句语序</strong>，即"主语在前，谓语在后"，无论原句是陈述句还是疑问句。</p>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h5 class="font-medium text-gray-700 mb-2">1. 陈述句变宾语从句</h5>
+                                <div class="grid grid-cols-2 gap-2 text-sm">
+                                    <div class="bg-light p-2 rounded">
+                                        <p class="text-gray-500">原句</p>
+                                        <p class="italic">She is happy.</p>
+                                    </div>
+                                    <div class="bg-primary/5 p-2 rounded">
+                                        <p class="text-gray-500">宾语从句</p>
+                                        <p class="italic">I know <span class="subordinator">that</span> <span class="clause-highlight">she is happy</span>.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-medium text-gray-700 mb-2">2. 一般疑问句变宾语从句</h5>
+                                <div class="grid grid-cols-2 gap-2 text-sm">
+                                    <div class="bg-light p-2 rounded">
+                                        <p class="text-gray-500">原句</p>
+                                        <p class="italic">Is she happy?</p>
+                                    </div>
+                                    <div class="bg-primary/5 p-2 rounded">
+                                        <p class="text-gray-500">宾语从句</p>
+                                        <p class="italic">I wonder <span class="subordinator">if</span> <span class="clause-highlight">she is happy</span>.</p>
+                                        <p class="text-xs text-gray-500 mt-1">√ 用陈述句语序</p>
+                                        <p class="text-xs text-red-500">× I wonder if is she happy.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-medium text-gray-700 mb-2">3. 特殊疑问句变宾语从句</h5>
+                                <div class="grid grid-cols-2 gap-2 text-sm">
+                                    <div class="bg-light p-2 rounded">
+                                        <p class="text-gray-500">原句</p>
+                                        <p class="italic">Where does she live?</p>
+                                    </div>
+                                    <div class="bg-primary/5 p-2 rounded">
+                                        <p class="text-gray-500">宾语从句</p>
+                                        <p class="italic">I know <span class="subordinator">where</span> <span class="clause-highlight">she lives</span>.</p>
+                                        <p class="text-xs text-gray-500 mt-1">√ 用陈述句语序</p>
+                                        <p class="text-xs text-red-500">× I know where does she live.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">宾语从句结构示例</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">类型</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">动词后宾语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He said <span class="subordinator">that</span> <span class="clause-highlight">he would come.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">介词后宾语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">We talked about <span class="subordinator">what</span> <span class="clause-highlight">we should do.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">形容词后宾语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I'm sure <span class="subordinator">that</span> <span class="clause-highlight">he is honest.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">一般疑问句作宾语</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She asked <span class="subordinator">if</span> <span class="clause-highlight">we would help her.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">特殊疑问句作宾语</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Do you know <span class="subordinator">when</span> <span class="clause-highlight">the meeting will start?</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 宾语从句的连接词 -->
+        <section id="connectives" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-link text-primary mr-3"></i>宾语从句的连接词
+            </h3>
+            
+            <p class="text-gray-600 mb-6">宾语从句的连接词(subordinators)用于连接主句和从句，并表明从句的性质。根据从句的类型，连接词可分为以下几类：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-check text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">that</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">适用情况：</span>引导陈述句作宾语从句</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>在口语中常可省略，不充当句子成分</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He said <span class="subordinator">(that)</span> he was busy.</p>
+                        <p class="italic">I think <span class="subordinator">(that)</span> she is right.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-question text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">if / whether</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">适用情况：</span>引导一般疑问句作宾语从句</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>表示"是否"，不可省略，不充当句子成分</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">I wonder <span class="subordinator">if</span> she will come.</p>
+                        <p class="italic">He asked <span class="subordinator">whether</span> we had finished.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-question-circle text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">特殊疑问词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">适用情况：</span>引导特殊疑问句作宾语从句</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">包括：</span>what, who, whom, whose, which, when, where, why, how等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">Do you know <span class="subordinator">where</span> he lives?</p>
+                        <p class="italic">Please tell me <span class="subordinator">what</span> you need.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">连接词使用对比</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">连接词</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">功能</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">是否可省略</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">that</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">引导陈述事实的从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">是（口语中）</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She said (that) she was tired.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">if</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">引导表示"是否"的一般疑问句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">否</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I don't know if he will come.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">whether</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">引导表示"是否"的一般疑问句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">否</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He asked whether it was true.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">what</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">引导询问事物的特殊疑问句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">否</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Do you know what he wants?</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">when</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">引导询问时间的特殊疑问句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">否</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Tell me when the party will start.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 宾语从句的时态规则与注意事项 -->
+        <section id="rules" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-clock-o text-primary mr-3"></i>宾语从句的时态规则与注意事项
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">时态一致规则</h4>
+                    <p class="text-gray-600 mb-4">宾语从句的时态通常需要与主句的时态保持一致，主要遵循以下规则：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">1</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">主句为现在时或将来时</h5>
+                                <p class="text-gray-600 text-sm">从句可以根据实际情况使用任何时态</p>
+                                <div class="mt-2 space-y-1 text-sm">
+                                    <p class="italic"><span class="main-clause">I know</span> <span class="object-clause">he <span class="highlight">lives</span> here.</span>（一般现在时）</p>
+                                    <p class="italic"><span class="main-clause">She says</span> <span class="object-clause">she <span class="highlight">will come</span> tomorrow.</span>（一般将来时）</p>
+                                    <p class="italic"><span class="main-clause">We think</span> <span class="object-clause">they <span class="highlight">have finished</span> the work.</span>（现在完成时）</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">2</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">主句为过去时</h5>
+                                <p class="text-gray-600 text-sm">从句通常使用相应的过去时态</p>
+                                <div class="mt-2 space-y-1 text-sm">
+                                    <p class="italic"><span class="main-clause">He said</span> <span class="object-clause">he <span class="highlight">lived</span> here.</span>（一般过去时）</p>
+                                    <p class="italic"><span class="main-clause">She told me</span> <span class="object-clause">she <span class="highlight">would come</span> tomorrow.</span>（过去将来时）</p>
+                                    <p class="italic"><span class="main-clause">They thought</span> <span class="object-clause">we <span class="highlight">had finished</span> the work.</span>（过去完成时）</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">3</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">客观真理或事实</h5>
+                                <p class="text-gray-600 text-sm">即使主句为过去时，从句仍用一般现在时</p>
+                                <div class="mt-2 space-y-1 text-sm">
+                                    <p class="italic"><span class="main-clause">The teacher said</span> <span class="object-clause">the earth <span class="highlight">goes</span> around the sun.</span></p>
+                                    <p class="italic"><span class="main-clause">He told us</span> <span class="object-clause">water <span class="highlight">boils</span> at 100°C.</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">注意事项与常见错误</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 语序错误</h5>
+                            <p class="text-sm text-gray-600 mb-2">最常见的错误是在宾语从句中使用疑问句语序</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× I don't know where does he live.</p>
+                                <p class="text-green-600 italic">√ I don't know where he lives.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. if与whether的区别</h5>
+                            <p class="text-sm text-gray-600 mb-2">以下情况只能用whether，不能用if：</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 与or not连用：<em>I wonder whether he will come or not.</em></li>
+                                <li>• 作介词宾语：<em>It depends on whether it rains.</em></li>
+                                <li>• 位于句首：<em>Whether he will come is uncertain.</em></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. that的省略规则</h5>
+                            <p class="text-sm text-gray-600 mb-2">that通常可以省略，但在以下情况应保留：</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 当主句谓语动词后接多个宾语从句时，第一个that可省，其余应保留</li>
+                                <li class="italic mt-1">He said (that) he was tired and that he wanted to rest.</li>
+                                <li>• 当that从句是介词宾语时，that不能省略</li>
+                                <li class="italic mt-1">I'm thinking of that we should start early.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 否定转移</h5>
+                            <p class="text-sm text-gray-600 mb-2">当主句动词为think, believe, suppose等时，否定常转移到主句</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="italic">I don't think he is right.（而非 I think he is not right.）</p>
+                                <p class="italic">We don't believe she will come.（而非 We believe she won't come.）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 宾语从句练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>宾语从句练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">She said ______ she would come tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：that（可省略）</p>
+                        <p class="text-gray-600">解析：宾语从句是陈述句，应使用that引导，在口语中that可以省略。句意为"她说她明天会来。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">I don't know ______ he will come or not.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：whether</p>
+                        <p class="text-gray-600">解析：与or not连用时，只能用whether，不能用if。句意为"我不知道他是否会来。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">Do you know ______ they are talking about?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：what</p>
+                        <p class="text-gray-600">解析：宾语从句是询问事物的特殊疑问句，应使用what引导。句意为"你知道他们在谈论什么吗？"</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He asked ______ we could help him.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：if 或 whether</p>
+                        <p class="text-gray-600">解析：宾语从句是一般疑问句，应使用if或whether引导。句意为"他问我们是否能帮他。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. I don't know where he lives. <br> B. I don't know where does he live.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：宾语从句必须使用陈述句语序，即主语在前，谓语在后。选项B使用了疑问句语序，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. She asked that what I wanted. <br> B. She asked what I wanted.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：特殊疑问词what本身已经可以作为连接词，不需要再加上that。选项A多了多余的that，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 将下列句子改为含宾语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">He is a good student. We all know it.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：We all know (that) he is a good student.</p>
+                        <p class="text-gray-600">解析：将陈述句作为宾语从句时，用that引导，that可以省略。注意保持陈述句语序。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 将下列句子改为含宾语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">Will he come? I wonder.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I wonder if/whether he will come.</p>
+                        <p class="text-gray-600">解析：将一般疑问句作为宾语从句时，用if或whether引导，且要改为陈述句语序。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 将下列句子改为含宾语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">Where did she go? Do you know?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Do you know where she went?</p>
+                        <p class="text-gray-600">解析：将特殊疑问句作为宾语从句时，保留特殊疑问词作为连接词，但要改为陈述句语序（主语在前，谓语在后）。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的时态</h4>
+                        <p class="italic text-gray-700 mb-4">He said that he ______ (will come / would come) tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：would come</p>
+                        <p class="text-gray-600">解析：主句谓语动词said是过去时，宾语从句应使用相应的过去时态，will come应改为would come。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的时态</h4>
+                        <p class="italic text-gray-700 mb-4">The teacher told us that the earth ______ (goes / went) around the sun.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：goes</p>
+                        <p class="text-gray-600">解析：虽然主句是过去时，但宾语从句表达的是客观真理，仍用一般现在时。地球绕太阳转是客观事实，所以用goes。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">I think that he isn't right.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I don't think that he is right.</p>
+                        <p class="text-gray-600">解析：当主句动词为think时，否定应转移到主句，而不是在宾语从句中否定。这就是所谓的"否定转移"现象。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">She asked me that where I was going.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She asked me where I was going.</p>
+                        <p class="text-gray-600">解析：特殊疑问词where已经可以作为连接词，不需要再加上that，原句中的that是多余的，应删除。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">Can you tell me ______ the train will arrive?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：when</p>
+                        <p class="text-gray-600">解析：宾语从句是询问时间的特殊疑问句，应使用when引导。句意为"你能告诉我火车什么时候到吗？"</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 用合适的连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">They are talking about ______ they should go there.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：whether</p>
+                        <p class="text-gray-600">解析：在介词后引导宾语从句表示"是否"时，只能用whether，不能用if。句意为"他们在讨论是否应该去那里。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用宾语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">我知道他为什么迟到了。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I know why he was late.</p>
+                        <p class="text-gray-600">解析：使用why引导宾语从句，注意宾语从句要用陈述句语序（主语he在前，谓语was在后）。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（使用宾语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">她问我是否见过那个男孩。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She asked me if/whether I had seen that boy.</p>
+                        <p class="text-gray-600">解析：主句是过去时(asked)，宾语从句用过去完成时(had seen)，保持时态一致；用if或whether引导表示"是否"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（使用宾语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">老师告诉我们练习很重要。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The teacher told us (that) practice is important.</p>
+                        <p class="text-gray-600">解析：陈述句作宾语从句用that引导，that可以省略；"练习很重要"是客观事实，用一般现在时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（使用宾语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">我不知道他明天是否会来。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I don't know if/whether he will come tomorrow.</p>
+                        <p class="text-gray-600">解析：主句是现在时，宾语从句可以用将来时；用if或whether引导表示"是否"，宾语从句用陈述句语序。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（使用宾语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">他想知道我们是怎么解决这个问题的。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He wants to know how we solved the problem.</p>
+                        <p class="text-gray-600">解析：使用how引导宾语从句，表示"如何、怎样"；主句是现在时，从句根据实际情况用过去时；注意用陈述句语序。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-chevron-right text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语宾语从句指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握宾语从句的构成、连接词与用法规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

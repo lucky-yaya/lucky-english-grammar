@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语形容词完全指南 | English Adjectives</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#EC4899',
+                        secondary: '#F472B6',
+                        accent: '#FBCFE8',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .adjective-highlight {
+                color: #EC4899;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #EC4899;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-paint-brush text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语形容词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">分类</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法</a>
+                <a href="#comparison" class="text-gray-600 hover:text-primary transition-colors">比较级</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语形容词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握形容词的分类、用法与比较级变化</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>形容词用来修饰名词或代词，描述人或事物的特征、性质、状态等</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>形容词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是形容词？</h4>
+                        <p class="text-gray-600 mb-4">形容词(Adjective)是用来修饰名词或代词的词类，主要用于描述或限定人、事物、地点或概念的特征、性质、状态、数量或所属关系等。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">形容词的主要功能</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>描述人或事物的特征：<span class="italic">a <span class="adjective-highlight">beautiful</span> flower</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示数量或程度：<span class="italic"><span class="adjective-highlight">three</span> books</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>说明状态或性质：<span class="italic"><span class="adjective-highlight">happy</span> children</span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>在句中可作定语、表语、宾语补足语等</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">形容词的位置特点</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 前置定语（最常见）</h5>
+                                <p class="text-gray-600 mb-2">形容词通常放在所修饰的名词之前：</p>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li class="italic">a <span class="adjective-highlight">tall</span> man</li>
+                                    <li class="italic"><span class="adjective-highlight">red</span> apples</li>
+                                    <li class="italic">an <span class="adjective-highlight">interesting</span> story</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 后置定语</h5>
+                                <p class="text-gray-600 mb-2">某些情况下形容词放在所修饰的名词之后：</p>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 修饰不定代词时：
+                                        <span class="italic">something <span class="adjective-highlight">important</span></span>
+                                    </li>
+                                    <li>• 某些以a-开头的形容词：
+                                        <span class="italic">the girl <span class="adjective-highlight">asleep</span></span>
+                                    </li>
+                                    <li>• 形容词短语作定语时：
+                                        <span class="italic">a book <span class="adjective-highlight">difficult to understand</span></span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 形容词分类 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-th-list text-primary mr-3"></i>形容词的分类
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 描述性形容词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 描述性形容词 (Descriptive Adjectives)</h4>
+                    
+                    <p class="text-gray-600 mb-4">描述人或事物的性质、特征、状态等，是最常见的形容词类型。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">按描述内容分类</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• 描述外观：<span class="adjective-highlight">beautiful</span>, <span class="adjective-highlight">ugly</span>, <span class="adjective-highlight">tall</span>, <span class="adjective-highlight">short</span></li>
+                                <li class="italic">She is a <span class="adjective-highlight">beautiful</span> girl.</li>
+                                <li>• 描述颜色：<span class="adjective-highlight">red</span>, <span class="adjective-highlight">blue</span>, <span class="adjective-highlight">green</span>, <span class="adjective-highlight">yellow</span></li>
+                                <li class="italic">I have a <span class="adjective-highlight">blue</span> pen.</li>
+                                <li>• 描述性格：<span class="adjective-highlight">kind</span>, <span class="adjective-highlight">brave</span>, <span class="adjective-highlight">honest</span>, <span class="adjective-highlight">lazy</span></li>
+                                <li class="italic">He is a <span class="adjective-highlight">kind</span> person.</li>
+                                <li>• 描述状态：<span class="adjective-highlight">happy</span>, <span class="adjective-highlight">sad</span>, <span class="adjective-highlight">angry</span>, <span class="adjective-highlight">tired</span></li>
+                                <li class="italic">They look <span class="adjective-highlight">happy</span>.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 限定性形容词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 限定性形容词 (Limiting Adjectives)</h4>
+                    
+                    <p class="text-gray-600 mb-4">用于限定名词所指的范围、数量或所属关系，不描述性质。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见类型</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• 冠词：<span class="adjective-highlight">a</span>, <span class="adjective-highlight">an</span>, <span class="adjective-highlight">the</span></li>
+                                <li class="italic">I have <span class="adjective-highlight">a</span> book.</li>
+                                <li>• 物主形容词：<span class="adjective-highlight">my</span>, <span class="adjective-highlight">your</span>, <span class="adjective-highlight">his</span>, <span class="adjective-highlight">her</span></li>
+                                <li class="italic">This is <span class="adjective-highlight">my</span> house.</li>
+                                <li>• 指示形容词：<span class="adjective-highlight">this</span>, <span class="adjective-highlight">that</span>, <span class="adjective-highlight">these</span>, <span class="adjective-highlight">those</span></li>
+                                <li class="italic"><span class="adjective-highlight">These</span> flowers are beautiful.</li>
+                                <li>• 数量形容词：<span class="adjective-highlight">one</span>, <span class="adjective-highlight">two</span>, <span class="adjective-highlight">many</span>, <span class="adjective-highlight">few</span></li>
+                                <li class="italic">There are <span class="adjective-highlight">three</span> people in the room.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 其他类型形容词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 其他类型形容词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">基数词和序数词</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 基数词：表示数量 <span class="adjective-highlight">one</span>, <span class="adjective-highlight">two</span>, <span class="adjective-highlight">three</span></li>
+                                <li class="italic">I have <span class="adjective-highlight">five</span> pens.</li>
+                                <li>• 序数词：表示顺序 <span class="adjective-highlight">first</span>, <span class="adjective-highlight">second</span>, <span class="adjective-highlight">third</span></li>
+                                <li class="italic">He is the <span class="adjective-highlight">first</span> in the race.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">分词形容词</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 由现在分词构成：<span class="adjective-highlight">interesting</span>, <span class="adjective-highlight">exciting</span>, <span class="adjective-highlight">boring</span></li>
+                                <li class="italic">It's an <span class="adjective-highlight">interesting</span> story.</li>
+                                <li>• 由过去分词构成：<span class="adjective-highlight">interested</span>, <span class="adjective-highlight">excited</span>, <span class="adjective-highlight">bored</span></li>
+                                <li class="italic">I am <span class="adjective-highlight">interested</span> in music.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 复合形容词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 复合形容词 (Compound Adjectives)</h4>
+                    
+                    <p class="text-gray-600 mb-4">由两个或两个以上的词构成，用来修饰名词，通常带有连字符。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见构成方式</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• 形容词+名词+ed：<span class="adjective-highlight">kind-hearted</span>, <span class="adjective-highlight">absent-minded</span></li>
+                                <li class="italic">He is a <span class="adjective-highlight">kind-hearted</span> man.</li>
+                                <li>• 形容词+现在分词：<span class="adjective-highlight">good-looking</span>, <span class="adjective-highlight">easy-going</span></li>
+                                <li class="italic">She is a <span class="adjective-highlight">good-looking</span> girl.</li>
+                                <li>• 副词+过去分词：<span class="adjective-highlight">well-known</span>, <span class="adjective-highlight">widely-used</span></li>
+                                <li class="italic">He is a <span class="adjective-highlight">well-known</span> writer.</li>
+                                <li>• 数词+名词：<span class="adjective-highlight">five-year</span>, <span class="adjective-highlight">ten-minute</span></li>
+                                <li class="italic">We have a <span class="adjective-highlight">ten-minute</span> break.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 形容词的用法 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>形容词在句中的用法
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 定语和表语 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 作定语 (Attribute)</h4>
+                    
+                    <p class="text-gray-600 mb-4">形容词作定语时，用来修饰名词或代词，说明其特征或性质。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">前置定语</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">She has <span class="adjective-highlight">long</span> hair.</li>
+                                <li class="italic">We live in a <span class="adjective-highlight">big</span> house.</li>
+                                <li class="italic">He is a <span class="adjective-highlight">smart</span> student.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">后置定语</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">There is something <span class="adjective-highlight">wrong</span> with my car.</li>
+                                <li class="italic">He is a man <span class="adjective-highlight">worthy</span> of respect.</li>
+                                <li class="italic">We need a room <span class="adjective-highlight">large enough</span> for 50 people.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h4 class="text-xl font-semibold mt-8 mb-6 text-gray-800">2. 作表语 (Predicative)</h4>
+                    
+                    <p class="text-gray-600 mb-4">形容词作表语时，位于系动词之后，说明主语的状态或特征。</p>
+                    
+                    <div class="p-4 bg-light rounded-lg">
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="italic">The flowers are <span class="adjective-highlight">beautiful</span>.</li>
+                            <li class="italic">I feel <span class="adjective-highlight">happy</span> today.</li>
+                            <li class="italic">The water seems <span class="adjective-highlight">cold</span>.</li>
+                            <li class="italic">This book is <span class="adjective-highlight">interesting</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 其他成分 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 作宾语补足语 (Object Complement)</h4>
+                    
+                    <p class="text-gray-600 mb-4">形容词作宾语补足语时，补充说明宾语的状态或特征。</p>
+                    
+                    <div class="p-4 bg-light rounded-lg mb-6">
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="italic">We keep our classroom <span class="adjective-highlight">clean</span>.</li>
+                            <li class="italic">He made me <span class="adjective-highlight">angry</span>.</li>
+                            <li class="italic">They found the story <span class="adjective-highlight">boring</span>.</li>
+                            <li class="italic">I want my coffee <span class="adjective-highlight">hot</span>.</li>
+                        </ul>
+                    </div>
+                    
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 形容词的排列顺序</h4>
+                    
+                    <p class="text-gray-600 mb-4">多个形容词修饰同一个名词时，通常遵循以下顺序：</p>
+                    
+                    <div class="p-4 bg-light rounded-lg">
+                        <ol class="space-y-1 text-sm text-gray-600">
+                            <li>1. 限定词（冠词、物主代词、指示代词等）</li>
+                            <li>2. 表示数量的形容词</li>
+                            <li>3. 表示性质/特征的形容词（大小、长短、高低）</li>
+                            <li>4. 表示形状的形容词</li>
+                            <li>5. 表示年龄/新旧的形容词</li>
+                            <li>6. 表示颜色的形容词</li>
+                            <li>7. 表示国籍/来源的形容词</li>
+                            <li>8. 表示材料的形容词</li>
+                            <li>9. 表示用途的形容词</li>
+                        </ol>
+                        <p class="mt-3 italic">Example: a <span class="adjective-highlight">small round old red Chinese wooden</span> table</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 形容词的比较级和最高级 -->
+        <section id="comparison" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sort-amount-asc text-primary mr-3"></i>形容词的比较级和最高级
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 比较级和最高级的构成 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 构成规则</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">单音节和部分双音节形容词</h5>
+                            <ul class="space-y-3 text-sm">
+                                <li>
+                                    <p class="font-medium">• 一般直接加-er（比较级）和-est（最高级）</p>
+                                    <p class="text-gray-600 mt-1">tall → <span class="adjective-highlight">taller</span> → <span class="adjective-highlight">tallest</span></p>
+                                    <p class="text-gray-600">fast → <span class="adjective-highlight">faster</span> → <span class="adjective-highlight">fastest</span></p>
+                                </li>
+                                <li>
+                                    <p class="font-medium">• 以-e结尾的加-r和-st</p>
+                                    <p class="text-gray-600 mt-1">nice → <span class="adjective-highlight">nicer</span> → <span class="adjective-highlight">nicest</span></p>
+                                    <p class="text-gray-600">large → <span class="adjective-highlight">larger</span> → <span class="adjective-highlight">largest</span></p>
+                                </li>
+                                <li>
+                                    <p class="font-medium">• 以重读闭音节结尾且末尾只有一个辅音字母，双写该辅音字母后加-er和-est</p>
+                                    <p class="text-gray-600 mt-1">big → <span class="adjective-highlight">bigger</span> → <span class="adjective-highlight">biggest</span></p>
+                                    <p class="text-gray-600">hot → <span class="adjective-highlight">hotter</span> → <span class="adjective-highlight">hottest</span></p>
+                                </li>
+                                <li>
+                                    <p class="font-medium">• 以"辅音字母+y"结尾的，变y为i再加-er和-est</p>
+                                    <p class="text-gray-600 mt-1">happy → <span class="adjective-highlight">happier</span> → <span class="adjective-highlight">happiest</span></p>
+                                    <p class="text-gray-600">easy → <span class="adjective-highlight">easier</span> → <span class="adjective-highlight">easiest</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">多音节形容词和部分双音节形容词</h5>
+                            <ul class="space-y-3 text-sm">
+                                <li>
+                                    <p class="font-medium">• 在形容词前加more（比较级）和most（最高级）</p>
+                                    <p class="text-gray-600 mt-1">beautiful → <span class="adjective-highlight">more beautiful</span> → <span class="adjective-highlight">most beautiful</span></p>
+                                    <p class="text-gray-600">important → <span class="adjective-highlight">more important</span> → <span class="adjective-highlight">most important</span></p>
+                                    <p class="text-gray-600">difficult → <span class="adjective-highlight">more difficult</span> → <span class="adjective-highlight">most difficult</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">不规则变化</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>good/well → <span class="adjective-highlight">better</span> → <span class="adjective-highlight">best</span></li>
+                                <li>bad/ill → <span class="adjective-highlight">worse</span> → <span class="adjective-highlight">worst</span></li>
+                                <li>many/much → <span class="adjective-highlight">more</span> → <span class="adjective-highlight">most</span></li>
+                                <li>little → <span class="adjective-highlight">less</span> → <span class="adjective-highlight">least</span></li>
+                                <li>far → <span class="adjective-highlight">farther/further</span> → <span class="adjective-highlight">farthest/furthest</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 比较级和最高级的用法 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 用法</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">原级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示两者在某方面相同：as+形容词原级+as</li>
+                                <li class="italic">He is <span class="adjective-highlight">as tall as</span> his brother.</li>
+                                <li>• 表示两者在某方面不同：not as/so+形容词原级+as</li>
+                                <li class="italic">This book is <span class="adjective-highlight">not as interesting as</span> that one.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">比较级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示两者之间的比较：形容词比较级+than</li>
+                                <li class="italic">Summer is <span class="adjective-highlight">hotter than</span> spring.</li>
+                                <li>• 表示"越来越..."：比较级+and+比较级</li>
+                                <li class="italic">The weather is getting <span class="adjective-highlight">colder and colder</span>.</li>
+                                <li>• 表示"越...就越..."：the+比较级，the+比较级</li>
+                                <li class="italic"><span class="adjective-highlight">The harder</span> you study, <span class="adjective-highlight">the better</span> grades you will get.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">最高级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示三者或三者以上之间的比较，通常与of/in短语连用，前面加the</li>
+                                <li class="italic">She is <span class="adjective-highlight">the tallest</span> in her class.</li>
+                                <li class="italic">This is <span class="adjective-highlight">the most interesting</span> book of the three.</li>
+                                <li>• 表示"最...之一"：one of+the+最高级+复数名词</li>
+                                <li class="italic">Beijing is <span class="adjective-highlight">one of the largest</span> cities in China.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 形容词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>形容词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">She is a ______ (beautiful / beautifully) girl.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：beautiful</p>
+                        <p class="text-gray-600">解析：此处需要形容词修饰名词girl，beautiful是形容词，beautifully是副词，所以正确答案是beautiful。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的形容词位置</h4>
+                        <p class="italic text-gray-700 mb-4">I have ______ (something important / important something) to tell you.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：something important</p>
+                        <p class="text-gray-600">解析：形容词修饰不定代词时，形容词要放在不定代词之后，这是英语中的固定用法，所以正确形式是something important。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">This is ______ (my / mine) book. ______ (Your / Yours) is on the desk.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：my; Yours</p>
+                        <p class="text-gray-600">解析：第一个空后面有名词book，需要形容词性物主代词my；第二个空后面没有名词，需要名词性物主代词Yours，相当于your book。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的比较级形式</h4>
+                        <p class="italic text-gray-700 mb-4">This book is ______ (interesting / more interesting) than that one.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：more interesting</p>
+                        <p class="text-gray-600">解析：interesting是多音节形容词，其比较级形式是在前面加more，而不是加-er，所以正确答案是more interesting。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的最高级形式</h4>
+                        <p class="italic text-gray-700 mb-4">She is ______ (the tallest / tallest) girl in our class.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the tallest</p>
+                        <p class="text-gray-600">解析：形容词最高级前面通常要加定冠词the，本句中比较范围是in our class（三者或三者以上），所以用the tallest。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">There are ______ (few / a few) apples in the basket. We can eat them.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a few</p>
+                        <p class="text-gray-600">解析：a few表示"一些"，表肯定意义；few表示"很少，几乎没有"，表否定意义。根据句意"我们可以吃它们"，可知篮子里有一些苹果，所以用a few。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的复合形容词</h4>
+                        <p class="italic text-gray-700 mb-4">He is a ______ (well-known / well known) actor.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：well-known</p>
+                        <p class="text-gray-600">解析：复合形容词通常由连字符连接，well-known是一个复合形容词，表示"著名的"，在句中作定语修饰名词actor，所以正确形式是well-known。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的形容词顺序</h4>
+                        <p class="italic text-gray-700 mb-4">She has a ______ (red small / small red) bag.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：small red</p>
+                        <p class="text-gray-600">解析：多个形容词修饰同一个名词时，通常遵循"大小→颜色"的顺序，所以正确顺序是small red。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的比较结构</h4>
+                        <p class="italic text-gray-700 mb-4">Tom is ______ (as tall as / as taller as) his father.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：as tall as</p>
+                        <p class="text-gray-600">解析：表示两者在某方面相同时，用"as+形容词原级+as"结构，不能用比较级，所以正确答案是as tall as。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的分词形容词</h4>
+                        <p class="italic text-gray-700 mb-4">I am ______ (interested / interesting) in this ______ (interested / interesting) story.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：interested; interesting</p>
+                        <p class="text-gray-600">解析：interested表示"感兴趣的"，通常用来描述人的感受；interesting表示"有趣的"，通常用来描述事物的特征。所以正确答案是interested; interesting。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">He feels ______ (happy / happily) today because he passed the exam.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：happy</p>
+                        <p class="text-gray-600">解析：feel是系动词，后面接形容词作表语，happy是形容词，happily是副词，所以正确答案是happy。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的最高级形式</h4>
+                        <p class="italic text-gray-700 mb-4">This is ______ (the most difficult / most difficult) problem I have ever met.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the most difficult</p>
+                        <p class="text-gray-600">解析：difficult是多音节形容词，其最高级形式是在前面加most，并且最高级前面通常要加定冠词the，所以正确答案是the most difficult。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的比较结构</h4>
+                        <p class="italic text-gray-700 mb-4">______ (The more / More) you practice, ______ (the better / better) you will speak English.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The more; the better</p>
+                        <p class="text-gray-600">解析：表示"越...就越..."时，用"the+比较级，the+比较级"结构，这是固定用法，所以正确答案是The more; the better。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">There is ______ (little / a little) water in the bottle. We need to buy some.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：little</p>
+                        <p class="text-gray-600">解析：little表示"很少，几乎没有"，表否定意义；a little表示"一些"，表肯定意义。根据句意"我们需要买一些"，可知瓶子里几乎没有水了，所以用little。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">This is a ______ (five-years / five-year) plan.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：five-year</p>
+                        <p class="text-gray-600">解析：由"数词+名词"构成的复合形容词中，名词要用单数形式，并且中间用连字符连接，所以正确形式是five-year。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 选择正确的不规则比较级</h4>
+                        <p class="italic text-gray-700 mb-4">This book is ______ (better / gooder) than that one.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：better</p>
+                        <p class="text-gray-600">解析：good的比较级是不规则变化，为better，而不是gooder，所以正确答案是better。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意形容词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">这是我读过的最有趣的书。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is the most interesting book I have ever read.</p>
+                        <p class="text-gray-600">解析："最有趣的"要用形容词最高级the most interesting，因为比较范围是"我读过的（所有书）"，属于三者或三者以上的比较。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意形容词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">她和她姐姐一样漂亮。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She is as beautiful as her sister.</p>
+                        <p class="text-gray-600">解析：表示两者在某方面相同时，用"as+形容词原级+as"结构，"漂亮"用beautiful表示，所以正确翻译是She is as beautiful as her sister。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的形容词</h4>
+                        <p class="italic text-gray-700 mb-4">The weather is getting ______ (hotter and hotter / more and more hot).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：hotter and hotter</p>
+                        <p class="text-gray-600">解析：表示"越来越..."时，单音节形容词用"比较级+and+比较级"结构，hot的比较级是hotter，所以正确形式是hotter and hotter。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的形容词顺序</h4>
+                        <p class="italic text-gray-700 mb-4">He bought a ______ (new black leather / black new leather) jacket.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：new black leather</p>
+                        <p class="text-gray-600">解析：多个形容词修饰同一个名词时，通常遵循"新旧→颜色→材料"的顺序，所以正确顺序是new black leather。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-paint-brush text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语形容词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握形容词的分类、用法与比较级变化</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语句子种类完全指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .example-highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 3px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .sentence-type {
+                position: relative;
+                padding-left: 1.5rem;
+            }
+            .sentence-type::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0.3rem;
+                width: 0.75rem;
+                height: 0.75rem;
+                border-radius: 50%;
+            }
+            .declarative::before {
+                background-color: #3B82F6;
+            }
+            .interrogative::before {
+                background-color: #10B981;
+            }
+            .imperative::before {
+                background-color: #F59E0B;
+            }
+            .exclamatory::before {
+                background-color: #EF4444;
+            }
+            .inverted::before {
+                background-color: #8B5CF6;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-comment-o text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-dark">英语句子种类</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#by-structure" class="hover:text-primary transition-colors">按结构分类</a>
+                <a href="#by-purpose" class="hover:text-primary transition-colors">按用途分类</a>
+                <a href="#inverted" class="hover:text-primary transition-colors">倒装句</a>
+                <a href="#examples" class="hover:text-primary transition-colors">场景示例</a>
+                <a href="#test" class="hover:text-primary transition-colors">练习题</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部介绍 -->
+        <div class="text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-dark mb-4 text-shadow">英语句子种类详解</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto text-lg">英语句子可按结构和用途分为不同种类，掌握这些分类有助于理解句子功能和正确运用各种句式进行交流。</p>
+        </div>
+
+        <!-- 按结构分类部分 -->
+        <section id="by-structure" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-sitemap mr-3"></i>按结构分类的句子
+            </h3>
+            
+            <p class="mb-6 text-lg">根据句子结构的复杂程度，英语句子可分为四类：</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 简单句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-minus"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">1. 简单句 (Simple Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">定义</h5>
+                        <p class="text-gray-600">只包含一个主谓结构（一套主语和谓语），表达一个完整意思的句子。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">结构特点</h5>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded">主语 + 谓语 (+ 其他成分)</p>
+                        <p class="text-gray-600 mt-2">只有一个独立分句，没有从句</p>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><em>The sun rises in the east.</em></li>
+                            <li><em>She reads books every evening.</em></li>
+                            <li><em>They played football and went swimming.</em></li>
+                            <li><em>My brother and I study in the same school.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 并列句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-plus"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">2. 并列句 (Compound Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">定义</h5>
+                        <p class="text-gray-600">由两个或两个以上独立分句（简单句）通过并列连词连接而成的句子。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">结构特点</h5>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded">简单句 + 并列连词 + 简单句</p>
+                        <div class="mt-2">
+                            <p class="text-gray-600">常用并列连词：</p>
+                            <div class="grid grid-cols-2 gap-1 mt-1">
+                                <span>and（和，并且）</span>
+                                <span>but（但是）</span>
+                                <span>or（或者，否则）</span>
+                                <span>so（因此）</span>
+                                <span>for（因为）</span>
+                                <span>yet（然而）</span>
+                                <span>nor（也不）</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><em>I like coffee, <span class="example-highlight">but</span> she likes tea.</em></li>
+                            <li><em>He finished his homework, <span class="example-highlight">and</span> then he watched TV.</em></li>
+                            <li><em>You can stay here, <span class="example-highlight">or</span> you can leave with us.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 复合句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-arrow-right"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">3. 复合句 (Complex Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">定义</h5>
+                        <p class="text-gray-600">由一个主句（独立分句）和一个或多个从句（从属分句）构成的句子，从句需要连接词引导。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">结构特点</h5>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded">主句 + 从属连词 + 从句</p>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded mt-1">从属连词 + 从句 + 主句</p>
+                        <div class="mt-2">
+                            <p class="text-gray-600">常见从句类型：</p>
+                            <div class="grid grid-cols-2 gap-1 mt-1">
+                                <span>主语从句</span>
+                                <span>宾语从句</span>
+                                <span>定语从句</span>
+                                <span>状语从句</span>
+                                <span>表语从句</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><em>I know <span class="example-highlight">that he is honest</span>.</em>（宾语从句）</li>
+                            <li><em><span class="example-highlight">When it rains</span>, the ground becomes wet.</em>（状语从句）</li>
+                            <li><em>This is the house <span class="example-highlight">where I was born</span>.</em>（定语从句）</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 并列复合句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-code-fork"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">4. 并列复合句 (Compound-Complex Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">定义</h5>
+                        <p class="text-gray-600">包含两个或两个以上主句（独立分句）和一个或多个从句（从属分句）的句子，是并列句和复合句的结合。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">结构特点</h5>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded">主句 + 并列连词 + 主句 + 从句</p>
+                        <p class="text-gray-600 font-mono bg-gray-50 p-2 rounded mt-1">主句(含从句) + 并列连词 + 主句(含从句)</p>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><em>I will go to the park <span class="example-highlight">if it doesn't rain</span>, <span class="example-highlight">and</span> my brother will come with me.</em></li>
+                            <li><em>She said <span class="example-highlight">she would help us</span>, <span class="example-highlight">but</span> she didn't appear <span class="example-highlight">when we needed her</span>.</em></li>
+                            <li><em><span class="example-highlight">Although he was tired</span>, he finished his work, <span class="example-highlight">so</span> he could enjoy his weekend.</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 按用途分类部分 -->
+        <section id="by-purpose" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-bullseye mr-3"></i>按用途分类的句子
+            </h3>
+            
+            <p class="mb-6 text-lg">根据句子在交流中的功能和用途，英语句子可分为四类：</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 陈述句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-check"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">1. 陈述句 (Declarative Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                        <p class="text-gray-600">用来陈述事实、提出看法或说明情况，是最常用的句子类型。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">特点</h5>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                            <li>句末用句号(.)结尾</li>
+                            <li>主语通常在谓语之前</li>
+                            <li>分为肯定句和否定句</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="sentence-type declarative"><em>Water boils at 100 degrees Celsius.</em></li>
+                            <li class="sentence-type declarative"><em>She works in a multinational company.</em></li>
+                            <li class="sentence-type declarative"><em>They don't like spicy food.</em></li>
+                            <li class="sentence-type declarative"><em>It is not going to rain tomorrow.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 疑问句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-question"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">2. 疑问句 (Interrogative Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                        <p class="text-gray-600">用来提出问题，寻求信息或确认某事。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">类型与特点</h5>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-2">
+                            <li>
+                                <span class="font-medium">一般疑问句</span>：Be动词/助动词/情态动词置于句首
+                                <p class="text-sm mt-1"><em>Do you speak English?</em></p>
+                            </li>
+                            <li>
+                                <span class="font-medium">特殊疑问句</span>：以疑问词(what, who, how等)开头
+                                <p class="text-sm mt-1"><em>Where do you live?</em></p>
+                            </li>
+                            <li>
+                                <span class="font-medium">选择疑问句</span>：提供选项，用or连接
+                                <p class="text-sm mt-1"><em>Would you like tea or coffee?</em></p>
+                            </li>
+                            <li>
+                                <span class="font-medium">反意疑问句</span>：陈述句+简短疑问
+                                <p class="text-sm mt-1"><em>You like music, don't you?</em></p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="sentence-type interrogative"><em>Is this your book?</em></li>
+                            <li class="sentence-type interrogative"><em>How often do you exercise?</em></li>
+                            <li class="sentence-type interrogative"><em>Did you go to the park or stay at home?</em></li>
+                            <li class="sentence-type interrogative"><em>He can swim, can't he?</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 祈使句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-exclamation"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">3. 祈使句 (Imperative Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                        <p class="text-gray-600">用来发出命令、提出请求、给予建议或发出警告。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">特点</h5>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                            <li>通常省略主语(you)</li>
+                            <li>以动词原形开头</li>
+                            <li>句末常用句号(.)或感叹号(!)</li>
+                            <li>可加please使语气委婉</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="sentence-type imperative"><em>Close the door, please.</em></li>
+                            <li class="sentence-type imperative"><em>Don't smoke in public places.</em></li>
+                            <li class="sentence-type imperative"><em>Be quiet in the library!</em></li>
+                            <li class="sentence-type imperative"><em>Let's go for a walk after dinner.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 感叹句 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-red-500 flex items-center justify-center text-white mr-3">
+                            <i class="fa fa-heart"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-dark">4. 感叹句 (Exclamatory Sentence)</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                        <p class="text-gray-600">用来表达强烈的情感，如惊讶、喜悦、愤怒、赞叹等。</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-2">
+                            <li>
+                                <span class="font-medium">What引导</span>：修饰名词
+                                <p class="text-sm mt-1 font-mono">What + (a/an) + 形容词 + 名词 + (主语 + 谓语)!</p>
+                                <p class="text-sm mt-1"><em>What a beautiful day it is!</em></p>
+                            </li>
+                            <li>
+                                <span class="font-medium">How引导</span>：修饰形容词、副词或动词
+                                <p class="text-sm mt-1 font-mono">How + 形容词/副词 + (主语 + 谓语)!</p>
+                                <p class="text-sm mt-1"><em>How quickly he runs!</em></p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="sentence-type exclamatory"><em>What an interesting movie!</em></li>
+                            <li class="sentence-type exclamatory"><em>How clever the boy is!</em></li>
+                            <li class="sentence-type exclamatory"><em>What wonderful news this is!</em></li>
+                            <li class="sentence-type exclamatory"><em>How fast time flies!</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新增：倒装句部分 -->
+        <section id="inverted" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-exchange mr-3"></i>倒装句 (Inverted Sentence)
+            </h3>
+            
+            <p class="mb-6 text-lg">倒装句并非独立的句子种类，而是一种句子结构变化（将谓语动词置于主语之前），主要用于强调或符合特定语法规则。</p>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                <h4 class="text-xl font-semibold mb-4 text-dark">倒装句的类型与用法</h4>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- 完全倒装 -->
+                    <div class="border-b border-gray-100 pb-6 md:border-b-0">
+                        <h5 class="font-medium text-purple-600 mb-3 flex items-center">
+                            <i class="fa fa-arrow-down mr-2"></i>完全倒装 (Full Inversion)
+                        </h5>
+                        <p class="text-gray-600 mb-3">谓语动词完全置于主语之前，常见于以下情况：</p>
+                        <ul class="space-y-3">
+                            <li>
+                                <p class="font-medium">以here, there, out, in, up, down等副词开头</p>
+                                <p class="text-gray-600 italic mb-1">正常：A car <span class="example-highlight">came</span> here.</p>
+                                <p class="text-gray-600 italic sentence-type inverted">倒装：Here <span class="example-highlight">came</span> a car.</p>
+                            </li>
+                            <li>
+                                <p class="font-medium">以介词短语开头强调地点</p>
+                                <p class="text-gray-600 italic mb-1">正常：A small village <span class="example-highlight">lies</span> at the foot of the mountain.</p>
+                                <p class="text-gray-600 italic sentence-type inverted">倒装：At the foot of the mountain <span class="example-highlight">lies</span> a small village.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 部分倒装 -->
+                    <div>
+                        <h5 class="font-medium text-purple-600 mb-3 flex items-center">
+                            <i class="fa fa-arrow-right mr-2"></i>部分倒装 (Partial Inversion)
+                        </h5>
+                        <p class="text-gray-600 mb-3">仅助动词/情态动词置于主语之前，常见于以下情况：</p>
+                        <ul class="space-y-3">
+                            <li>
+                                <p class="font-medium">否定副词开头（never, seldom, hardly等）</p>
+                                <p class="text-gray-600 italic mb-1">正常：I <span class="example-highlight">have never seen</span> such a beautiful place.</p>
+                                <p class="text-gray-600 italic sentence-type inverted">倒装：Never <span class="example-highlight">have I seen</span> such a beautiful place.</p>
+                            </li>
+                            <li>
+                                <p class="font-medium">以so, neither/nor开头表示"也..."</p>
+                                <p class="text-gray-600 italic mb-1">正常：She likes music, and I <span class="example-highlight">like</span> music too.</p>
+                                <p class="text-gray-600 italic sentence-type inverted">倒装：She likes music, and so <span class="example-highlight">do I</span>.</p>
+                            </li>
+                            <li>
+                                <p class="font-medium">虚拟条件句省略if时</p>
+                                <p class="text-gray-600 italic mb-1">正常：If I <span class="example-highlight">were</span> you, I would try again.</p>
+                                <p class="text-gray-600 italic sentence-type inverted">倒装：Were I you, I would try again.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                    <i class="fa fa-lightbulb-o text-yellow-500 mr-2"></i>倒装句注意事项
+                </h4>
+                
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex">
+                        <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                        <div>
+                            <p class="font-medium">主语为代词时，通常不倒装</p>
+                            <p class="text-gray-600 text-sm italic">Here <span class="example-highlight">he comes</span>.（而非Here comes he.）</p>
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                        <div>
+                            <p class="font-medium">倒装句的时态需保持一致</p>
+                            <p class="text-gray-600 text-sm italic">Seldom <span class="example-highlight">did she go</span> to the cinema last year.</p>
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                        <div>
+                            <p class="font-medium">部分倒装中，实义动词仍位于主语之后</p>
+                            <p class="text-gray-600 text-sm italic">Hardly <span class="example-highlight">had we started</span> when it began to rain.</p>
+                        </div>
+                    </li>
+                    <li class="flex">
+                        <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                        <div>
+                            <p class="font-medium">倒装句主要用于正式文体或文学作品中，口语中较少使用</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 场景示例部分 -->
+        <section id="examples" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-file-text-o mr-3"></i>不同场景中的句子种类应用
+            </h3>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 日常对话 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-comments text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">日常对话</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li><span class="font-medium">陈述句：</span><em>I'm going to the supermarket.</em></li>
+                        <li><span class="font-medium">疑问句：</span><em>Can you buy some milk for me?</em></li>
+                        <li><span class="font-medium">祈使句：</span><em>Don't forget the bread.</em></li>
+                        <li><span class="font-medium">感叹句：</span><em>What a good idea!</em></li>
+                        <li><span class="font-medium">复合句：</span><em>I'll call you when I arrive home.</em></li>
+                    </ul>
+                </div>
+                
+                <!-- 课堂场景 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-graduation-cap text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">课堂场景</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li><span class="font-medium">陈述句：</span><em>The Earth revolves around the Sun.</em></li>
+                        <li><span class="font-medium">疑问句：</span><em>Who can answer this question?</em></li>
+                        <li><span class="font-medium">祈使句：</span><em>Open your books to page 45.</em></li>
+                        <li><span class="font-medium">简单句：</span><em>Water consists of hydrogen and oxygen.</em></li>
+                        <li><span class="font-medium">并列句：</span><em>Take notes, and review them regularly.</em></li>
+                    </ul>
+                </div>
+                
+                <!-- 正式写作 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="flex items-center mb-4">
+                        <i class="fa fa-pencil-square-o text-primary text-xl mr-2"></i>
+                        <h4 class="text-lg font-semibold text-dark">正式写作</h4>
+                    </div>
+                    
+                    <ul class="space-y-3 text-gray-700">
+                        <li><span class="font-medium">复合句：</span><em>Although the experiment was complex, it yielded significant results.</em></li>
+                        <li><span class="font-medium">并列复合句：</span><em>Researchers analyzed the data, and they concluded that the hypothesis was valid because the evidence was compelling.</em></li>
+                        <li><span class="font-medium">倒装句：</span><em>Never before has such a breakthrough been achieved in this field.</em></li>
+                        <li><span class="font-medium">感叹句：</span><em>What remarkable progress we have made in the past decade!</em></li>
+                        <li><span class="font-medium">陈述句：</span><em>The results indicate a strong correlation between the two variables.</em></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 练习题部分 -->
+        <section id="test" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-pencil mr-3"></i>练习题（共15题）
+            </h3>
+            
+            <!-- 1-5题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">1. 判断句子类型（按用途）</h3>
+                        <p class="italic text-gray-700 mb-4">She works as a software engineer in Beijing.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：陈述句 (Declarative Sentence)</p>
+                        <p class="text-gray-600">解析：该句陈述一个事实，句末用句号，符合陈述句特征。</p>
+                    </div>
+                </div>
+
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">2. 判断句子类型（按结构）</h3>
+                        <p class="italic text-gray-700 mb-4">I like coffee, but my sister prefers tea.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：并列句 (Compound Sentence)</p>
+                        <p class="text-gray-600">解析：该句由两个简单句通过并列连词"but"连接而成，属于并列句。</p>
+                    </div>
+                </div>
+
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">3. 将下列陈述句改为一般疑问句</h3>
+                        <p class="italic text-gray-700 mb-4">They will attend the meeting tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Will they attend the meeting tomorrow?</p>
+                        <p class="text-gray-600">解析：一般将来时的陈述句变疑问句时，将助动词will提到主语之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">4. 用What或How改写为感叹句</h3>
+                        <p class="italic text-gray-700 mb-4">The weather is beautiful today.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How beautiful the weather is today! / What beautiful weather it is today!</p>
+                        <p class="text-gray-600">解析：修饰形容词beautiful用how；修饰名词weather用what，weather是不可数名词，不加a。</p>
+                    </div>
+                </div>
+
+                <!-- 题5（新增倒装句练习） -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">5. 将下列句子改为完全倒装句</h3>
+                        <p class="italic text-gray-700 mb-4">A group of children rushed out of the classroom.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Out rushed a group of children from the classroom.</p>
+                        <p class="text-gray-600">解析：以副词out开头的句子可进行完全倒装，将谓语动词rushed置于主语之前。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6-10题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">6. 将下列句子改为否定句</h3>
+                        <p class="italic text-gray-700 mb-4">She has lunch at the company cafeteria every day.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She doesn't have lunch at the company cafeteria every day.</p>
+                        <p class="text-gray-600">解析：一般现在时、主语是第三人称单数的否定句，需加助动词doesn't，动词还原为原形。</p>
+                    </div>
+                </div>
+
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">7. 选择正确的反意疑问句结尾</h3>
+                        <p class="italic text-gray-700 mb-4">He didn't attend the meeting, ______?</p>
+                        <p class="italic text-gray-700 mb-4">A. did he B. didn't he C. does he</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：反意疑问句遵循"前否后肯"原则，前面是否定句，后面用肯定形式，且时态一致。</p>
+                    </div>
+                </div>
+
+                <!-- 题8（新增倒装句练习） -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">8. 将下列句子改为部分倒装句</h3>
+                        <p class="italic text-gray-700 mb-4">We have never faced such a difficult challenge.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Never have we faced such a difficult challenge.</p>
+                        <p class="text-gray-600">解析：否定副词never位于句首时，句子需用部分倒装，将助动词have置于主语we之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">9. 用合适的并列连词填空</h3>
+                        <p class="italic text-gray-700 mb-4">I wanted to buy a new car, ______ I didn't have enough money.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：but</p>
+                        <p class="text-gray-600">解析：前后两个分句之间是转折关系，因此用but连接。</p>
+                    </div>
+                </div>
+
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">10. 判断下列句子属于哪种从句类型</h3>
+                        <p class="italic text-gray-700 mb-4">I don't know where she lives.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：宾语从句</p>
+                        <p class="text-gray-600">解析：where引导的从句在句中作动词know的宾语，因此是宾语从句。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11-15题 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">11. 将下列两个简单句合并为并列句</h3>
+                        <p class="italic text-gray-700 mb-2">She is good at English. Her brother is good at math.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She is good at English, and her brother is good at math.</p>
+                        <p class="text-gray-600">解析：两个简单句之间是并列关系，用并列连词and连接，构成并列句。</p>
+                    </div>
+                </div>
+
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">12. 将下列两个简单句合并为复合句</h3>
+                        <p class="italic text-gray-700 mb-2">He will come back. I don't know the time.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I don't know the time when he will come back.</p>
+                        <p class="text-gray-600">解析：用when引导定语从句修饰the time，合并为主句+从句的复合句结构。</p>
+                    </div>
+                </div>
+
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">13. 翻译句子（使用感叹句）</h3>
+                        <p class="italic text-gray-700 mb-4">他们跑得真快啊！</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How fast they run!</p>
+                        <p class="text-gray-600">解析：修饰副词fast用how引导感叹句，结构为"How + 副词 + 主语 + 谓语!"。</p>
+                    </div>
+                </div>
+
+                <!-- 题14（新增倒装句练习） -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">14. 翻译句子（使用倒装句）</h3>
+                        <p class="italic text-gray-700 mb-4">我不仅完成了作业，还帮妈妈做了家务。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Not only did I finish my homework, but I also helped my mother with housework.</p>
+                        <p class="text-gray-600">解析："not only...but also..."结构中，not only位于句首时，前半句需用部分倒装，将助动词did置于主语I之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover md:col-span-2">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">15. 分析下列句子（指出按结构和用途的类型）</h3>
+                        <p class="italic text-gray-700 mb-4">If you finish your work early, you can go home, but you must tell the manager before leaving.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-2">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600 space-y-2">
+                            <li><span class="font-medium">按结构分类：</span>并列复合句 (Compound-Complex Sentence)</li>
+                            <li><span class="font-medium">按用途分类：</span>陈述句 (Declarative Sentence)</li>
+                            <li><span class="font-medium">分析：</span>该句包含一个条件状语从句(If you finish your work early)和两个通过but连接的主句，因此是并列复合句；从用途上看，该句陈述一种情况，属于陈述句。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-comment-o text-primary text-xl"></i>
+                        <span class="font-bold">英语句子种类学习指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">掌握句子分类，提升语言运用能力</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-question-circle"></i> 帮助
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-envelope"></i> 联系我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 解析答案的显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

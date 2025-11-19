@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语定语从句完全指南 | Relative Clauses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#059669',
+                        secondary: '#10B981',
+                        accent: '#34D399',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .relative-pronoun {
+                color: #059669;
+                font-weight: bold;
+            }
+            .antecedent {
+                background-color: rgba(5, 150, 105, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .rule-box {
+                border-left: 4px solid #059669;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.15);
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+            .restrictive {
+                position: relative;
+                padding: 0 8px;
+            }
+            .non-restrictive {
+                position: relative;
+                padding: 0 8px;
+            }
+            .restrictive:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 2px;
+                background-color: #10B981;
+            }
+            .non-restrictive:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 2px;
+                background-color: #34D399;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-list-alt text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语定语从句指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#pronouns" class="text-gray-600 hover:text-primary transition-colors">关系代词</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">从句类型</a>
+                <a href="#rules" class="text-gray-600 hover:text-primary transition-colors">规则</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语定语从句详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握定语从句的构成、关系代词用法和分类规则</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>定语从句修饰名词或代词，由关系代词连接，分为限制性和非限制性两种</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>定语从句概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是定语从句？</h4>
+                        <p class="text-gray-600 mb-4">定语从句(Relative Clause)是一种<strong>形容词性从句</strong>，在复合句中修饰名词或代词，相当于形容词的作用，用来提供关于被修饰词的更多信息。</p>
+                        <p class="text-gray-600 mb-4">定语从句不能独立成句，必须依附于一个主句中的名词或代词（称为先行词），并通过关系代词或关系副词与先行词连接。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">定语从句的核心要素</h5>
+                            <div class="space-y-3">
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">1. 先行词 (Antecedent)</p>
+                                    <p class="italic">The <span class="antecedent">book</span> that I read is interesting.</p>
+                                    <p class="text-xs text-gray-600 mt-1">被定语从句修饰的名词或代词</p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">2. 关系词 (Relative Word)</p>
+                                    <p class="italic">The book <span class="relative-pronoun">that</span> I read is interesting.</p>
+                                    <p class="text-xs text-gray-600 mt-1">连接主句和定语从句的词，同时在从句中充当一定成分</p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">3. 定语从句本身</p>
+                                    <p class="italic">The book that <span class="restrictive">I read</span> is interesting.</p>
+                                    <p class="text-xs text-gray-600 mt-1">包含完整主谓结构，修饰先行词的从句部分</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">定语从句的作用与特点</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">提供额外信息</p>
+                                    <p class="text-sm text-gray-600">补充说明先行词的特征、性质或状态</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">关系词的双重作用</p>
+                                    <p class="text-sm text-gray-600">既连接主句和从句，又在从句中充当主语、宾语等成分</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">位置固定</p>
+                                    <p class="text-sm text-gray-600">通常紧跟在先行词之后，不能随意放置</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">有限制和非限制之分</p>
+                                    <p class="text-sm text-gray-600">限制性定语从句与先行词关系密切，非限制性则为补充说明</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-3">定语从句 vs 形容词</h5>
+                            <div class="grid grid-cols-2 gap-3 text-sm">
+                                <div>
+                                    <p class="text-gray-500">用形容词修饰</p>
+                                    <p class="italic">a <span class="antecedent">red</span> car</p>
+                                    <p class="italic">an <span class="antecedent">interesting</span> book</p>
+                                </div>
+                                <div>
+                                    <p class="text-gray-500">用定语从句修饰</p>
+                                    <p class="italic">a car <span class="relative-pronoun">that</span> is red</p>
+                                    <p class="italic">a book <span class="relative-pronoun">that</span> interests me</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关系代词和关系副词 -->
+        <section id="pronouns" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-link text-primary mr-3"></i>关系代词和关系副词
+            </h3>
+            
+            <p class="text-gray-600 mb-6">关系词(Relative Words)是连接先行词和定语从句的桥梁，同时在从句中充当一定的句子成分。主要分为关系代词和关系副词两类：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">关系代词 (Relative Pronouns)</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">who</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指人</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作主语或宾语，指人</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The man <span class="relative-pronoun">who</span> <span class="restrictive">is standing there</span> is my teacher.（作主语）</p>
+                                <p class="italic">The girl <span class="relative-pronoun">who</span> <span class="restrictive">we met yesterday</span> is his sister.（作宾语）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">whom</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指人</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作宾语，指人，较正式，口语中常用who代替</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The boy <span class="relative-pronoun">whom</span> <span class="restrictive">you helped</span> is my brother.（作宾语）</p>
+                                <p class="italic text-gray-500">* 在限制性定语从句中作宾语时可省略</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">which</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指物</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作主语或宾语，指物</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The book <span class="relative-pronoun">which</span> <span class="restrictive">lies on the desk</span> is mine.（作主语）</p>
+                                <p class="italic">The car <span class="relative-pronoun">which</span> <span class="restrictive">he bought</span> is new.（作宾语）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">that</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指人/物</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作主语或宾语，既可指人也可指物</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The girl <span class="relative-pronoun">that</span> <span class="restrictive">sits next to me</span> is my friend.（指人，作主语）</p>
+                                <p class="italic">The pen <span class="relative-pronoun">that</span> <span class="restrictive">I lost</span> was expensive.（指物，作宾语）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">whose</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指所有格</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作定语，表示所属关系，既可指人也可指物</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The man <span class="relative-pronoun">whose</span> <span class="restrictive">son is a doctor</span> lives here.（指人）</p>
+                                <p class="italic">The house <span class="relative-pronoun">whose</span> <span class="restrictive">windows are broken</span> is empty.（指物）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">关系副词 (Relative Adverbs)</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">when</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指时间</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作时间状语，相当于"介词+which"</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">I remember the day <span class="relative-pronoun">when</span> <span class="restrictive">we first met</span>.（= on which）</p>
+                                <p class="italic">Do you know the year <span class="relative-pronoun">when</span> <span class="restrictive">he was born</span>?（= in which）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">where</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指地点</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作地点状语，相当于"介词+which"</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">This is the school <span class="relative-pronoun">where</span> <span class="restrictive">I studied</span>.（= in which）</p>
+                                <p class="italic">He showed me the house <span class="relative-pronoun">where</span> <span class="restrictive">he lived</span>.（= in which）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="font-medium text-gray-800"><span class="relative-pronoun">why</span></h5>
+                                <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">指原因</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">在从句中作原因状语，相当于"for which"，通常修饰reason</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">Do you know the reason <span class="relative-pronoun">why</span> <span class="restrictive">he was late</span>?（= for which）</p>
+                                <p class="italic">The reason <span class="relative-pronoun">why</span> <span class="restrictive">she cried</span> is unknown.（= for which）</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-primary/5 rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-3">that与which的使用区别</h5>
+                        <p class="text-sm text-gray-600 mb-3">以下情况通常用that而不用which：</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <span>先行词是不定代词all, something, nothing等</span>
+                                <p class="italic ml-2">I will tell you all <span class="relative-pronoun">that</span> I know.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <span>先行词被形容词最高级修饰</span>
+                                <p class="italic ml-2">This is the best film <span class="relative-pronoun">that</span> I have seen.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <span>先行词被序数词修饰</span>
+                                <p class="italic ml-2">The first thing <span class="relative-pronoun">that</span> we should do is to work hard.</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <span>先行词既有人又有物</span>
+                                <p class="italic ml-2">I remember the people and places <span class="relative-pronoun">that</span> I visited.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 定语从句的类型 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sort text-primary mr-3"></i>定语从句的类型
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mr-4">
+                            <i class="fa fa-check-square-o text-primary text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-gray-800">限制性定语从句 (Restrictive Clauses)</h4>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-6">限制性定语从句与先行词关系密切，是先行词不可缺少的部分，用来明确先行词的范围或特征，如果去掉会影响句子的意思。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-3 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-2">主要特征</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 没有逗号与主句隔开</li>
+                                <li>• 是先行词不可缺少的部分</li>
+                                <li>• 关系代词在从句中作宾语时可省略</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-3">例句</h5>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm italic mb-1">The students <span class="relative-pronoun">who</span> <span class="restrictive">study hard</span> will pass the exam.</p>
+                                    <p class="text-xs text-gray-500">（修饰students，明确是"努力学习的学生"）</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm italic mb-1">I have a book <span class="relative-pronoun">that</span> <span class="restrictive">you might like</span>.</p>
+                                    <p class="text-xs text-gray-500">（修饰book，that在从句中作宾语，可省略）</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm italic mb-1">This is the place <span class="relative-pronoun">where</span> <span class="restrictive">we met</span>.</p>
+                                    <p class="text-xs text-gray-500">（修饰place，明确是"我们相遇的地方"）</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mr-4">
+                            <i class="fa fa-square-o text-primary text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold text-gray-800">非限制性定语从句 (Non-restrictive Clauses)</h4>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-6">非限制性定语从句是对先行词的补充说明，去掉后不会影响句子的基本意思。通常修饰专有名词或已被限定的普通名词。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-3 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-2">主要特征</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 有逗号与主句隔开</li>
+                                <li>• 是先行词的补充说明，不是必需的</li>
+                                <li>• 关系代词不能省略，且不能用that</li>
+                                <li>• 可以修饰整个主句</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-3">例句</h5>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="text-sm italic mb-1">My brother, <span class="relative-pronoun">who</span> <span class="non-restrictive">lives in Beijing</span>, is a doctor.</p>
+                                    <p class="text-xs text-gray-500">（补充说明brother的情况，有逗号隔开）</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm italic mb-1">We visited Paris, <span class="relative-pronoun">which</span> <span class="non-restrictive">is a beautiful city</span>.</p>
+                                    <p class="text-xs text-gray-500">（补充说明Paris，不能用that）</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm italic mb-1">He passed the exam, <span class="relative-pronoun">which</span> <span class="non-restrictive">surprised us all</span>.</p>
+                                    <p class="text-xs text-gray-500">（修饰整个主句，说明"他通过考试"这件事）</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">限制性与非限制性定语从句对比</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">特征</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">限制性定语从句</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">非限制性定语从句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">标点符号</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">无逗号</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">有逗号隔开</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">与先行词关系</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">关系密切，不可缺少</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">补充说明，可有可无</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">关系代词that</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">可以使用</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">不能使用</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">关系代词省略</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">作宾语时可省略</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">不能省略</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">修饰对象</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">通常修饰普通名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">可修饰专有名词或整个句子</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">例句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">The girl <span class="relative-pronoun">who</span> sits here is my friend.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Mary, <span class="relative-pronoun">who</span> sits here, is my friend.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 定语从句的规则与注意事项 -->
+        <section id="rules" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-exclamation-circle text-primary mr-3"></i>定语从句的规则与注意事项
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">关系代词的省略规则</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">可以省略的情况</h5>
+                            <p class="text-sm text-gray-600 mb-2">在限制性定语从句中，关系代词作宾语时可以省略：</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">The book <span class="relative-pronoun">(that/which)</span> <span class="restrictive">I bought</span> is interesting.</p>
+                                <p class="italic">The man <span class="relative-pronoun">(who/whom)</span> <span class="restrictive">you met</span> is my boss.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">不能省略的情况</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>关系代词作主语时：</span>
+                                </li>
+                                <li class="italic ml-6 text-sm">The girl <span class="relative-pronoun">who</span> is standing there is my sister.（不能省略who）</li>
+                                
+                                <li class="flex items-start mt-3">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>在非限制性定语从句中：</span>
+                                </li>
+                                <li class="italic ml-6 text-sm">My brother, <span class="relative-pronoun">who</span> lives in Shanghai, is a teacher.（不能省略who）</li>
+                                
+                                <li class="flex items-start mt-3">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>关系代词是whose时：</span>
+                                </li>
+                                <li class="italic ml-6 text-sm">The boy <span class="relative-pronoun">whose</span> father is a doctor is my friend.（不能省略whose）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">常见错误与注意事项</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 重复使用代词</h5>
+                            <p class="text-sm text-gray-600 mb-2">关系代词已在从句中充当成分，不可再用其他代词重复指代先行词</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× I know the man who he is a teacher.</p>
+                                <p class="text-green-600 italic">√ I know the man who is a teacher.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 介词位置错误</h5>
+                            <p class="text-sm text-gray-600 mb-2">当关系代词作介词宾语时，介词可放在关系代词前或句末</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="italic">This is the book <span class="relative-pronoun">which</span> I told you <span class="text-primary">about</span>.</p>
+                                <p class="italic">This is the book <span class="text-primary">about</span> <span class="relative-pronoun">which</span> I told you.</p>
+                                <p class="text-red-500 italic mt-1">× This is the book about that I told you.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 混淆关系代词和关系副词</h5>
+                            <p class="text-sm text-gray-600 mb-2">根据在从句中充当的成分选择关系词，作状语用副词，作主语/宾语用代词</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× This is the place which I was born.</p>
+                                <p class="text-green-600 italic">√ This is the place where I was born.</p>
+                                <p class="text-red-500 italic mt-1">× I remember the day when we spent together.</p>
+                                <p class="text-green-600 italic">√ I remember the day that we spent together.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 非限制性定语从句中使用that</h5>
+                            <p class="text-sm text-gray-600 mb-2">非限制性定语从句中不能使用that，只能用who/which等</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× My sister, that lives in Beijing, is a doctor.</p>
+                                <p class="text-green-600 italic">√ My sister, who lives in Beijing, is a doctor.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 定语从句练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>定语从句练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 用合适的关系代词填空</h4>
+                        <p class="italic text-gray-700 mb-4">The girl ______ is sitting there is my sister.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：who 或 that</p>
+                        <p class="text-gray-600">解析：先行词是指人的the girl，关系代词在从句中作主语，所以可用who或that。句意为"坐在那里的女孩是我妹妹。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 用合适的关系代词填空</h4>
+                        <p class="italic text-gray-700 mb-4">The book ______ I bought yesterday is very interesting.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：that 或 which 或 省略</p>
+                        <p class="text-gray-600">解析：先行词是指物的the book，关系代词在从句中作宾语，所以可用that、which或省略。句意为"我昨天买的那本书很有趣。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 用合适的关系代词填空</h4>
+                        <p class="italic text-gray-700 mb-4">This is the man ______ house was burned down.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：whose</p>
+                        <p class="text-gray-600">解析：关系代词在从句中表示所属关系，修饰house，所以用whose。句意为"这就是那个房子被烧毁的男人。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 用合适的关系副词填空</h4>
+                        <p class="italic text-gray-700 mb-4">I remember the day ______ we first met.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：when</p>
+                        <p class="text-gray-600">解析：先行词是表示时间的the day，关系词在从句中作时间状语，所以用when。句意为"我记得我们第一次见面的那一天。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 用合适的关系副词填空</h4>
+                        <p class="italic text-gray-700 mb-4">This is the school ______ I studied when I was young.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：where</p>
+                        <p class="text-gray-600">解析：先行词是表示地点的the school，关系词在从句中作地点状语，所以用where。句意为"这是我小时候读书的学校。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. The man who he is standing there is my uncle. <br> B. The man who is standing there is my uncle.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：关系代词who已经在从句中作主语，不需要再用he重复作主语，选项A多了多余的he，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. This is the best film that I have ever seen. <br> B. This is the best film which I have ever seen.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：先行词被形容词最高级best修饰时，关系代词应该用that而不是which，所以选项A正确。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 将两个句子合并为含定语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">I know the girl. She is talking to Tom.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I know the girl who/that is talking to Tom.</p>
+                        <p class="text-gray-600">解析：先行词是the girl（指人），关系代词在从句中作主语，所以用who或that引导定语从句，紧跟在先行词之后。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 将两个句子合并为含定语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">This is the house. I lived in it last year.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is the house which/that I lived in last year. 或 This is the house in which I lived last year.</p>
+                        <p class="text-gray-600">解析：先行词是the house（指物），关系代词在从句中作介词in的宾语，可用which/that（可省略），也可将介词in放在which前。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 将两个句子合并为含定语从句的复合句</h4>
+                        <p class="italic text-gray-700 mb-4">He told me his reason. He was late for that reason.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He told me his reason why he was late. 或 He told me his reason for which he was late.</p>
+                        <p class="text-gray-600">解析：先行词是the reason，关系词在从句中作原因状语，所以用why或for which引导定语从句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">The book that I borrowed it from the library is very useful.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The book that I borrowed from the library is very useful.</p>
+                        <p class="text-gray-600">解析：关系代词that已经在从句中作宾语，代替了the book，原句中的it是多余的，应删除。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">My father, that is a doctor, works in a hospital.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：My father, who is a doctor, works in a hospital.</p>
+                        <p class="text-gray-600">解析：这是非限制性定语从句（有逗号隔开），不能用that引导，应改为who。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 用合适的关系代词填空</h4>
+                        <p class="italic text-gray-700 mb-4">We all like the teacher ______ classes are very interesting.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：whose</p>
+                        <p class="text-gray-600">解析：关系代词在从句中表示所属关系，修饰classes，说明是"这位老师的课"，所以用whose。句意为"我们都喜欢那位上课很有趣的老师。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 用合适的关系代词填空</h4>
+                        <p class="italic text-gray-700 mb-4">The little girl ______ I spoke to is my neighbor's daughter.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：whom 或 who 或 that 或 省略</p>
+                        <p class="text-gray-600">解析：先行词是指人的the little girl，关系代词在从句中作介词to的宾语，所以可用whom、who、that或省略。句意为"我和她说话的那个小女孩是我邻居的女儿。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. I have read all the books which you lent me. <br> B. I have read all the books that you lent me.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：先行词是不定代词all，关系代词应该用that而不是which，所以选项B正确。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用定语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">这是我去年参观过的城市。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is the city that/which I visited last year.</p>
+                        <p class="text-gray-600">解析：先行词是the city（指物），关系代词在从句中作宾语，所以用that/which或省略，定语从句紧跟在先行词后。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（使用定语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">告诉我你为什么迟到的原因。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Tell me the reason why you were late.</p>
+                        <p class="text-gray-600">解析：先行词是the reason，关系词在从句中作原因状语，所以用why引导定语从句，说明"迟到的原因"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（使用定语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">我们班有一个父亲是医生的学生。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There is a student in our class whose father is a doctor.</p>
+                        <p class="text-gray-600">解析：先行词是a student，关系代词在从句中表示所属关系，修饰father，所以用whose引导定语从句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（使用非限制性定语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">汤姆是我的好朋友，他来自英国。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Tom, who is my good friend, comes from England.</p>
+                        <p class="text-gray-600">解析：这是非限制性定语从句，补充说明Tom的情况，要用逗号隔开，且不能用that，所以用who引导。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（使用定语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">这是我曾经住过的最美丽的地方。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is the most beautiful place that I have ever lived in.</p>
+                        <p class="text-gray-600">解析：先行词被形容词最高级most beautiful修饰，关系代词必须用that；关系代词在从句中作介词in的宾语，in可放在句末。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-list-alt text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语定语从句指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握定语从句的构成、关系词与用法规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

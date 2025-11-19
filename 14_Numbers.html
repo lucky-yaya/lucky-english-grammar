@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语数词完全指南 | English Numerals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#EC4899',
+                        secondary: '#F472B6',
+                        accent: '#F9A8D4',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .numeral-highlight {
+                color: #EC4899;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #EC4899;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-hashtag text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语数词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#cardinal" class="text-gray-600 hover:text-primary transition-colors">基数词</a>
+                <a href="#ordinal" class="text-gray-600 hover:text-primary transition-colors">序数词</a>
+                <a href="#other" class="text-gray-600 hover:text-primary transition-colors">其他数词</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语数词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握基数词、序数词及各种数字表达法</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>数词是表示数量、顺序或倍数的词类，是英语中不可或缺的组成部分</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>数词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是数词？</h4>
+                        <p class="text-gray-600 mb-4">数词(Numeral)是表示数量、顺序、倍数或日期的词类，用于修饰或代替名词。数词在英语中应用广泛，从简单的计数到复杂的日期、时间、分数、倍数等表达都离不开数词。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">数词的分类</h5>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="numeral-highlight">基数词</span>：表示数量多少，如one, two, three</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="numeral-highlight">序数词</span>：表示顺序先后，如first, second, third</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="numeral-highlight">其他数词</span>：包括分数、小数、倍数、百分数等</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">数词的功能与应用</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 数词的功能</h5>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 作定语：修饰名词，表示数量或顺序</li>
+                                    <li>• 作主语：代替被修饰的名词</li>
+                                    <li>• 作宾语：在动词或介词后表示数量</li>
+                                    <li>• 作表语：表示年龄、时间等</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 数词的应用场景</h5>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 表示数量：<span class="numeral-highlight">five</span> books</li>
+                                    <li>• 表示日期：<span class="numeral-highlight">May 1st</span></li>
+                                    <li>• 表示时间：<span class="numeral-highlight">3:45</span></li>
+                                    <li>• 表示年龄：<span class="numeral-highlight">twenty</span> years old</li>
+                                    <li>• 表示分数：<span class="numeral-highlight">one third</span></li>
+                                    <li>• 表示倍数：<span class="numeral-highlight">three times</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 基数词 -->
+        <section id="cardinal" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-calculator text-primary mr-3"></i>基数词 (Cardinal Numerals)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">基数词的构成</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 1-19的基数词</h5>
+                            <p class="text-sm text-gray-600 mb-2">1-19为特殊形式，需要单独记忆：</p>
+                            <div class="grid grid-cols-3 gap-2 text-sm">
+                                <span>1: <span class="numeral-highlight">one</span></span>
+                                <span>2: <span class="numeral-highlight">two</span></span>
+                                <span>3: <span class="numeral-highlight">three</span></span>
+                                <span>4: <span class="numeral-highlight">four</span></span>
+                                <span>5: <span class="numeral-highlight">five</span></span>
+                                <span>6: <span class="numeral-highlight">six</span></span>
+                                <span>7: <span class="numeral-highlight">seven</span></span>
+                                <span>8: <span class="numeral-highlight">eight</span></span>
+                                <span>9: <span class="numeral-highlight">nine</span></span>
+                                <span>10: <span class="numeral-highlight">ten</span></span>
+                                <span>11: <span class="numeral-highlight">eleven</span></span>
+                                <span>12: <span class="numeral-highlight">twelve</span></span>
+                                <span>13: <span class="numeral-highlight">thirteen</span></span>
+                                <span>14: <span class="numeral-highlight">fourteen</span></span>
+                                <span>15: <span class="numeral-highlight">fifteen</span></span>
+                                <span>16: <span class="numeral-highlight">sixteen</span></span>
+                                <span>17: <span class="numeral-highlight">seventeen</span></span>
+                                <span>18: <span class="numeral-highlight">eighteen</span></span>
+                                <span>19: <span class="numeral-highlight">nineteen</span></span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 20-99的基数词</h5>
+                            <p class="text-sm text-gray-600 mb-2">整十位数为特殊形式，几十几由整十位数加个位数构成，中间用连字符连接：</p>
+                            <div class="grid grid-cols-3 gap-2 text-sm">
+                                <span>20: <span class="numeral-highlight">twenty</span></span>
+                                <span>30: <span class="numeral-highlight">thirty</span></span>
+                                <span>40: <span class="numeral-highlight">forty</span></span>
+                                <span>50: <span class="numeral-highlight">fifty</span></span>
+                                <span>60: <span class="numeral-highlight">sixty</span></span>
+                                <span>70: <span class="numeral-highlight">seventy</span></span>
+                                <span>80: <span class="numeral-highlight">eighty</span></span>
+                                <span>90: <span class="numeral-highlight">ninety</span></span>
+                                <span>25: <span class="numeral-highlight">twenty-five</span></span>
+                                <span>38: <span class="numeral-highlight">thirty-eight</span></span>
+                                <span>49: <span class="numeral-highlight">forty-nine</span></span>
+                                <span>76: <span class="numeral-highlight">seventy-six</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">较大基数词与用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 100以上的基数词</h5>
+                            <p class="text-sm text-gray-600 mb-2">百位和十位之间用and连接（美式英语常省略）：</p>
+                            <div class="space-y-1 text-sm">
+                                <span>100: <span class="numeral-highlight">one hundred</span></span>
+                                <span>156: <span class="numeral-highlight">one hundred (and) fifty-six</span></span>
+                                <span>1,000: <span class="numeral-highlight">one thousand</span></span>
+                                <span>1,234: <span class="numeral-highlight">one thousand two hundred (and) thirty-four</span></span>
+                                <span>1,000,000: <span class="numeral-highlight">one million</span></span>
+                                <span>1,000,000,000: <span class="numeral-highlight">one billion</span></span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 基数词的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示数量：There are <span class="numeral-highlight">thirty</span> students in the class.</li>
+                                <li>• 表示年龄：She is <span class="numeral-highlight">twenty-five</span> years old.</li>
+                                <li>• 表示时间：It's <span class="numeral-highlight">two</span> o'clock.</li>
+                                <li>• 表示编号：Lesson <span class="numeral-highlight">five</span> (或the <span class="numeral-highlight">fifth</span> lesson)</li>
+                                <li>• 表示倍数：This room is <span class="numeral-highlight">three</span> times larger than that one.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 注意事项</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• hundred, thousand, million前有具体数字时，用单数形式</li>
+                                <li>• 表示不确定的多数时，用复数形式加of：hundreds of people</li>
+                                <li>• 基数词修饰名词时，一般放在名词前</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 序数词 -->
+        <section id="ordinal" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-list-ol text-primary mr-3"></i>序数词 (Ordinal Numerals)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">序数词的构成</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 基本构成规则</h5>
+                            <p class="text-sm text-gray-600 mb-2">大多数序数词由基数词加词尾-th构成，但前19个序数词中有特殊形式：</p>
+                            <div class="grid grid-cols-3 gap-2 text-sm">
+                                <span>1st: <span class="numeral-highlight">first</span></span>
+                                <span>2nd: <span class="numeral-highlight">second</span></span>
+                                <span>3rd: <span class="numeral-highlight">third</span></span>
+                                <span>4th: <span class="numeral-highlight">fourth</span></span>
+                                <span>5th: <span class="numeral-highlight">fifth</span></span>
+                                <span>6th: <span class="numeral-highlight">sixth</span></span>
+                                <span>7th: <span class="numeral-highlight">seventh</span></span>
+                                <span>8th: <span class="numeral-highlight">eighth</span></span>
+                                <span>9th: <span class="numeral-highlight">ninth</span></span>
+                                <span>10th: <span class="numeral-highlight">tenth</span></span>
+                                <span>11th: <span class="numeral-highlight">eleventh</span></span>
+                                <span>12th: <span class="numeral-highlight">twelfth</span></span>
+                                <span>13th: <span class="numeral-highlight">thirteenth</span></span>
+                                <span>20th: <span class="numeral-highlight">twentieth</span></span>
+                                <span>21st: <span class="numeral-highlight">twenty-first</span></span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 特殊变化规则</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 以y结尾的基数词变序数词时，先变y为i，再加-eth：twenty → twentieth</li>
+                                <li>• 几十几的序数词，只将个位数变为序数词，十位数不变：thirty-two → thirty-second</li>
+                                <li>• 百、千、万等的序数词形式：hundred → hundredth，thousand → thousandth</li>
+                                <li>• 整百、整千的序数词：two hundred → two hundredth</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">序数词的用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 基本用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 序数词表示顺序，前面通常要加定冠词the</li>
+                                <li>• 例句：He is <span class="numeral-highlight">the first</span> to arrive.</li>
+                                <li>• 例句：This is <span class="numeral-highlight">the third</span> time I've seen this movie.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 具体应用场景</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示日期：Today is <span class="numeral-highlight">May 5th</span> (May the fifth).</li>
+                                <li>• 表示楼层：He lives on <span class="numeral-highlight">the 12th</span> floor.</li>
+                                <li>• 表示比赛名次：She won <span class="numeral-highlight">the second</span> prize.</li>
+                                <li>• 表示世纪年代：He was born in <span class="numeral-highlight">the 20th</span> century.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 注意事项</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 序数词前有形容词性物主代词时，不加定冠词the：my first car</li>
+                                <li>• 序数词可缩写为数字加词尾：1st, 2nd, 3rd, 4th, 20th, 21st</li>
+                                <li>• 序数词前加不定冠词a/an，表示"再一，又一"：I'll try a second time.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 其他数词 -->
+        <section id="other" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-percent text-primary mr-3"></i>其他数词表达
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">分数与小数</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 分数表达法</h5>
+                            <p class="text-sm text-gray-600 mb-2">分数由基数词和序数词构成，分子用基数词，分母用序数词：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 1/2: <span class="numeral-highlight">one half</span> 或 <span class="numeral-highlight">a half</span></li>
+                                <li>• 1/3: <span class="numeral-highlight">one third</span></li>
+                                <li>• 2/3: <span class="numeral-highlight">two thirds</span>（分子大于1时，分母用复数）</li>
+                                <li>• 1/4: <span class="numeral-highlight">one fourth</span> 或 <span class="numeral-highlight">a quarter</span></li>
+                                <li>• 3/4: <span class="numeral-highlight">three fourths</span> 或 <span class="numeral-highlight">three quarters</span></li>
+                                <li>• 3 1/2: <span class="numeral-highlight">three and a half</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 小数表达法</h5>
+                            <p class="text-sm text-gray-600 mb-2">小数点读作point，小数点后的数字逐个读出：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 0.5: <span class="numeral-highlight">zero point five</span> 或 <span class="numeral-highlight">point five</span></li>
+                                <li>• 1.25: <span class="numeral-highlight">one point two five</span></li>
+                                <li>• 3.1415: <span class="numeral-highlight">three point one four one five</span></li>
+                                <li>• 10.03: <span class="numeral-highlight">ten point zero three</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">百分数、倍数与时间</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 百分数表达法</h5>
+                            <p class="text-sm text-gray-600 mb-2">百分数由基数词加percent构成：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 5%: <span class="numeral-highlight">five percent</span></li>
+                                <li>• 20%: <span class="numeral-highlight">twenty percent</span></li>
+                                <li>• 75%: <span class="numeral-highlight">seventy-five percent</span></li>
+                                <li>• 例句：Thirty percent of the students are girls.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 倍数表达法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 两倍: <span class="numeral-highlight">twice</span> 或 <span class="numeral-highlight">two times</span></li>
+                                <li>• 三倍: <span class="numeral-highlight">three times</span></li>
+                                <li>• 例句：This room is <span class="numeral-highlight">twice</span> as large as that one.</li>
+                                <li>• 例句：The output has increased by <span class="numeral-highlight">three times</span>.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 时间表达法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 整点: <span class="numeral-highlight">five o'clock</span>（5点）</li>
+                                <li>• 半点: <span class="numeral-highlight">half past five</span>（5点半）</li>
+                                <li>• 几点几分: <span class="numeral-highlight">five fifteen</span>（5点15分）</li>
+                                <li>• 差几分几点: <span class="numeral-highlight">a quarter to six</span>（5点45分）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 数词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>数词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 写出下列数字的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">45 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：forty-five</p>
+                        <p class="text-gray-600">解析：40是forty，5是five，中间用连字符连接，所以45是forty-five。注意forty的拼写（不是fourty）。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 写出下列数字的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">123 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：one hundred (and) twenty-three</p>
+                        <p class="text-gray-600">解析：100是one hundred，23是twenty-three，中间可以加and（英式英语常用，美式英语常省略）。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 写出下列序数词的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">第12 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：twelfth</p>
+                        <p class="text-gray-600">解析：12是twelve，其序数词是特殊变化，为twelfth，缩写为12th。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 写出下列序数词的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">第21 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：twenty-first</p>
+                        <p class="text-gray-600">解析：几十几的序数词，只将个位数变为序数词，十位数不变。20是twenty，1的序数词是first，所以21的序数词是twenty-first，缩写为21st。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 写出下列分数的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">3/4 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：three fourths 或 three quarters</p>
+                        <p class="text-gray-600">解析：分数由基数词和序数词构成，分子用基数词，分母用序数词。分子大于1时，分母用复数形式。3/4也可以用three quarters表示，这是习惯用法。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 写出下列小数的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">3.14 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：three point one four</p>
+                        <p class="text-gray-600">解析：小数中的小数点读作point，小数点后的数字逐个读出，所以3.14读作three point one four。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 写出下列百分数的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">50% → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：fifty percent</p>
+                        <p class="text-gray-600">解析：百分数由基数词加percent构成，50%读作fifty percent，注意percent不用复数形式。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">他有两百本书。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He has two hundred books.</p>
+                        <p class="text-gray-600">解析：hundred前有具体数字时，用单数形式，所以"两百"是two hundred，而不是two hundreds。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">她是第三个到达的人。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She is the third person to arrive.</p>
+                        <p class="text-gray-600">解析：序数词前通常要加定冠词the，"第三"是third，所以正确翻译是She is the third person to arrive。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">这个房间是那个房间的三倍大。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This room is three times as large as that one.</p>
+                        <p class="text-gray-600">解析：表示倍数用"基数词+times"，"三倍"是three times，"和...一样大"用as large as结构。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. one thousands people &nbsp;&nbsp; B. one thousand people</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：thousand前有具体数字时，用单数形式，所以"一千人"是one thousand people，而不是one thousands people。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. two third of the students &nbsp;&nbsp; B. two thirds of the students</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：分数中分子大于1时，分母要用复数形式，所以"三分之二"是two thirds，而不是two third。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">我们学校有三千多名学生。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are more than three thousand students in our school.</p>
+                        <p class="text-gray-600">解析：表示具体数字"三千"时，thousand用单数形式；"多于"用more than表达。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">我爸爸出生于20世纪60年代。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：My father was born in the 1960s.</p>
+                        <p class="text-gray-600">解析："20世纪60年代"在英语中表达为the 1960s或the 1960's，世纪前要加定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的时间表达</h4>
+                        <p class="italic text-gray-700 mb-4">3:45可以表达为：</p>
+                        <p class="italic text-gray-700 mb-4">A. a quarter past three &nbsp;&nbsp; B. a quarter to four</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：3:45表示"差15分钟到4点"，"差...到..."用to表达，"15分钟"可以用a quarter，所以3:45是a quarter to four。A选项表示3:15。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">这个城市的人口是那个城市的五倍。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The population of this city is five times that of that city.</p>
+                        <p class="text-gray-600">解析：表示倍数时用"基数词+times"，"五倍"是five times，为避免重复，后面用that代替前面提到的population。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 写出下列日期的英语表达</h4>
+                        <p class="italic text-gray-700 mb-4">6月1日 → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：June 1st 或 the first of June</p>
+                        <p class="text-gray-600">解析：日期表达有两种方式：月+日（June 1st）或日+of+月（the first of June），日期要用序数词。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. He is my first friend. &nbsp;&nbsp; B. He is my the first friend.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：序数词前有形容词性物主代词（my）时，不再加定冠词the，所以正确表达是He is my first friend。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（注意数词表达）</h4>
+                        <p class="italic text-gray-700 mb-4">大约有百分之三十的学生喜欢音乐。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：About thirty percent of the students like music.</p>
+                        <p class="text-gray-600">解析："百分之三十"是thirty percent，"大约"用about表达，"喜欢音乐"是like music（零冠词）。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. two and half hours &nbsp;&nbsp; B. two and a half hours</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析："两个半小时"的正确表达是two and a half hours，half前要加不定冠词a，hour要用复数形式hours。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-hashtag text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语数词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握基数词、序数词及各种数字表达法</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

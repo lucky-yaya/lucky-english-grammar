@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语并列句完全指南 | Compound Sentences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#EC4899',
+                        secondary: '#8B5CF6',
+                        accent: '#3B82F6',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .compound-icon {
+                width: 12px;
+                height: 12px;
+                border-radius: 50%;
+                display: inline-block;
+                margin-right: 6px;
+            }
+            .rule-box {
+                border-left: 4px solid #EC4899;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.15);
+            }
+            .highlight {
+                background-color: rgba(236, 72, 153, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .conjunction {
+                color: #EC4899;
+                font-weight: bold;
+            }
+            .clause {
+                position: relative;
+                padding: 0 8px;
+            }
+            .clause:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 2px;
+                background-color: #8B5CF6;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-code-fork text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语并列句指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#structure" class="text-gray-600 hover:text-primary transition-colors">结构</a>
+                <a href="#conjunctions" class="text-gray-600 hover:text-primary transition-colors">连接词</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语并列句详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握并列句的构成、连接词用法和实际应用场景</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>并列句由两个或多个独立分句通过连接词组合而成</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>并列句概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是并列句？</h4>
+                        <p class="text-gray-600 mb-4">并列句(Compound Sentence)是由两个或多个<strong>独立分句</strong>(independent clauses)通过<strong>并列连接词</strong>(coordinating conjunctions)连接而成的句子。</p>
+                        <p class="text-gray-600 mb-4">每个独立分句都有完整的主谓结构，能够单独成为一个句子，它们在并列句中地位平等，没有主次之分。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">并列句 vs 简单句 vs 复合句</h5>
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">简单句 (只有一个独立分句)</p>
+                                    <p class="italic"><span class="highlight">She likes reading.</span></p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">并列句 (两个或多个独立分句)</p>
+                                    <p class="italic"><span class="highlight">She likes reading</span> <span class="conjunction">and</span> <span class="highlight">he likes writing.</span></p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm text-gray-500">复合句 (一个独立分句+从句)</p>
+                                    <p class="italic"><span class="highlight">She likes reading</span> <span class="text-accent">when she has free time.</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">并列句的核心特点</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">包含两个或多个独立分句</p>
+                                    <p class="text-sm text-gray-600">每个分句都能独立表达完整意思</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">通过并列连接词连接</p>
+                                    <p class="text-sm text-gray-600">最常用的是FANBOYS连接词：for, and, nor, but, or, yet, so</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">分句之间地位平等</p>
+                                    <p class="text-sm text-gray-600">没有主从关系，都是句子的重要组成部分</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">表达完整逻辑关系</p>
+                                    <p class="text-sm text-gray-600">能够清晰展示分句之间的并列、转折、选择等关系</p>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                        <div class="mt-6 p-3 bg-light rounded text-sm">
+                            <p class="italic"><i class="fa fa-lightbulb-o text-primary mr-2"></i>提示：并列句能帮助我们将相关联的想法连接起来，使表达更流畅，避免句子过于简短零碎。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 并列句的结构 -->
+        <section id="structure" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>并列句的结构
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8 mb-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">基本结构</h4>
+                        <p class="text-gray-600 mb-6">并列句的基本结构由两个或多个独立分句通过并列连接词连接而成，通常有两种形式。</p>
+                        
+                        <div class="space-y-6">
+                            <div class="rule-box pl-4 py-1">
+                                <p class="text-gray-600 font-mono bg-light p-3 rounded-lg">独立分句 + 逗号 + 并列连接词 + 独立分句</p>
+                                <p class="text-sm text-gray-500 mt-1">例：I like coffee, and she likes tea.</p>
+                            </div>
+                            
+                            <div class="rule-box pl-4 py-1">
+                                <p class="text-gray-600 font-mono bg-light p-3 rounded-lg">独立分句 + 分号 + 独立分句 (分句关系明显时)</p>
+                                <p class="text-sm text-gray-500 mt-1">例：I like coffee; she likes tea.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">独立分句的特征</h5>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <span class="compound-icon bg-primary mt-1.5"></span>
+                                    <span>包含主语和谓语</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="compound-icon bg-primary mt-1.5"></span>
+                                    <span>能够独立表达完整意思</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="compound-icon bg-primary mt-1.5"></span>
+                                    <span>本身可以作为简单句存在</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">并列句的构成方式</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 使用FANBOYS连接词</h5>
+                                <p class="text-sm text-gray-600 mb-2">这是最常见的并列句构成方式，需要在连接词前加逗号</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="clause">He is tired</span>, <span class="conjunction">but</span> <span class="clause">he keeps working</span>.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 使用分号(;)连接</h5>
+                                <p class="text-sm text-gray-600 mb-2">当两个分句关系密切且意思明确时，可以直接用分号连接</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="clause">The sun is shining</span>; <span class="clause">the birds are singing</span>.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">3. 使用分号和连接副词</h5>
+                                <p class="text-sm text-gray-600 mb-2">连接副词(however, therefore等)前用分号，后通常用逗号</p>
+                                <div class="pl-3 border-l-2 border-primary">
+                                    <p class="text-sm italic"><span class="clause">I was tired</span>; <span class="text-accent">however</span>, <span class="clause">I couldn't sleep</span>.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-3 bg-red-50 rounded text-sm border border-red-100">
+                            <p class="italic text-red-700"><i class="fa fa-exclamation-circle mr-2"></i>注意：不要用逗号单独连接两个独立分句，这是常见的语法错误，称为"逗号拼接"(comma splice)。</p>
+                            <p class="text-xs text-gray-600 mt-2">错误：I like coffee, she likes tea.</p>
+                            <p class="text-xs text-gray-600">正确：I like coffee, and she likes tea.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">并列句结构示例</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">结构类型</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">两个分句 + and</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I study English, and my brother studies French.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">两个分句 + but</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She is rich, but she is not happy.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">分号连接</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">The sky is clear; the stars are bright.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">分号+连接副词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He didn't study; therefore, he failed the exam.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">三个分句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I will go to the park, my sister will visit a friend, and my parents will stay at home.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 并列连接词 -->
+        <section id="conjunctions" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-link text-primary mr-3"></i>并列连接词详解
+            </h3>
+            
+            <p class="text-gray-600 mb-6">并列连接词(coordinating conjunctions)是连接并列句中各个独立分句的关键，它们不仅起到连接作用，还能表达分句之间的逻辑关系。最常用的并列连接词可以用FANBOYS来记忆：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">F</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">for</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示原因或理由，意为"因为、由于"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">He didn't go to school, <span class="conjunction">for</span> he was ill.</p>
+                        <p class="text-xs text-gray-500">他没去上学，因为他生病了。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">A</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">and</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示并列或顺承关系，意为"和、并且"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">I like coffee, <span class="conjunction">and</span> she likes tea.</p>
+                        <p class="text-xs text-gray-500">我喜欢咖啡，她喜欢茶。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">N</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">nor</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示否定的并列关系，意为"也不"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">He doesn't smoke, <span class="conjunction">nor</span> does he drink.</p>
+                        <p class="text-xs text-gray-500">他不抽烟，也不喝酒。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">B</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">but</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示转折关系，意为"但是、然而"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">She is young, <span class="conjunction">but</span> she is very experienced.</p>
+                        <p class="text-xs text-gray-500">她很年轻，但经验丰富。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">O</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">or</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示选择关系，意为"或者、否则"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">You can stay at home, <span class="conjunction">or</span> you can go with us.</p>
+                        <p class="text-xs text-gray-500">你可以待在家里，或者跟我们一起去。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">Y</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">yet</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示转折关系，意为"然而、但是"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">He is rich, <span class="conjunction">yet</span> he is not happy.</p>
+                        <p class="text-xs text-gray-500">他很富有，然而并不快乐。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">S</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">so</span>
+                        </div>
+                        <p class="text-sm text-gray-600">表示结果关系，意为"因此、所以"</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">I was tired, <span class="conjunction">so</span> I went to bed early.</p>
+                        <p class="text-xs text-gray-500">我很累，所以很早就睡了。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow p-1">
+                    <div class="bg-primary/10 p-5 rounded-t-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold text-lg text-primary">连接副词</h4>
+                            <span class="bg-primary/20 text-primary text-xs px-2 py-1 rounded-full">补充</span>
+                        </div>
+                        <p class="text-sm text-gray-600">however, therefore, moreover等</p>
+                    </div>
+                    <div class="p-5">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="text-sm italic mb-3">I like him; <span class="text-accent">however</span>, I don't trust him.</p>
+                        <p class="text-xs text-gray-500">我喜欢他，然而我不信任他。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-4 text-gray-800">FANBOYS连接词对比</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">连接词</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">逻辑关系</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">for</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">原因</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">We stayed at home, for it was raining.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">and</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">并列/顺承</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I opened the door, and she walked in.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">nor</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">否定并列</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He can't read, nor can he write.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">but</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">转折</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She tried hard, but she failed.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">or</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">选择</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Hurry up, or you'll be late.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">yet</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">转折</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">It was cold, yet we went swimming.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600 font-medium">so</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">结果</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I was hungry, so I ate something.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 并列句的用法 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-puzzle-piece text-primary mr-3"></i>并列句的用法与注意事项
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">并列句的使用场景</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">1</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">表达相关联的观点</h5>
+                                <p class="text-gray-600 text-sm">当你有两个或多个相关的观点想要表达时，使用并列句可以将它们自然地连接起来</p>
+                                <p class="text-sm italic mt-2"><em>Learning English is important, <span class="conjunction">and</span> practicing every day is necessary.</em></p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">2</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">展示对比或转折</h5>
+                                <p class="text-gray-600 text-sm">当你想表达两个相反或对比的观点时，使用but或yet连接</p>
+                                <p class="text-sm italic mt-2"><em>He is very intelligent, <span class="conjunction">but</span> he is not hardworking.</em></p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">3</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">提供选择或替代方案</h5>
+                                <p class="text-gray-600 text-sm">当你想给出选择时，使用or连接不同的选项</p>
+                                <p class="text-sm italic mt-2"><em>You can take the bus, <span class="conjunction">or</span> you can walk to the station.</em></p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                <span class="font-bold text-primary">4</span>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 mb-1">解释原因或结果</h5>
+                                <p class="text-gray-600 text-sm">表达原因用for，表达结果用so</p>
+                                <p class="text-sm italic mt-2"><em>I didn't go out, <span class="conjunction">for</span> it was too late.</em></p>
+                                <p class="text-sm italic mt-1"><em>It was too late, <span class="conjunction">so</span> I didn't go out.</em></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">注意事项与常见错误</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 正确使用标点符号</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>FANBOYS连接词前必须加逗号：<em>I like coffee, and she likes tea.</em></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>错误：<em>I like coffee and she likes tea.</em></span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 避免逗号拼接错误</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>错误：<em>I like coffee, she likes tea.</em>（逗号不能单独连接两个分句）</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>正确：<em>I like coffee; she likes tea.</em>（用分号连接）</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 连接词与逻辑关系一致</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                                    <span>错误：<em>I was tired, and I couldn't sleep.</em>（逻辑关系不一致）</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>正确：<em>I was tired, but I couldn't sleep.</em>（用but表达转折）</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. nor的特殊用法</h5>
+                            <p class="text-sm text-gray-600 mb-2">nor用于否定句后，表示"也不"，后面通常要倒装</p>
+                            <p class="text-sm italic"><em>He doesn't speak French, <span class="conjunction">nor</span> does he understand it.</em></p>
+                            <p class="text-xs text-gray-500 mt-1">注意：不能说"He doesn't speak French, nor he understands it."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 并列句练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>并列句练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">I like coffee, ______ my wife prefers tea.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：but</p>
+                        <p class="text-gray-600">解析：前后两个分句表达对比关系，应使用but连接。句意为"我喜欢咖啡，但我妻子更喜欢茶。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">She was tired, ______ she kept working.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：yet 或 but</p>
+                        <p class="text-gray-600">解析：前后两个分句表达转折关系，可用yet或but连接。句意为"她很累，然而她仍在工作。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">You can study hard, ______ you can fail the exam.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：or</p>
+                        <p class="text-gray-600">解析：前后两个分句表达选择关系，应使用or连接。句意为"你可以努力学习，否则你会考试不及格。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He didn't go to school, ______ he was sick.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：for</p>
+                        <p class="text-gray-600">解析：后一分句解释前一分句的原因，应使用for连接。句意为"他没去上学，因为他生病了。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">I was hungry, ______ I made myself a sandwich.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：so</p>
+                        <p class="text-gray-600">解析：后一分句是前一分句的结果，应使用so连接。句意为"我饿了，所以给自己做了个三明治。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 用合适的并列连接词填空</h4>
+                        <p class="italic text-gray-700 mb-4">She can't speak English, ______ can she write it.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：nor</p>
+                        <p class="text-gray-600">解析：前一分句是否定句，后一分句表示"也不"，应使用nor连接，且后一分句要倒装。句意为"她不会说英语，也不会写英语。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 将两个简单句合并为并列句</h4>
+                        <p class="italic text-gray-700 mb-4">I like swimming. My brother likes hiking.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I like swimming, and my brother likes hiking.</p>
+                        <p class="text-gray-600">解析：两个句子表达并列关系，应使用and连接，注意在and前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 将两个简单句合并为并列句</h4>
+                        <p class="italic text-gray-700 mb-4">He is rich. He is not happy.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He is rich, but he is not happy. 或 He is rich, yet he is not happy.</p>
+                        <p class="text-gray-600">解析：两个句子表达转折关系，可用but或yet连接，注意在连接词前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 将两个简单句合并为并列句</h4>
+                        <p class="italic text-gray-700 mb-4">You can come with us. You can stay at home.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：You can come with us, or you can stay at home.</p>
+                        <p class="text-gray-600">解析：两个句子表达选择关系，应使用or连接，注意在or前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 将两个简单句合并为并列句</h4>
+                        <p class="italic text-gray-700 mb-4">It was raining. We stayed at home.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：It was raining, so we stayed at home. 或 We stayed at home, for it was raining.</p>
+                        <p class="text-gray-600">解析：两个句子表达因果关系，可用so(结果)或for(原因)连接，注意标点符号的正确使用。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">I like coffee my friend likes tea.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I like coffee, and my friend likes tea.</p>
+                        <p class="text-gray-600">解析：原句错误在于没有使用连接词连接两个独立分句，应添加and并在其前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">She is smart, she is lazy.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She is smart, but she is lazy.</p>
+                        <p class="text-gray-600">解析：原句错误在于逗号单独连接两个独立分句(逗号拼接错误)，应添加but表示转折关系。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 找出句子中的错误并改正</h4>
+                        <p class="italic text-gray-700 mb-4">He can't read, nor he can write.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He can't read, nor can he write.</p>
+                        <p class="text-gray-600">解析：nor后面的句子需要倒装，原句没有倒装，应将can放在主语he前面。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的并列句</h4>
+                        <p class="italic text-gray-700 mb-4">A. I was tired, so I went to bed. <br> B. I was tired so I went to bed.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：并列连接词so前面需要加逗号，选项B缺少逗号，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的并列句</h4>
+                        <p class="italic text-gray-700 mb-4">A. She likes music, but he likes sports. <br> B. She likes music but, he likes sports.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：逗号应该放在并列连接词but的前面，而不是后面，选项B的标点位置错误。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用并列句）</h4>
+                        <p class="italic text-gray-700 mb-4">他很努力，但还是失败了。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He worked hard, but he still failed.</p>
+                        <p class="text-gray-600">解析：两个分句表达转折关系，应使用but连接，注意在but前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（使用并列句）</h4>
+                        <p class="italic text-gray-700 mb-4">我喜欢游泳，我弟弟喜欢跑步。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I like swimming, and my brother likes running.</p>
+                        <p class="text-gray-600">解析：两个分句表达并列关系，应使用and连接，注意在and前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（使用并列句）</h4>
+                        <p class="italic text-gray-700 mb-4">你必须快点，否则会迟到。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：You must hurry, or you will be late.</p>
+                        <p class="text-gray-600">解析：两个分句表达选择关系，应使用or连接，注意在or前加逗号。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（使用并列句）</h4>
+                        <p class="italic text-gray-700 mb-4">他不喜欢咖啡，也不喜欢茶。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He doesn't like coffee, nor does he like tea.</p>
+                        <p class="text-gray-600">解析：两个分句都表达否定意义，应使用nor连接，且nor后面的句子要倒装。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（使用并列句）</h4>
+                        <p class="italic text-gray-700 mb-4">雨下得很大，所以我们取消了野餐。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：It was raining heavily, so we canceled the picnic.</p>
+                        <p class="text-gray-600">解析：两个分句表达因果关系，后一分句是前一分句的结果，应使用so连接，注意在so前加逗号。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-code-fork text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语并列句指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握并列句的构成、连接词与用法</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

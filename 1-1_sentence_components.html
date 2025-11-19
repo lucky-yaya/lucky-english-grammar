@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语句子成分完整学习指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .example-highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 3px;
+                border-radius: 3px;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 150px;
+                }
+                table th:nth-child(4), table td:nth-child(4) {
+                    min-width: 140px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-book text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-dark">英语句子成分学习</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#basics" class="hover:text-primary transition-colors">基础知识点</a>
+                <a href="#examples" class="hover:text-primary transition-colors">详细例句</a>
+                <a href="#test" class="hover:text-primary transition-colors">练习题(20题)</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部介绍 -->
+        <div class="text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-dark mb-4 text-shadow">英语句子成分详解</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto text-lg">掌握句子成分是理解英语语法的基础，本指南包含系统讲解、丰富例句和20道练习题，帮助全面掌握六大基本句子成分。</p>
+        </div>
+
+        <!-- 基础知识点部分 -->
+        <section id="basics" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-graduation-cap mr-3"></i>基础知识点
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-10">
+                <p class="mb-6 text-lg">英语句子的基本结构是"主干+修饰"，主干由核心成分构成，修饰成分负责补充细节。以下是六大基础句子成分：</p>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">成分名称</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">核心作用</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">常见形式</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主语 (Subject)</td>
+                                <td class="px-6 py-4">句子的"主角"，表示"谁/什么"发出动作或存在状态</td>
+                                <td class="px-6 py-4">名词、代词、动名词、不定式等</td>
+                                <td class="px-6 py-4"><em><span class="text-primary font-medium">She</span> likes music.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">谓语 (Predicate)</td>
+                                <td class="px-6 py-4">句子的"动作/状态"，说明主语"做什么/是什么"</td>
+                                <td class="px-6 py-4">动词（短语），必须时态正确</td>
+                                <td class="px-6 py-4"><em>She <span class="text-primary font-medium">sings</span> well.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">宾语 (Object)</td>
+                                <td class="px-6 py-4">动作的"承受者"，表示主语动作作用的对象</td>
+                                <td class="px-6 py-4">名词、代词、从句等，分直接/间接宾语</td>
+                                <td class="px-6 py-4"><em>I bought <span class="text-primary font-medium">a book</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">定语 (Attribute)</td>
+                                <td class="px-6 py-4">修饰"名词/代词"，回答"什么样的/哪个"</td>
+                                <td class="px-6 py-4">形容词、介词短语、名词、分词、从句</td>
+                                <td class="px-6 py-4"><em><span class="text-primary font-medium">Red</span> flowers.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">状语 (Adverbial)</td>
+                                <td class="px-6 py-4">修饰"动词/形容词/句子"，回答"何时/何地/如何/为何"</td>
+                                <td class="px-6 py-4">副词、介词短语、从句等</td>
+                                <td class="px-6 py-4"><em>She runs <span class="text-primary font-medium">fast</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">补语 (Complement)</td>
+                                <td class="px-6 py-4">补充说明主语/宾语的"身份/状态"</td>
+                                <td class="px-6 py-4">名词、形容词、介词短语等</td>
+                                <td class="px-6 py-4"><em>We elected him <span class="text-primary font-medium">monitor</span>.</em></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- 易混淆点 -->
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <i class="fa fa-exclamation-circle text-accent mr-2"></i>定语 vs 状语
+                    </h4>
+                    <p class="mb-3"><span class="font-medium">定语</span>：只修饰名词/代词，必须紧跟或靠近被修饰的名词</p>
+                    <p class="mb-4 text-gray-600 example">例：the book <span class="text-primary">on the desk</span>（"on the desk"修饰"book"，是定语）</p>
+                    
+                    <p class="mb-3"><span class="font-medium">状语</span>：修饰动词/形容词/整个句子，位置灵活</p>
+                    <p class="text-gray-600 example">例：she reads <span class="text-primary">in the library</span>（"in the library"修饰动词"reads"，是状语）</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <i class="fa fa-exclamation-circle text-accent mr-2"></i>宾语 vs 补语
+                    </h4>
+                    <p class="mb-3"><span class="font-medium">宾语</span>：是动作的"承受者"，去掉后句子意思不完整</p>
+                    <p class="mb-4 text-gray-600 example">例：I eat <span class="text-primary">apples</span>（去掉"apples"，"I eat"语义不完整）</p>
+                    
+                    <p class="mb-3"><span class="font-medium">补语</span>：是"补充说明"，去掉后句子主干仍完整</p>
+                    <p class="text-gray-600 example">例：We call him <span class="text-primary">Tom</span>（去掉"Tom"，"We call him"主干仍成立）</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 详细例句部分 -->
+        <section id="examples" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-file-text-o mr-3"></i>各成分详细示例
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 主语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">主语 (Subject)</h4>
+                    <p class="mb-4 text-gray-600">表示动作的发出者或被描述的对象，常见形式：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">名词：</span>
+                            <span><em><span class="example-highlight">Dogs</span> love bones.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">代词：</span>
+                            <span><em><span class="example-highlight">They</span> are students.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">动名词：</span>
+                            <span><em><span class="example-highlight">Swimming</span> is good exercise.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">不定式：</span>
+                            <span><em><span class="example-highlight">To learn</span> English is important.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">从句：</span>
+                            <span><em><span class="example-highlight">What he said</span> is true.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">数词：</span>
+                            <span><em><span class="example-highlight">Three</span> is enough.</em></span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 谓语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">谓语 (Predicate)</h4>
+                    <p class="mb-4 text-gray-600">表示主语的动作或状态，必须有时态变化：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">实义动词：</span>
+                            <span><em>She <span class="example-highlight">writes</span> poems.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">系动词：</span>
+                            <span><em>He <span class="example-highlight">is</span> happy.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">情态动词：</span>
+                            <span><em>We <span class="example-highlight">can speak</span> Chinese.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">动词短语：</span>
+                            <span><em>They <span class="example-highlight">look forward to</span> the trip.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">时态变化：</span>
+                            <span><em>She <span class="example-highlight">will come</span> tomorrow.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">被动语态：</span>
+                            <span><em>The letter <span class="example-highlight">was sent</span> yesterday.</em></span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 宾语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">宾语 (Object)</h4>
+                    <p class="mb-4 text-gray-600">表示动作的承受者，分直接宾语和间接宾语：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">直接宾语：</span>
+                            <span><em>I bought <span class="example-highlight">a car</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">间接宾语：</span>
+                            <span><em>He gave <span class="example-highlight">me</span> a gift.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">代词作宾：</span>
+                            <span><em>She helped <span class="example-highlight">him</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">动名词作宾：</span>
+                            <span><em>They enjoy <span class="example-highlight">swimming</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">从句作宾：</span>
+                            <span><em>I know <span class="example-highlight">what he wants</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">不定式作宾：</span>
+                            <span><em>She wants <span class="example-highlight">to leave</span>.</em></span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 定语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">定语 (Attribute)</h4>
+                    <p class="mb-4 text-gray-600">修饰名词或代词，说明其特征或所属：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">形容词：</span>
+                            <span><em><span class="example-highlight">Beautiful</span> flowers bloom.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">名词：</span>
+                            <span><em>I need a <span class="example-highlight">coffee</span> cup.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">介词短语：</span>
+                            <span><em>The girl <span class="example-highlight">in red</span> is my sister.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">分词：</span>
+                            <span><em>The <span class="example-highlight">broken</span> window needs repair.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">从句：</span>
+                            <span><em>This is the book <span class="example-highlight">that I bought</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">物主代词：</span>
+                            <span><em><span class="example-highlight">Her</span> brother is a doctor.</em></span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 状语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">状语 (Adverbial)</h4>
+                    <p class="mb-4 text-gray-600">修饰动词、形容词或句子，说明时间、地点、方式等：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">时间状语：</span>
+                            <span><em>We will go <span class="example-highlight">tomorrow</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">地点状语：</span>
+                            <span><em>They played <span class="example-highlight">in the park</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">方式状语：</span>
+                            <span><em>She speaks <span class="example-highlight">slowly</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">原因状语：</span>
+                            <span><em>He stayed home <span class="example-highlight">because he was ill</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">条件状语：</span>
+                            <span><em><span class="example-highlight">If it rains</span>, we will cancel.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">目的状语：</span>
+                            <span><em>She studies hard <span class="example-highlight">to pass the exam</span>.</em></span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 补语示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark">补语 (Complement)</h4>
+                    <p class="mb-4 text-gray-600">补充说明主语或宾语的身份、状态：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <span class="font-medium w-24">宾语补足语：</span>
+                            <span><em>We made him <span class="example-highlight">leader</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">主语补足语：</span>
+                            <span><em>He was elected <span class="example-highlight">president</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">形容词作补语：</span>
+                            <span><em>They painted the wall <span class="example-highlight">white</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">介词短语作补：</span>
+                            <span><em>We found her <span class="example-highlight">in the garden</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">分词作补语：</span>
+                            <span><em>I heard him <span class="example-highlight">singing</span>.</em></span>
+                        </li>
+                        <li class="flex">
+                            <span class="font-medium w-24">不定式作补语：</span>
+                            <span><em>We believe him <span class="example-highlight">to be honest</span>.</em></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 20道练习题部分 -->
+        <section id="test" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-pencil mr-3"></i>练习题（共20题）
+            </h3>
+            
+            <!-- 1-5题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">1. 找出句中的主语(Subject)</h3>
+                        <p class="italic text-gray-700 mb-4">Learning new words expands our vocabulary.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Learning new words（动名词短语作主语）</p>
+                        <p class="text-gray-600">解析：表示"学习新单词"这个动作是句子描述的核心对象。</p>
+                    </div>
+                </div>
+
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">2. 找出句中的谓语(Predicate)</h3>
+                        <p class="italic text-gray-700 mb-4">She has been waiting for us since morning.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has been waiting（现在完成进行时作谓语）</p>
+                        <p class="text-gray-600">解析：表示主语"她"持续进行的动作，有时态变化。</p>
+                    </div>
+                </div>
+
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">3. 找出句中的直接宾语和间接宾语</h3>
+                        <p class="italic text-gray-700 mb-4">My father bought me a new bicycle last week.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：间接宾语(me)，直接宾语(a new bicycle)</p>
+                        <p class="text-gray-600">解析："bought"是及物动词，"me"是动作的对象，"a new bicycle"是动作的承受物。</p>
+                    </div>
+                </div>
+
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">4. 找出句中的定语(Attribute)</h3>
+                        <p class="italic text-gray-700 mb-4">The tall girl with black hair is my classmate.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：tall（形容词）、with black hair（介词短语）、The（限定词）</p>
+                        <p class="text-gray-600">解析：均修饰名词"girl"，说明其特征和范围。</p>
+                    </div>
+                </div>
+
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">5. 找出句中的时间状语</h3>
+                        <p class="italic text-gray-700 mb-4">We usually have a meeting on Friday afternoon.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：on Friday afternoon</p>
+                        <p class="text-gray-600">解析：说明动作"have a meeting"发生的时间。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6-10题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">6. 找出句中的宾语补足语</h3>
+                        <p class="italic text-gray-700 mb-4">They painted the house light blue last month.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：light blue（形容词短语作宾补）</p>
+                        <p class="text-gray-600">解析：补充说明宾语"the house"被漆后的状态。</p>
+                    </div>
+                </div>
+
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">7. 找出句中的地点状语</h3>
+                        <p class="italic text-gray-700 mb-4">The children are playing happily in the garden.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in the garden</p>
+                        <p class="text-gray-600">解析：说明动作"playing"发生的地点。</p>
+                    </div>
+                </div>
+
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">8. 找出句中的主语补足语</h3>
+                        <p class="italic text-gray-700 mb-4">The thief was caught by the police last night.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：caught（过去分词作主补）</p>
+                        <p class="text-gray-600">解析：被动语态中，补充说明主语"the thief"的状态。</p>
+                    </div>
+                </div>
+
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">9. 找出句中的方式状语</h3>
+                        <p class="italic text-gray-700 mb-4">He solved the problem in a clever way.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：in a clever way</p>
+                        <p class="text-gray-600">解析：说明动作"solved"的方式。</p>
+                    </div>
+                </div>
+
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">10. 找出句中的名词作定语</h3>
+                        <p class="italic text-gray-700 mb-4">I need to buy some school supplies and a coffee mug.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：school（修饰supplies）、coffee（修饰mug）</p>
+                        <p class="text-gray-600">解析：名词作定语通常用单数形式，说明被修饰词的属性。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11-15题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">11. 找出句中的原因状语</h3>
+                        <p class="italic text-gray-700 mb-4">She stayed at home because she had a bad cold.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：because she had a bad cold（原因状语从句）</p>
+                        <p class="text-gray-600">解析：说明动作"stayed at home"的原因。</p>
+                    </div>
+                </div>
+
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">12. 找出句中的分词作定语</h3>
+                        <p class="italic text-gray-700 mb-4">The excited children opened their Christmas presents.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：excited（过去分词作定语）</p>
+                        <p class="text-gray-600">解析：修饰名词"children"，说明其状态。</p>
+                    </div>
+                </div>
+
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">13. 找出句中的条件状语</h3>
+                        <p class="italic text-gray-700 mb-4">If it rains tomorrow, we will cancel the picnic.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：If it rains tomorrow（条件状语从句）</p>
+                        <p class="text-gray-600">解析：表示主句动作发生的条件。</p>
+                    </div>
+                </div>
+
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">14. 找出句中的不定式作主语</h3>
+                        <p class="italic text-gray-700 mb-4">To finish the project on time is our main goal.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：To finish the project on time</p>
+                        <p class="text-gray-600">解析：不定式短语表示具体的动作，在句中作主语。</p>
+                    </div>
+                </div>
+
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">15. 找出句中的定语从句</h3>
+                        <p class="italic text-gray-700 mb-4">This is the park where we first met each other.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：where we first met each other</p>
+                        <p class="text-gray-600">解析：修饰先行词"the park"，说明是"我们第一次见面的"公园。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16-20题 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">16. 分析句中的主谓宾成分</h3>
+                        <p class="italic text-gray-700 mb-4">My brother is reading an interesting novel.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语：My brother</li>
+                            <li>谓语：is reading</li>
+                            <li>宾语：an interesting novel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">17. 找出句中的所有状语</h3>
+                        <p class="italic text-gray-700 mb-4">He usually goes to the gym early in the morning.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>频度状语：usually</li>
+                            <li>地点状语：to the gym</li>
+                            <li>时间状语：early in the morning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">18. 区分句中的定语和状语</h3>
+                        <p class="italic text-gray-700 mb-4">The man in a black coat is walking slowly on the street.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>定语：in a black coat（修饰"the man"）</li>
+                            <li>状语：slowly（方式状语）、on the street（地点状语）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">19. 分析句中的主系表成分</h3>
+                        <p class="italic text-gray-700 mb-4">The soup tastes very delicious in winter.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语：The soup</li>
+                            <li>系动词：tastes</li>
+                            <li>表语：very delicious</li>
+                            <li>状语：in winter（时间状语）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">20. 综合分析所有句子成分</h3>
+                        <p class="italic text-gray-700 mb-4">Our kind teacher carefully explained difficult grammar rules to us yesterday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语：Our kind teacher</li>
+                            <li>谓语：explained</li>
+                            <li>宾语：difficult grammar rules（直接宾语）、us（间接宾语）</li>
+                            <li>定语：Our、kind（修饰teacher）、difficult（修饰rules）、grammar（修饰rules）</li>
+                            <li>状语：carefully（方式状语）、yesterday（时间状语）</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-book text-primary text-xl"></i>
+                        <span class="font-bold">英语句子成分学习指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">掌握语法基础，提升英语能力</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-question-circle"></i> 帮助
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-envelope"></i> 联系我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 解析答案的显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

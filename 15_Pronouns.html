@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语代词完全指南 | English Pronouns</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#34D399',
+                        accent: '#A7F3D0',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .pronoun-highlight {
+                color: #10B981;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #10B981;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-exchange text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语代词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#personal" class="text-gray-600 hover:text-primary transition-colors">人称代词</a>
+                <a href="#other-types" class="text-gray-600 hover:text-primary transition-colors">其他代词</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语代词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握各类代词的用法与区别</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>代词是用来代替名词或名词短语的词，能避免重复并使语言更简洁</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>代词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是代词？</h4>
+                        <p class="text-gray-600 mb-4">代词(Pronoun)是用来代替名词或名词短语的词类。在句子中，代词可以代替人、事物、地点或概念，从而避免名词的重复使用，使语言表达更简洁、流畅。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">代词的主要功能</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>替代名词，避免重复</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>简化句子结构，使表达更简洁</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>指代明确，使上下文连接更紧密</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>可以在句中充当主语、宾语、表语等成分</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">代词的分类</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="p-4 bg-light rounded-lg">
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">1.</span>
+                                        <span><strong>人称代词</strong>：I, you, he, she, it, we, they</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">2.</span>
+                                        <span><strong>物主代词</strong>：my, your, his, her, its, our, their (形容词性)；mine, yours, his, hers, its, ours, theirs (名词性)</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">3.</span>
+                                        <span><strong>反身代词</strong>：myself, yourself, himself, herself, itself, ourselves, yourselves, themselves</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">4.</span>
+                                        <span><strong>指示代词</strong>：this, that, these, those</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">5.</span>
+                                        <span><strong>疑问代词</strong>：who, whom, whose, what, which</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">6.</span>
+                                        <span><strong>关系代词</strong>：who, whom, whose, which, that</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="pronoun-highlight font-medium mr-2">7.</span>
+                                        <span><strong>不定代词</strong>：some, any, all, both, either, neither, each, every, much, many, few, little, etc.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 人称代词 -->
+        <section id="personal" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-user text-primary mr-3"></i>人称代词 (Personal Pronouns)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">人称代词的形式</h4>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full text-sm">
+                            <thead>
+                                <tr class="bg-light">
+                                    <th class="py-3 px-4 text-left">人称</th>
+                                    <th class="py-3 px-4 text-left">单数主格</th>
+                                    <th class="py-3 px-4 text-left">单数宾格</th>
+                                    <th class="py-3 px-4 text-left">复数主格</th>
+                                    <th class="py-3 px-4 text-left">复数宾格</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr>
+                                    <td class="py-3 px-4">第一人称</td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">I</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">me</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">we</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">us</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4">第二人称</td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">you</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">you</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">you</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">you</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4">第三人称</td>
+                                    <td class="py-3 px-4">
+                                        <span class="pronoun-highlight">he</span>（他）<br>
+                                        <span class="pronoun-highlight">she</span>（她）<br>
+                                        <span class="pronoun-highlight">it</span>（它）
+                                    </td>
+                                    <td class="py-3 px-4">
+                                        <span class="pronoun-highlight">him</span><br>
+                                        <span class="pronoun-highlight">her</span><br>
+                                        <span class="pronoun-highlight">it</span>
+                                    </td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">they</span></td>
+                                    <td class="py-3 px-4"><span class="pronoun-highlight">them</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-light rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-2">主格与宾格的区别</h5>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li>• <strong>主格</strong>：用作句子的主语，放在动词前</li>
+                            <li class="italic">Example: <span class="pronoun-highlight">She</span> is a teacher.</li>
+                            <li>• <strong>宾格</strong>：用作句子的宾语，放在动词或介词后</li>
+                            <li class="italic">Example: I know <span class="pronoun-highlight">her</span>. / This is for <span class="pronoun-highlight">him</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">人称代词的用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 基本用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 代替人或事物，避免重复</li>
+                                <li class="italic">Tom is a student. <span class="pronoun-highlight">He</span> studies hard.</li>
+                                <li>• 指代明确的人或事物</li>
+                                <li class="italic">I have a cat. <span class="pronoun-highlight">It</span> is black.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. it的特殊用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 指代天气、时间、距离等</li>
+                                <li class="italic"> <span class="pronoun-highlight">It</span> is raining. / <span class="pronoun-highlight">It</span> is 3 o'clock.</li>
+                                <li>• 作形式主语或形式宾语</li>
+                                <li class="italic"> <span class="pronoun-highlight">It</span> is important to learn English.</li>
+                                <li>• 用于强调句中</li>
+                                <li class="italic"> <span class="pronoun-highlight">It</span> was Tom who helped me.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 注意事项</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• 英语中人称代词有格的变化（主格和宾格），使用时要注意</li>
+                                <li>• 几个人称代词并列使用时，通常顺序是：you, he/she/it, I（复数：we, you, they）</li>
+                                <li class="italic">Example: <span class="pronoun-highlight">You</span>, <span class="pronoun-highlight">he</span> and <span class="pronoun-highlight">I</span> should go together.</li>
+                                <li>• 在承认错误或承担责任时，第一人称通常放在前面</li>
+                                <li class="italic">Example: <span class="pronoun-highlight">I</span> and <span class="pronoun-highlight">he</span> made a mistake.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 其他类型代词 -->
+        <section id="other-types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-th text-primary mr-3"></i>其他类型代词
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 物主代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">物主代词 (Possessive Pronouns)</h4>
+                    
+                    <div class="overflow-x-auto mb-6">
+                        <table class="min-w-full text-sm">
+                            <thead>
+                                <tr class="bg-light">
+                                    <th class="py-2 px-3 text-left">人称</th>
+                                    <th class="py-2 px-3 text-left">形容词性</th>
+                                    <th class="py-2 px-3 text-left">名词性</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100">
+                                <tr>
+                                    <td class="py-2 px-3">第一人称单数</td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">my</span></td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">mine</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-3">第二人称单数</td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">your</span></td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">yours</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-3">第三人称单数</td>
+                                    <td class="py-2 px-3">
+                                        <span class="pronoun-highlight">his</span><br>
+                                        <span class="pronoun-highlight">her</span><br>
+                                        <span class="pronoun-highlight">its</span>
+                                    </td>
+                                    <td class="py-2 px-3">
+                                        <span class="pronoun-highlight">his</span><br>
+                                        <span class="pronoun-highlight">hers</span><br>
+                                        <span class="pronoun-highlight">its</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-3">第一人称复数</td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">our</span></td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">ours</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-3">第二人称复数</td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">your</span></td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">yours</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-3">第三人称复数</td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">their</span></td>
+                                    <td class="py-2 px-3"><span class="pronoun-highlight">theirs</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="p-4 bg-light rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-2">用法示例</h5>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li>• 形容词性物主代词：后面必须接名词</li>
+                            <li class="italic">This is <span class="pronoun-highlight">my</span> book.</li>
+                            <li>• 名词性物主代词：后面不接名词，相当于"形容词性物主代词+名词"</li>
+                            <li class="italic">This book is <span class="pronoun-highlight">mine</span>.（=my book）</li>
+                            <li class="italic">Her pen is red, and <span class="pronoun-highlight">his</span> is blue.（=his pen）</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 反身代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">反身代词 (Reflexive Pronouns)</h4>
+                    
+                    <div class="mb-6">
+                        <ul class="space-y-2 text-sm">
+                            <li><span class="pronoun-highlight">myself</span>（我自己）</li>
+                            <li><span class="pronoun-highlight">yourself</span>（你自己）</li>
+                            <li><span class="pronoun-highlight">himself</span>（他自己）</li>
+                            <li><span class="pronoun-highlight">herself</span>（她自己）</li>
+                            <li><span class="pronoun-highlight">itself</span>（它自己）</li>
+                            <li><span class="pronoun-highlight">ourselves</span>（我们自己）</li>
+                            <li><span class="pronoun-highlight">yourselves</span>（你们自己）</li>
+                            <li><span class="pronoun-highlight">themselves</span>（他们/她们/它们自己）</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="p-4 bg-light rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-2">用法示例</h5>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li>• 表示动作反射到主语本身</li>
+                            <li class="italic">She hurt <span class="pronoun-highlight">herself</span> yesterday.</li>
+                            <li>• 表示强调，"亲自"</li>
+                            <li class="italic">I did it <span class="pronoun-highlight">myself</span>.</li>
+                            <li>• 用于某些固定搭配</li>
+                            <li class="italic">Please help <span class="pronoun-highlight">yourself</span> to some tea.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 指示代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">指示代词 (Demonstrative Pronouns)</h4>
+                    
+                    <div class="mb-6">
+                        <p class="text-gray-600 mb-3">主要指示代词包括：this, that, these, those</p>
+                        
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div class="p-3 bg-light rounded-lg">
+                                <p class="font-medium mb-1">this (这个)</p>
+                                <p class="text-gray-600">指近处的单数事物</p>
+                                <p class="italic mt-1"><span class="pronoun-highlight">This</span> is a book.</p>
+                            </div>
+                            <div class="p-3 bg-light rounded-lg">
+                                <p class="font-medium mb-1">that (那个)</p>
+                                <p class="text-gray-600">指远处的单数事物</p>
+                                <p class="italic mt-1"><span class="pronoun-highlight">That</span> is a tree.</p>
+                            </div>
+                            <div class="p-3 bg-light rounded-lg">
+                                <p class="font-medium mb-1">these (这些)</p>
+                                <p class="text-gray-600">指近处的复数事物</p>
+                                <p class="italic mt-1"><span class="pronoun-highlight">These</span> are pens.</p>
+                            </div>
+                            <div class="p-3 bg-light rounded-lg">
+                                <p class="font-medium mb-1">those (那些)</p>
+                                <p class="text-gray-600">指远处的复数事物</p>
+                                <p class="italic mt-1"><span class="pronoun-highlight">Those</span> are flowers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 bg-light rounded-lg">
+                        <h5 class="font-medium text-gray-800 mb-2">特殊用法</h5>
+                        <ul class="space-y-1 text-sm text-gray-600">
+                            <li>• that和those可用来代替前面提到的名词，避免重复</li>
+                            <li class="italic">The weather in Beijing is colder than <span class="pronoun-highlight">that</span> in Shanghai.</li>
+                            <li>• this和that可用来指代上文或下文提到的事情</li>
+                            <li class="italic">He said he would come, but <span class="pronoun-highlight">that</span> is not true.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 疑问代词、关系代词和不定代词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">疑问、关系与不定代词</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 疑问代词 (Interrogative Pronouns)</h5>
+                            <p class="text-sm text-gray-600 mb-2">用于构成特殊疑问句，主要有：who, whom, whose, what, which</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li class="italic"> <span class="pronoun-highlight">Who</span> is that girl?（指人，作主语）</li>
+                                <li class="italic"> <span class="pronoun-highlight">Whom</span> are you talking to?（指人，作宾语）</li>
+                                <li class="italic"> <span class="pronoun-highlight">Whose</span> book is this?（指所属关系）</li>
+                                <li class="italic"> <span class="pronoun-highlight">What</span> do you do?（指事物）</li>
+                                <li class="italic"> <span class="pronoun-highlight">Which</span> one do you prefer?（指选择）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 关系代词 (Relative Pronouns)</h5>
+                            <p class="text-sm text-gray-600 mb-2">用于引导定语从句，主要有：who, whom, whose, which, that</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li class="italic">The man <span class="pronoun-highlight">who</span> is standing there is my father.</li>
+                                <li class="italic">This is the book <span class="pronoun-highlight">which</span> I bought yesterday.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 不定代词 (Indefinite Pronouns)</h5>
+                            <p class="text-sm text-gray-600 mb-2">用来指代不确定的人或事物，常见的有：</p>
+                            <p class="text-sm text-gray-600">some, any, all, both, either, neither, each, every, much, many, few, little, one, ones, none, someone, somebody, something, anyone, anybody, anything, everyone, everybody, everything, no one, nobody, nothing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 代词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>代词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (I / Me) am a student.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I</p>
+                        <p class="text-gray-600">解析：句子中缺少主语，应使用主格形式I，而me是宾格形式，用作宾语。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">She gave the book to ______ (he / him).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：him</p>
+                        <p class="text-gray-600">解析：介词to后面需要接宾格形式，he是主格，him是宾格，所以正确答案是him。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">This is ______ (my / mine) pen. ______ (Your / Yours) is on the desk.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：my; Yours</p>
+                        <p class="text-gray-600">解析：第一个空后面有名词pen，应使用形容词性物主代词my；第二个空后面没有名词，应使用名词性物主代词Yours，相当于your pen。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">She hurt ______ (her / herself) when she fell.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：herself</p>
+                        <p class="text-gray-600">解析：句意为"她摔倒时伤到了自己"，表示动作反射到主语本身，应使用反身代词herself。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (This / These) books are mine. ______ (That / Those) on the shelf are yours.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：These; Those</p>
+                        <p class="text-gray-600">解析：books和后面的are都是复数形式，所以对应的指示代词也应使用复数形式These和Those。This和That用于单数。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Who / Whom) is the president of the company?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Who</p>
+                        <p class="text-gray-600">解析：句子中缺少主语，who是主格形式，可作主语；whom是宾格形式，作宾语，所以正确答案是Who。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">The girl ______ (who / which) is standing there is my sister.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：who</p>
+                        <p class="text-gray-600">解析：这里需要关系代词引导定语从句，先行词是the girl（指人），所以用who；which用于指物。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">I have two brothers. ______ (Both / All) of them are students.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Both</p>
+                        <p class="text-gray-600">解析：both用于指两者都，all用于指三者或三者以上都。句中提到two brothers（两个兄弟），所以用both。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Someone / Anyone) called you when you were out.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Someone</p>
+                        <p class="text-gray-600">解析：someone用于肯定句，表示"某人"；anyone常用于否定句和疑问句。本句是肯定句，所以用someone。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (It / There) is important to learn English well.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：It</p>
+                        <p class="text-gray-600">解析：it在这里作形式主语，真正的主语是后面的不定式短语to learn English well，这是英语中的常见结构。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">My pen is red. What about ______ (your / yours)?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：yours</p>
+                        <p class="text-gray-600">解析：句意为"我的钢笔是红色的，你的呢？"，这里的"你的"后面省略了pen，所以应使用名词性物主代词yours，相当于your pen。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">The weather in Beijing is colder than ______ (that / it) in Shanghai.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：that</p>
+                        <p class="text-gray-600">解析：在比较结构中，为避免重复，常用that代替前面提到的单数名词（weather），复数名词则用those代替。it通常指代同一个事物，不用于这种比较结构。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Each / Every) student has a book.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Each</p>
+                        <p class="text-gray-600">解析：each和every都表示"每个"，但each可以作代词单独使用，而every不能，必须修饰名词。本句中需要一个可以作主语的代词，所以用each。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">I don't know ______ (something / anything) about it.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：anything</p>
+                        <p class="text-gray-600">解析：something常用于肯定句，anything常用于否定句和疑问句。本句是否定句（don't know），所以用anything。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Neither / Either) of the answers is correct.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Neither</p>
+                        <p class="text-gray-600">解析：neither表示"两者都不"，either表示"两者中的任何一个"。句中谓语动词是is，且根据句意，应是"两个答案都不正确"，所以用neither。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（注意代词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">她是一位好老师，我们都喜欢她。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She is a good teacher, and we all like her.</p>
+                        <p class="text-gray-600">解析：第一个"她"是主语，用主格she；第二个"她"是宾语，用宾格her。"我们"是主语，用主格we。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意代词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">这是你的书，那是我的。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is your book, and that is mine.</p>
+                        <p class="text-gray-600">解析："你的"后面有名词book，用形容词性物主代词your；"我的"后面没有名词，用名词性物主代词mine，相当于my book。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意代词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">他问我这是谁的钢笔。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He asked me whose pen this was.</p>
+                        <p class="text-gray-600">解析："谁的"表示所属关系，用疑问代词whose；"我"在动词asked后作宾语，用宾格me；"他"是主语，用主格he。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">The book ______ (which / who) I bought yesterday is very interesting.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：which</p>
+                        <p class="text-gray-600">解析：这里需要关系代词引导定语从句，先行词是the book（指物），所以用which；who用于指人。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的代词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (What / Which) color do you prefer, red or blue?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Which</p>
+                        <p class="text-gray-600">解析：which用于在特定范围内进行选择，what用于没有特定范围的情况。本句中给出了选择范围（red or blue），所以用which。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-exchange text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语代词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握人称代词、物主代词等各类代词的用法</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

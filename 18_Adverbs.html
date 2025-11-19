@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语副词完全指南 | English Adverbs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#60A5FA',
+                        accent: '#BFDBFE',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .adverb-highlight {
+                color: #3B82F6;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #3B82F6;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-bolt text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语副词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">分类</a>
+                <a href="#functions" class="text-gray-600 hover:text-primary transition-colors">功能</a>
+                <a href="#comparison" class="text-gray-600 hover:text-primary transition-colors">比较级</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语副词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握副词的分类、用法与比较级变化</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>副词用来修饰动词、形容词、其他副词或整个句子，表示时间、地点、方式、程度等</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>副词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是副词？</h4>
+                        <p class="text-gray-600 mb-4">副词(Adverb)是一种用来修饰动词、形容词、其他副词或整个句子的词类，主要用于说明动作的方式、时间、地点、程度、频率等。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">副词的主要特征</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>多数副词由形容词加后缀-ly构成：<span class="italic">quick → <span class="adverb-highlight">quickly</span></span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>在句中位置灵活，可位于句首、句中或句尾</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>主要功能是提供"如何"、"何时"、"何地"、"多少"等信息</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>部分副词与形容词形式相同：<span class="italic">fast, hard, late</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">副词与形容词的区别</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 修饰对象不同</h5>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li>• 形容词修饰名词或代词：
+                                        <span class="italic">a <span class="text-pink-500 font-bold">quick</span> runner</span>
+                                    </li>
+                                    <li>• 副词修饰动词、形容词或其他副词：
+                                        <span class="italic">He runs <span class="adverb-highlight">quickly</span>.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 句中位置不同</h5>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li>• 形容词通常位于所修饰的名词前：
+                                        <span class="italic">a <span class="text-pink-500 font-bold">beautiful</span> flower</span>
+                                    </li>
+                                    <li>• 副词位置灵活，常位于动词后或句末：
+                                        <span class="italic">She sings <span class="adverb-highlight">beautifully</span>.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">3. 构成方式不同</h5>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li>• 形容词没有特定的构成后缀</li>
+                                    <li>• 许多副词带有-ly后缀：
+                                        <span class="italic">careful → <span class="adverb-highlight">carefully</span></span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 副词分类 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-th-list text-primary mr-3"></i>副词的分类
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 方式副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 方式副词 (Adverbs of Manner)</h4>
+                    
+                    <p class="text-gray-600 mb-4">描述动作或行为的方式、方法，回答"如何"（how）的问题。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见方式副词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="adverb-highlight">quickly</span>, <span class="adverb-highlight">slowly</span>, <span class="adverb-highlight">carefully</span></li>
+                                <li class="italic">She speaks <span class="adverb-highlight">slowly</span>.</li>
+                                <li>• <span class="adverb-highlight">happily</span>, <span class="adverb-highlight">angrily</span>, <span class="adverb-highlight">quietly</span></li>
+                                <li class="italic">They lived <span class="adverb-highlight">happily</span> ever after.</li>
+                                <li>• <span class="adverb-highlight">well</span>, <span class="adverb-highlight">badly</span>, <span class="adverb-highlight">hard</span></li>
+                                <li class="italic">He plays the piano <span class="adverb-highlight">well</span>.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 时间副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 时间副词 (Adverbs of Time)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示动作发生的时间，回答"何时"（when）的问题。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见时间副词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="adverb-highlight">now</span>, <span class="adverb-highlight">then</span>, <span class="adverb-highlight">today</span></li>
+                                <li class="italic">I'm busy <span class="adverb-highlight">now</span>.</li>
+                                <li>• <span class="adverb-highlight">yesterday</span>, <span class="adverb-highlight">tomorrow</span>, <span class="adverb-highlight">tonight</span></li>
+                                <li class="italic">We will go to the park <span class="adverb-highlight">tomorrow</span>.</li>
+                                <li>• <span class="adverb-highlight">already</span>, <span class="adverb-highlight">yet</span>, <span class="adverb-highlight">soon</span></li>
+                                <li class="italic">She has <span class="adverb-highlight">already</span> finished her homework.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 地点副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">3. 地点副词 (Adverbs of Place)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示动作发生的地点或位置，回答"何地"（where）的问题。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见地点副词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="adverb-highlight">here</span>, <span class="adverb-highlight">there</span>, <span class="adverb-highlight">everywhere</span></li>
+                                <li class="italic">Come <span class="adverb-highlight">here</span>, please.</li>
+                                <li>• <span class="adverb-highlight">inside</span>, <span class="adverb-highlight">outside</span>, <span class="adverb-highlight">upstairs</span></li>
+                                <li class="italic">He is waiting <span class="adverb-highlight">outside</span>.</li>
+                                <li>• <span class="adverb-highlight">away</span>, <span class="adverb-highlight">nearby</span>, <span class="adverb-highlight">abroad</span></li>
+                                <li class="italic">They went <span class="adverb-highlight">abroad</span> last year.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 程度副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">4. 程度副词 (Adverbs of Degree)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示动作、性质或状态的程度，回答"多少"（how much）的问题。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见程度副词</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="adverb-highlight">very</span>, <span class="adverb-highlight">too</span>, <span class="adverb-highlight">enough</span></li>
+                                <li class="italic">This book is <span class="adverb-highlight">very</span> interesting.</li>
+                                <li>• <span class="adverb-highlight">quite</span>, <span class="adverb-highlight">rather</span>, <span class="adverb-highlight">fairly</span></li>
+                                <li class="italic">He is <span class="adverb-highlight">quite</span> tall.</li>
+                                <li>• <span class="adverb-highlight">almost</span>, <span class="adverb-highlight">nearly</span>, <span class="adverb-highlight">hardly</span></li>
+                                <li class="italic">I <span class="adverb-highlight">almost</span> missed the bus.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 频率副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">5. 频率副词 (Adverbs of Frequency)</h4>
+                    
+                    <p class="text-gray-600 mb-4">表示动作发生的频率，回答"多久一次"（how often）的问题。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">常见频率副词（按频率从高到低）</h5>
+                            <ul class="space-y-2 text-sm">
+                                <li>• <span class="adverb-highlight">always</span>（总是）, <span class="adverb-highlight">usually</span>（通常）</li>
+                                <li class="italic">She <span class="adverb-highlight">always</span> gets up early.</li>
+                                <li>• <span class="adverb-highlight">often</span>（经常）, <span class="adverb-highlight">sometimes</span>（有时）</li>
+                                <li class="italic">They <span class="adverb-highlight">often</span> go swimming.</li>
+                                <li>• <span class="adverb-highlight">seldom</span>（很少）, <span class="adverb-highlight">hardly ever</span>（几乎不）</li>
+                                <li class="italic">He <span class="adverb-highlight">seldom</span> watches TV.</li>
+                                <li>• <span class="adverb-highlight">never</span>（从不）</li>
+                                <li class="italic">I <span class="adverb-highlight">never</span> drink coffee.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 其他类型副词 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">6. 其他类型副词</h4>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">疑问副词 (Interrogative Adverbs)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于构成特殊疑问句：<span class="adverb-highlight">how</span>, <span class="adverb-highlight">when</span>, <span class="adverb-highlight">where</span>, <span class="adverb-highlight">why</span></li>
+                                <li class="italic"><span class="adverb-highlight">How</span> do you go to school?</li>
+                                <li class="italic"><span class="adverb-highlight">When</span> will you come back?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">连接副词 (Conjunctive Adverbs)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于连接句子或从句：<span class="adverb-highlight">however</span>, <span class="adverb-highlight">therefore</span>, <span class="adverb-highlight">besides</span></li>
+                                <li class="italic">He is tired. <span class="adverb-highlight">However</span>, he keeps working.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">评注副词 (Sentence Adverbs)</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 修饰整个句子，表示说话人的态度：<span class="adverb-highlight">fortunately</span>, <span class="adverb-highlight">luckily</span>, <span class="adverb-highlight">obviously</span></li>
+                                <li class="italic"><span class="adverb-highlight">Fortunately</span>, we arrived on time.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 副词的功能与位置 -->
+        <section id="functions" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>副词的功能与位置
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 副词的功能 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 副词的功能</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">修饰动词</h5>
+                            <p class="text-gray-600 mb-2">说明动作的方式、时间、地点等：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">She <span class="adverb-highlight">quickly</span> ran to the door.（修饰动词ran，表方式）</li>
+                                <li class="italic">They will come <span class="adverb-highlight">tomorrow</span>.（修饰动词come，表时间）</li>
+                                <li class="italic">He is working <span class="adverb-highlight">there</span>.（修饰动词is working，表地点）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">修饰形容词</h5>
+                            <p class="text-gray-600 mb-2">说明形容词的程度：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">This is a <span class="adverb-highlight">very</span> good book.（修饰形容词good）</li>
+                                <li class="italic">He is <span class="adverb-highlight">extremely</span> tall.（修饰形容词tall）</li>
+                                <li class="italic">The water is <span class="adverb-highlight">too</span> hot.（修饰形容词hot）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">修饰其他副词</h5>
+                            <p class="text-gray-600 mb-2">说明副词的程度：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">She runs <span class="adverb-highlight">very</span> fast.（修饰副词fast）</li>
+                                <li class="italic">He speaks English <span class="adverb-highlight">quite</span> fluently.（修饰副词fluently）</li>
+                                <li class="italic">They arrived <span class="adverb-highlight">too</span> late.（修饰副词late）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">修饰整个句子</h5>
+                            <p class="text-gray-600 mb-2">表示说话人的态度或看法：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic"><span class="adverb-highlight">Fortunately</span>, we won the game.</li>
+                                <li class="italic"><span class="adverb-highlight">Actually</span>, I don't agree with you.</li>
+                                <li class="italic"><span class="adverb-highlight">Clearly</span>, she is telling the truth.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 副词的位置 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 副词的位置</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">频率副词的位置</h5>
+                            <p class="text-gray-600 mb-2">通常位于：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 实义动词之前：
+                                    <span class="italic">She <span class="adverb-highlight">often</span> goes to the gym.</span>
+                                </li>
+                                <li>• be动词之后：
+                                    <span class="italic">He <span class="adverb-highlight">always</span> is late. → 错误</span><br>
+                                    <span class="italic">He <span class="adverb-highlight">always</span> is late. → 正确</span>
+                                </li>
+                                <li>• 助动词和实义动词之间：
+                                    <span class="italic">They <span class="adverb-highlight">sometimes</span> will visit us.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">方式副词的位置</h5>
+                            <p class="text-gray-600 mb-2">通常位于：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 不及物动词之后：
+                                    <span class="italic">She sings <span class="adverb-highlight">beautifully</span>.</span>
+                                </li>
+                                <li>• 及物动词的宾语之后：
+                                    <span class="italic">He speaks English <span class="adverb-highlight">fluently</span>.</span>
+                                </li>
+                                <li>• 简短句子中可位于句首：
+                                    <span class="italic"><span class="adverb-highlight">Quickly</span>, he ran out of the room.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">程度副词的位置</h5>
+                            <p class="text-gray-600 mb-2">通常位于被修饰词之前：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 修饰形容词：
+                                    <span class="italic">It's <span class="adverb-highlight">very</span> cold today.</span>
+                                </li>
+                                <li>• 修饰副词：
+                                    <span class="italic">He runs <span class="adverb-highlight">too</span> fast.</span>
+                                </li>
+                                <li>• 注意：enough要位于被修饰词之后：
+                                    <span class="italic">He is tall <span class="adverb-highlight">enough</span> to reach it.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">时间和地点副词的位置</h5>
+                            <p class="text-gray-600 mb-2">通常位于句末，且地点在前，时间在后：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="italic">We will meet <span class="adverb-highlight">at the park</span> <span class="adverb-highlight">tomorrow</span>.</li>
+                                <li class="italic">She worked <span class="adverb-highlight">there</span> <span class="adverb-highlight">last year</span>.</li>
+                                <li class="italic">时间副词也可位于句首：<span class="adverb-highlight">Yesterday</span>, we went to the cinema.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 副词的比较级和最高级 -->
+        <section id="comparison" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sort-amount-asc text-primary mr-3"></i>副词的比较级和最高级
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 比较级和最高级的构成 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">1. 构成规则</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">单音节副词</h5>
+                            <ul class="space-y-3 text-sm">
+                                <li>
+                                    <p class="font-medium">• 一般直接加-er（比较级）和-est（最高级）</p>
+                                    <p class="text-gray-600 mt-1">fast → <span class="adverb-highlight">faster</span> → <span class="adverb-highlight">fastest</span></p>
+                                    <p class="text-gray-600">hard → <span class="adverb-highlight">harder</span> → <span class="adverb-highlight">hardest</span></p>
+                                </li>
+                                <li>
+                                    <p class="font-medium">• 以-ly结尾的副词通常加more和most</p>
+                                    <p class="text-gray-600 mt-1">quickly → <span class="adverb-highlight">more quickly</span> → <span class="adverb-highlight">most quickly</span></p>
+                                    <p class="text-gray-600">slowly → <span class="adverb-highlight">more slowly</span> → <span class="adverb-highlight">most slowly</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">多音节副词</h5>
+                            <ul class="space-y-3 text-sm">
+                                <li>
+                                    <p class="font-medium">• 在副词前加more（比较级）和most（最高级）</p>
+                                    <p class="text-gray-600 mt-1">carefully → <span class="adverb-highlight">more carefully</span> → <span class="adverb-highlight">most carefully</span></p>
+                                    <p class="text-gray-600">successfully → <span class="adverb-highlight">more successfully</span> → <span class="adverb-highlight">most successfully</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">不规则变化</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>well → <span class="adverb-highlight">better</span> → <span class="adverb-highlight">best</span></li>
+                                <li>badly → <span class="adverb-highlight">worse</span> → <span class="adverb-highlight">worst</span></li>
+                                <li>much → <span class="adverb-highlight">more</span> → <span class="adverb-highlight">most</span></li>
+                                <li>little → <span class="adverb-highlight">less</span> → <span class="adverb-highlight">least</span></li>
+                                <li>far → <span class="adverb-highlight">farther/further</span> → <span class="adverb-highlight">farthest/furthest</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 比较级和最高级的用法 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">2. 用法</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">原级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示两者在某方面相同：as+副词原级+as</li>
+                                <li class="italic">He runs <span class="adverb-highlight">as fast as</span> his brother.</li>
+                                <li>• 表示两者在某方面不同：not as/so+副词原级+as</li>
+                                <li class="italic">She doesn't sing <span class="adverb-highlight">as beautifully as</span> her sister.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">比较级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示两者之间的比较：副词比较级+than</li>
+                                <li class="italic">He runs <span class="adverb-highlight">faster than</span> me.</li>
+                                <li>• 表示"越来越..."：比较级+and+比较级</li>
+                                <li class="italic">It's raining <span class="adverb-highlight">more and more heavily</span>.</li>
+                                <li>• 表示"越...就越..."：the+比较级，the+比较级</li>
+                                <li class="italic"><span class="adverb-highlight">The harder</span> you study, <span class="adverb-highlight">the better</span> you will learn.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">最高级的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示三者或三者以上之间的比较，通常与of/in短语连用，前面加the</li>
+                                <li class="italic">He runs <span class="adverb-highlight">the fastest</span> in his class.</li>
+                                <li class="italic">She dances <span class="adverb-highlight">the most beautifully</span> of all.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 副词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>副词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的副词形式</h4>
+                        <p class="italic text-gray-700 mb-4">She sings ______ (beautiful / beautifully).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：beautifully</p>
+                        <p class="text-gray-600">解析：此处需要副词修饰动词sings，beautiful是形容词，beautifully是副词，所以正确答案是beautifully。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的频率副词位置</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (always is / is always) happy.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is always</p>
+                        <p class="text-gray-600">解析：频率副词always位于be动词之后，这是频率副词的位置规则，所以正确答案是is always。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">He runs ______ (fast / fastly) in the class.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：fast</p>
+                        <p class="text-gray-600">解析：fast既是形容词也是副词，没有fastly这个词，所以正确答案是fast。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的比较级形式</h4>
+                        <p class="italic text-gray-700 mb-4">She speaks English ______ (more fluently / fluenter) than me.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：more fluently</p>
+                        <p class="text-gray-600">解析：fluently是多音节副词，其比较级形式是在前面加more，而不是加-er，所以正确答案是more fluently。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的最高级形式</h4>
+                        <p class="italic text-gray-700 mb-4">He runs ______ (the fastest / fastest) in our school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the fastest</p>
+                        <p class="text-gray-600">解析：副词最高级前面通常要加定冠词the，本句中比较范围是in our school（三者或三者以上），所以用the fastest。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (How / What) do you go to school every day?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How</p>
+                        <p class="text-gray-600">解析：how是疑问副词，用于询问方式；what是疑问代词，用于询问事物。本句是询问上学的方式，所以用How。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的副词位置</h4>
+                        <p class="italic text-gray-700 mb-4">He ______ (often plays / plays often) basketball after school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：often plays</p>
+                        <p class="text-gray-600">解析：频率副词often应位于实义动词之前，这是频率副词的位置规则，所以正确答案是often plays。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">She is ______ (enough old / old enough) to go to school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：old enough</p>
+                        <p class="text-gray-600">解析：enough作副词时要位于被修饰的形容词或副词之后，这是enough的特殊用法，所以正确形式是old enough。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的比较结构</h4>
+                        <p class="italic text-gray-700 mb-4">He runs ______ (as fast as / as faster as) his father.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：as fast as</p>
+                        <p class="text-gray-600">解析：表示两者在某方面相同时，用"as+副词原级+as"结构，不能用比较级，所以正确答案是as fast as。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">We will meet ______ (at the station tomorrow / tomorrow at the station).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：at the station tomorrow</p>
+                        <p class="text-gray-600">解析：时间副词和地点副词同时使用时，通常地点在前，时间在后，所以正确顺序是at the station tomorrow。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (Luckily / Lucky), we won the game.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Luckily</p>
+                        <p class="text-gray-600">解析：此处需要评注副词修饰整个句子，表示说话人的态度，luckily是副词，lucky是形容词，所以正确答案是Luckily。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">He is ______ (very / much) taller than his brother.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：much</p>
+                        <p class="text-gray-600">解析：much可以修饰比较级，表示程度；very不能修饰比较级，只能修饰原级，所以正确答案是much。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的比较结构</h4>
+                        <p class="italic text-gray-700 mb-4">______ (The more / More) you practice, ______ (the better / better) you will speak.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The more; the better</p>
+                        <p class="text-gray-600">解析：表示"越...就越..."时，用"the+比较级，the+比较级"结构，这是固定用法，所以正确答案是The more; the better。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">Have you ______ (already / yet) finished your homework?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：yet</p>
+                        <p class="text-gray-600">解析：yet常用于疑问句和否定句中，位于句末；already常用于肯定句中，位于句中。本句是疑问句，所以用yet。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (hard / hardly) studies for her exams.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：hard</p>
+                        <p class="text-gray-600">解析：hard作副词时表示"努力地"；hardly表示"几乎不"，与句意不符。本句表示"她努力学习"，所以用hard。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 选择正确的不规则比较级</h4>
+                        <p class="italic text-gray-700 mb-4">He swims ______ (better / weller) than me.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：better</p>
+                        <p class="text-gray-600">解析：well的比较级是不规则变化，为better，而不是weller，所以正确答案是better。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意副词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">他英语说得非常流利。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He speaks English very fluently.</p>
+                        <p class="text-gray-600">解析："非常"用程度副词very表示，"流利地"用方式副词fluently表示，修饰动词speaks，所以正确翻译是He speaks English very fluently。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意副词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">她每天早上都很早起床。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She always gets up early every morning.</p>
+                        <p class="text-gray-600">解析："每天早上"用时间副词短语every morning表示，"很早"用方式副词early表示，"都"用频率副词always表示，位于实义动词gets之前，所以正确翻译是She always gets up early every morning。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">It's ______ (quite / quiet) cold today.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：quite</p>
+                        <p class="text-gray-600">解析：quite是程度副词，表示"相当"；quiet是形容词，表示"安静的"。本句需要副词修饰形容词cold，所以正确答案是quite。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 选择正确的副词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (However / But), we still need to work hard.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：However</p>
+                        <p class="text-gray-600">解析：however是连接副词，可以位于句首，后面通常用逗号隔开；but是连词，不能位于句首并用逗号隔开。本句结构需要连接副词，所以正确答案是However。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-bolt text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语副词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握副词的分类、用法与比较级变化</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

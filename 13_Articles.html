@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语冠词完全指南 | English Articles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#A78BFA',
+                        accent: '#C4B5FD',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .article-highlight {
+                color: #8B5CF6;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #8B5CF6;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.15);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-font text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语冠词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#indefinite" class="text-gray-600 hover:text-primary transition-colors">不定冠词</a>
+                <a href="#definite" class="text-gray-600 hover:text-primary transition-colors">定冠词</a>
+                <a href="#zero" class="text-gray-600 hover:text-primary transition-colors">零冠词</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语冠词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握a, an, the的用法规则与区别</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>冠词是修饰名词的虚词，说明名词所指的人或事物</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>冠词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是冠词？</h4>
+                        <p class="text-gray-600 mb-4">冠词(Article)是英语中一种特殊的虚词，通常用于名词前，<strong>说明名词所指的人或事物是特定的还是泛指的</strong>。冠词本身没有词义，不能独立使用，只能依附于名词。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">冠词的分类</h5>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="article-highlight">不定冠词</span>：a / an，用于泛指某类人或事物中的一个</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="article-highlight">定冠词</span>：the，用于特指某(些)特定的人或事物</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span><span class="article-highlight">零冠词</span>：即名词前不加冠词的情况</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">冠词的位置与作用</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 冠词的位置</h5>
+                                <p class="text-sm text-gray-600 mb-2">通常位于名词之前，形容词之前</p>
+                                <p class="italic"><span class="article-highlight">a</span> beautiful <span class="noun-highlight">girl</span></p>
+                                <p class="italic"><span class="article-highlight">the</span> tall <span class="noun-highlight">building</span></p>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 冠词的作用</h5>
+                                <ul class="space-y-1 text-sm text-gray-600">
+                                    <li>• 限定名词的所指范围</li>
+                                    <li>• 表明名词是特指还是泛指</li>
+                                    <li>• 帮助区分可数名词的单数和复数概念</li>
+                                    <li>• 表示一类事物的整体概念</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">3. 冠词使用的复杂性</h5>
+                                <p class="text-sm text-gray-600">英语冠词的使用规则较为复杂，有些是固定用法，需要记忆；有些则需根据上下文判断。正确使用冠词是英语学习的重点和难点之一。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 不定冠词 -->
+        <section id="indefinite" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-question-circle text-primary mr-3"></i>不定冠词 (a / an)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">基本用法</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 表示"一个"，用于单数可数名词前</h5>
+                            <p class="text-sm text-gray-600 mb-2">指某类人或事物中的任何一个，不特定指明</p>
+                            <p class="italic mb-1">I need <span class="article-highlight">a</span> pen.</p>
+                            <p class="italic">She is <span class="article-highlight">an</span> actress.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 表示一类人或事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">代表某一类别的整体</p>
+                            <p class="italic mb-1"><span class="article-highlight">A</span> dog is <span class="article-highlight">a</span> loyal animal.</p>
+                            <p class="italic">This is <span class="article-highlight">an</span> apple, not <span class="article-highlight">a</span> banana.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 表示"每一"，用于时间、速度等表达</h5>
+                            <p class="text-sm text-gray-600 mb-2">相当于per</p>
+                            <p class="italic mb-1">He earns $100 <span class="article-highlight">a</span> day.</p>
+                            <p class="italic">The car runs 60 miles <span class="article-highlight">an</span> hour.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">a与an的区别</h4>
+                    <p class="text-gray-600 mb-6">a和an的用法区别取决于后面单词的发音，而非拼写：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. a的用法</h5>
+                            <p class="text-sm text-gray-600 mb-2">用于辅音音素开头的单词前</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• <span class="article-highlight">a</span> book（/b/是辅音音素）</li>
+                                <li>• <span class="article-highlight">a</span> university（/j/是辅音音素）</li>
+                                <li>• <span class="article-highlight">a</span> European（/j/是辅音音素）</li>
+                                <li>• <span class="article-highlight">a</span> one-way street（/w/是辅音音素）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. an的用法</h5>
+                            <p class="text-sm text-gray-600 mb-2">用于元音音素开头的单词前</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• <span class="article-highlight">an</span> apple（/æ/是元音音素）</li>
+                                <li>• <span class="article-highlight">an</span> hour（/aʊ/是元音音素，h不发音）</li>
+                                <li>• <span class="article-highlight">an</span> MBA（/e/是元音音素）</li>
+                                <li>• <span class="article-highlight">an</span> SOS（/e/是元音音素）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">注意事项</h5>
+                            <p class="text-sm text-gray-600">判断用a还是an，关键看单词发音的第一个音素，而不是字母：</p>
+                            <p class="italic text-sm mb-1">即使单词以元音字母开头，如果发音是辅音音素，也用a：<span class="article-highlight">a</span> unit</p>
+                            <p class="italic text-sm">即使单词以辅音字母开头，如果发音是元音音素，也用an：<span class="article-highlight">an</span> honest man</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 定冠词 -->
+        <section id="definite" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-check-circle text-primary mr-3"></i>定冠词 (the)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">基本用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 特指上文提到过的人或事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">第二次提到的人或事物</p>
+                            <p class="italic">I saw <span class="article-highlight">a</span> cat. <span class="article-highlight">The</span> cat was black.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 特指双方都知道的人或事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">说话人和听话人都清楚所指的对象</p>
+                            <p class="italic">Please close <span class="article-highlight">the</span> door.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 特指被修饰语限定的人或事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">有定语修饰的名词前</p>
+                            <p class="italic mb-1"><span class="article-highlight">The</span> book on the desk is mine.</p>
+                            <p class="italic">He is <span class="article-highlight">the</span> tallest boy in our class.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 表示世界上独一无二的事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">只有一个的事物</p>
+                            <p class="italic mb-1"><span class="article-highlight">The</span> sun rises in <span class="article-highlight">the</span> east.</p>
+                            <p class="italic"><span class="article-highlight">The</span> moon is bright tonight.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">其他用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 用于单数可数名词前表示一类事物</h5>
+                            <p class="text-sm text-gray-600 mb-2">代表整个类别</p>
+                            <p class="italic mb-1"><span class="article-highlight">The</span> computer has changed our life.</p>
+                            <p class="italic"><span class="article-highlight">The</span> tiger is a dangerous animal.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 用于形容词前表示一类人</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示具有某种特征的一类人</p>
+                            <p class="italic mb-1"><span class="article-highlight">The</span> old should be respected.</p>
+                            <p class="italic"><span class="article-highlight">The</span> poor need our help.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 用于某些专有名词前</h5>
+                            <p class="text-sm text-gray-600 mb-2">如江河湖海、山脉、报刊、乐器等</p>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• <span class="article-highlight">The</span> Yangtze River（长江）</li>
+                                <li>• <span class="article-highlight">The</span> Alps（阿尔卑斯山）</li>
+                                <li>• <span class="article-highlight">The</span> New York Times（纽约时报）</li>
+                                <li>• play <span class="article-highlight">the</span> piano（弹钢琴）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 用于序数词、形容词最高级前</h5>
+                            <p class="italic mb-1">He is <span class="article-highlight">the</span> first to arrive.</p>
+                            <p class="italic">This is <span class="article-highlight">the</span> best movie I've ever seen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 零冠词 -->
+        <section id="zero" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-ban text-primary mr-3"></i>零冠词
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">零冠词的基本用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 复数可数名词表示泛指</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示一类人或事物的整体，不特指</p>
+                            <p class="italic mb-1"><span class="noun-highlight">Books</span> are our good friends.</p>
+                            <p class="italic"><span class="noun-highlight">Dogs</span> are loyal animals.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 不可数名词表示泛指</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示抽象概念或物质名词的一般概念</p>
+                            <p class="italic mb-1"><span class="noun-highlight">Water</span> is essential for life.</p>
+                            <p class="italic"><span class="noun-highlight">Knowledge</span> is power.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 专有名词前</h5>
+                            <p class="text-sm text-gray-600 mb-2">人名、地名、国名等专有名词前通常不加冠词</p>
+                            <p class="italic mb-1"><span class="noun-highlight">Beijing</span> is the capital of China.</p>
+                            <p class="italic"><span class="noun-highlight">John</span> is my good friend.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 表示学科、语言的名词前</h5>
+                            <p class="italic mb-1">She is good at <span class="noun-highlight">math</span>.</p>
+                            <p class="italic">He speaks <span class="noun-highlight">English</span> fluently.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">零冠词的其他用法</h4>
+                    
+                    <div class="space-y-5">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 表示三餐、球类运动的名词前</h5>
+                            <p class="italic mb-1">We have <span class="noun-highlight">breakfast</span> at 7 a.m.</p>
+                            <p class="italic">He likes playing <span class="noun-highlight">basketball</span>.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 表示季节、月份、星期的名词前</h5>
+                            <p class="italic mb-1"><span class="noun-highlight">Spring</span> is a beautiful season.</p>
+                            <p class="italic">We have classes from <span class="noun-highlight">Monday</span> to <span class="noun-highlight">Friday</span>.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 表示职务、头衔的名词作表语或同位语时</h5>
+                            <p class="italic mb-1">He was elected <span class="noun-highlight">president</span> of the company.</p>
+                            <p class="italic">We met <span class="noun-highlight">Professor</span> Smith yesterday.</p>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">4. 在某些固定搭配中</h5>
+                            <ul class="space-y-1 text-sm text-gray-600">
+                                <li>• go to <span class="noun-highlight">school</span>（去上学）</li>
+                                <li>• in <span class="noun-highlight">hospital</span>（住院）</li>
+                                <li>• at <span class="noun-highlight">night</span>（在晚上）</li>
+                                <li>• by <span class="noun-highlight">car</span>（乘汽车）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 冠词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>冠词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">She is ______ (a / an) honest girl.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：an</p>
+                        <p class="text-gray-600">解析：honest虽然以辅音字母h开头，但h不发音，第一个音素是元音/ɒ/，所以用an。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">He is ______ (a / an) university student.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a</p>
+                        <p class="text-gray-600">解析：university虽然以元音字母u开头，但第一个音素是辅音/j/，所以用a。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (A / The) sun is shining brightly.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The</p>
+                        <p class="text-gray-600">解析：sun（太阳）是世界上独一无二的事物，前面要用定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">I saw ______ (a / the) dog. ______ (A / The) dog was black.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a; The</p>
+                        <p class="text-gray-600">解析：第一次提到的可数名词前用不定冠词a；第二次提到同一个事物时用定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. He plays piano. &nbsp;&nbsp; B. He plays the piano.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：演奏乐器时，乐器名称前通常要加定冠词the，所以正确表达是plays the piano。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. She goes to school by bus. &nbsp;&nbsp; B. She goes to the school by the bus.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析："去上学"是go to school（零冠词）；"乘公共汽车"是by bus（零冠词），这是固定搭配。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (A / The) rich should help ______ (the / 不填) poor.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The; the</p>
+                        <p class="text-gray-600">解析：定冠词the用于形容词前可以表示一类人，the rich表示"富人"，the poor表示"穷人"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">He is ______ (the / 不填) first person to arrive.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the</p>
+                        <p class="text-gray-600">解析：序数词first前通常要加定冠词the，表示"第一个"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. I like the music. &nbsp;&nbsp; B. I like music.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：music是不可数名词，表示泛指时不加冠词，所以正确表达是I like music。如果特指某段音乐，才用the music。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">She goes to ______ (the / 不填) church every Sunday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：不填</p>
+                        <p class="text-gray-600">解析：go to church表示"去做礼拜"，是固定搭配，不加冠词；如果说go to the church则表示"去教堂那个建筑"，不一定是去做礼拜。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (The / 不填) China is ______ (a / an) Asian country.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：不填; an</p>
+                        <p class="text-gray-600">解析：国名China是专有名词，前面不加冠词；Asian以元音音素开头，所以用an。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. He is in hospital. &nbsp;&nbsp; B. He is in the hospital.</p>
+                        <p class="italic text-gray-700 mb-4">（意思是：他生病住院了）</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：in hospital表示"生病住院"，是固定搭配；in the hospital表示"在医院里"，可能是工作或探望等，不一定是生病住院。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (A / The) earth moves around ______ (the / 不填) sun.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The; the</p>
+                        <p class="text-gray-600">解析：earth（地球）和sun（太阳）都是世界上独一无二的事物，前面都要用定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">He works eight hours ______ (a / the) day.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a</p>
+                        <p class="text-gray-600">解析：不定冠词a用于表示"每一"的概念，相当于per，eight hours a day表示"每天八小时"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. I have a breakfast at 7. &nbsp;&nbsp; B. I have breakfast at 7.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：表示三餐的名词（breakfast, lunch, dinner）前通常不加冠词，所以正确表达是have breakfast。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（注意冠词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">他是我们班最高的学生。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He is the tallest student in our class.</p>
+                        <p class="text-gray-600">解析：形容词最高级tallest前需要加定冠词the，所以正确翻译是He is the tallest student in our class。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意冠词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">我想买一本有用的书。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I want to buy a useful book.</p>
+                        <p class="text-gray-600">解析：useful虽然以元音字母u开头，但第一个音素是辅音/j/，所以用不定冠词a，而不是an。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意冠词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">黄河是中国的第二长河。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The Yellow River is the second longest river in China.</p>
+                        <p class="text-gray-600">解析：江河湖海名称前要加定冠词the；序数词second前也要加定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. He speaks the French. &nbsp;&nbsp; B. He speaks French.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：表示语言的名词前通常不加冠词，所以"说法语"是speak French，而不是speak the French。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（注意冠词使用）</h4>
+                        <p class="italic text-gray-700 mb-4">老虎是一种危险的动物。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The tiger is a dangerous animal. 或 A tiger is a dangerous animal.</p>
+                        <p class="text-gray-600">解析：表示一类事物可以用"the+单数可数名词"或"a+单数可数名词"，两种表达都正确。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-font text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语冠词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握a, an, the的用法规则与区别</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

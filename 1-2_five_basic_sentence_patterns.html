@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语基本句型完全指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .example-highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 3px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .abbreviation {
+                text-decoration: underline dotted;
+                cursor: help;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 100px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 100px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 200px;
+                }
+                table th:nth-child(4), table td:nth-child(4) {
+                    min-width: 140px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-sitemap text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-dark">英语基本句型</h1>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#basics" class="hover:text-primary transition-colors">句型讲解</a>
+                <a href="#examples" class="hover:text-primary transition-colors">详细例句</a>
+                <a href="#test" class="hover:text-primary transition-colors">练习题(15题)</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部介绍 -->
+        <div class="text-center mb-16">
+            <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-dark mb-4 text-shadow">英语五大基本句型</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto text-lg">所有英语句子都基于五种基本句型构成，掌握这些句型是构建和理解复杂句子的基础。本指南包含系统讲解、丰富例句和15道练习题。</p>
+        </div>
+
+        <!-- 基本句型讲解部分 -->
+        <section id="basics" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-graduation-cap mr-3"></i>句型基础知识
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-10">
+                <p class="mb-6 text-lg">英语句子无论多么复杂，都是由以下五种基本句型扩展、组合、省略或倒装而成。掌握这些基本句型，就能正确理解和构造英语句子。</p>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">句型名称</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">结构公式</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">构成说明</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">简单示例</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主谓结构</td>
+                                <td class="px-6 py-4 font-mono text-sm">S + V</td>
+                                <td class="px-6 py-4">
+                                    <span class="abbreviation" title="Subject">主语(S)</span> + 
+                                    <span class="abbreviation" title="Verb">谓语动词(V)</span><br>
+                                    （谓语为不及物动词）
+                                </td>
+                                <td class="px-6 py-4"><em><span class="example-highlight">Birds</span> <span class="example-highlight">fly</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主谓宾结构</td>
+                                <td class="px-6 py-4 font-mono text-sm">S + V + O</td>
+                                <td class="px-6 py-4">
+                                    主语(S) + 谓语动词(V) + 
+                                    <span class="abbreviation" title="Object">宾语(O)</span><br>
+                                    （谓语为及物动词）
+                                </td>
+                                <td class="px-6 py-4"><em><span class="example-highlight">She</span> <span class="example-highlight">likes</span> <span class="example-highlight">music</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主系表结构</td>
+                                <td class="px-6 py-4 font-mono text-sm">S + V + P</td>
+                                <td class="px-6 py-4">
+                                    主语(S) + 
+                                    <span class="abbreviation" title="Linking Verb">系动词(V)</span> + 
+                                    <span class="abbreviation" title="Predicative">表语(P)</span>
+                                </td>
+                                <td class="px-6 py-4"><em><span class="example-highlight">He</span> <span class="example-highlight">is</span> <span class="example-highlight">happy</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主谓双宾结构</td>
+                                <td class="px-6 py-4 font-mono text-sm">S + V + IO + DO</td>
+                                <td class="px-6 py-4">
+                                    主语(S) + 谓语动词(V) + 
+                                    <span class="abbreviation" title="Indirect Object">间接宾语(IO)</span> + 
+                                    <span class="abbreviation" title="Direct Object">直接宾语(DO)</span>
+                                </td>
+                                <td class="px-6 py-4"><em><span class="example-highlight">I</span> <span class="example-highlight">gave</span> <span class="example-highlight">her</span> <span class="example-highlight">a gift</span>.</em></td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-primary">主谓宾补结构</td>
+                                <td class="px-6 py-4 font-mono text-sm">S + V + O + C</td>
+                                <td class="px-6 py-4">
+                                    主语(S) + 谓语动词(V) + 宾语(O) + 
+                                    <span class="abbreviation" title="Complement">补语(C)</span>
+                                </td>
+                                <td class="px-6 py-4"><em><span class="example-highlight">We</span> <span class="example-highlight">elected</span> <span class="example-highlight">him</span> <span class="example-highlight">leader</span>.</em></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- 关键概念解析 -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <i class="fa fa-lightbulb-o text-accent mr-2"></i>关键概念解析
+                    </h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="font-medium w-24 mt-1">不及物动词：</span>
+                            <span>本身意义完整，无需接宾语（如：run, sleep, arrive）</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-medium w-24 mt-1">及物动词：</span>
+                            <span>必须接宾语才能使句意完整（如：eat, read, buy）</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-medium w-24 mt-1">系动词：</span>
+                            <span>不表示动作，仅连接主语和表语（如：be, become, seem）</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-medium w-24 mt-1">双宾语动词：</span>
+                            <span>可接两个宾语（指人的间接宾语和指物的直接宾语），如：give, teach, send</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="font-medium w-24 mt-1">宾补动词：</span>
+                            <span>需要宾语加补语才能表达完整意思，如：make, elect, paint</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <i class="fa fa-exclamation-circle text-accent mr-2"></i>常见误区
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                            <div>
+                                <p class="font-medium">混淆不及物动词和及物动词</p>
+                                <p class="text-gray-600 text-sm">错误：He arrived Beijing.（arrive是不及物动词）</p>
+                                <p class="text-gray-600 text-sm">正确：He arrived in Beijing.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                            <div>
+                                <p class="font-medium">误用主系表结构中的系动词</p>
+                                <p class="text-gray-600 text-sm">错误：She looks happily.（look是系动词，后接形容词）</p>
+                                <p class="text-gray-600 text-sm">正确：She looks happy.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-times-circle text-red-500 mt-1 mr-2"></i>
+                            <div>
+                                <p class="font-medium">混淆双宾语和宾补结构</p>
+                                <p class="text-gray-600 text-sm">双宾语：She gave me a pen.（两个独立宾语）</p>
+                                <p class="text-gray-600 text-sm">宾补：She made me happy.（补语说明宾语状态）</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 详细例句部分 -->
+        <section id="examples" class="mb-20">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-file-text-o mr-3"></i>各句型详细示例
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 主谓结构示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <span class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-2 text-sm">1</span>
+                        主谓结构 (S + V)
+                    </h4>
+                    <p class="mb-4 text-gray-600">主语 + 不及物动词，动词本身能表达完整意思：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">基础例句：</span>
+                            <span><em><span class="example-highlight">The sun</span> <span class="example-highlight">rises</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">带时间状语：</span>
+                            <span><em><span class="example-highlight">They</span> <span class="example-highlight">arrived</span> yesterday.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">带动词短语：</span>
+                            <span><em><span class="example-highlight">We</span> <span class="example-highlight">woke up</span> early.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">带地点状语：</span>
+                            <span><em><span class="example-highlight">Birds</span> <span class="example-highlight">sing</span> in the tree.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">常用不及物动词：</span>
+                            <span class="text-gray-600">arrive, come, go, happen, live, sleep, walk, run</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 主谓宾结构示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <span class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-2 text-sm">2</span>
+                        主谓宾结构 (S + V + O)
+                    </h4>
+                    <p class="mb-4 text-gray-600">主语 + 及物动词 + 宾语，宾语是动作的承受者：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">名词作宾语：</span>
+                            <span><em><span class="example-highlight">She</span> <span class="example-highlight">reads</span> <span class="example-highlight">books</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">代词作宾语：</span>
+                            <span><em><span class="example-highlight">We</span> <span class="example-highlight">know</span> <span class="example-highlight">him</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">动名词作宾语：</span>
+                            <span><em><span class="example-highlight">They</span> <span class="example-highlight">enjoy</span> <span class="example-highlight">swimming</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">从句作宾语：</span>
+                            <span><em><span class="example-highlight">I</span> <span class="example-highlight">think</span> <span class="example-highlight">that he is right</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">常用及物动词：</span>
+                            <span class="text-gray-600">eat, have, like, make, need, read, say, want</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 主系表结构示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <span class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-2 text-sm">3</span>
+                        主系表结构 (S + V + P)
+                    </h4>
+                    <p class="mb-4 text-gray-600">主语 + 系动词 + 表语，表语说明主语的状态或特征：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">be动词：</span>
+                            <span><em><span class="example-highlight">He</span> <span class="example-highlight">is</span> <span class="example-highlight">a teacher</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">感官动词：</span>
+                            <span><em><span class="example-highlight">The food</span> <span class="example-highlight">tastes</span> <span class="example-highlight">delicious</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">变化动词：</span>
+                            <span><em><span class="example-highlight">The leaves</span> <span class="example-highlight">turn</span> <span class="example-highlight">yellow</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">介词短语作表语：</span>
+                            <span><em><span class="example-highlight">My book</span> <span class="example-highlight">is</span> <span class="example-highlight">on the desk</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">常见系动词：</span>
+                            <span class="text-gray-600">be, become, feel, get, grow, look, seem, smell, sound, taste, turn</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 主谓双宾结构示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <span class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-2 text-sm">4</span>
+                        主谓双宾结构 (S + V + IO + DO)
+                    </h4>
+                    <p class="mb-4 text-gray-600">主语 + 动词 + 间接宾语(人) + 直接宾语(物)：</p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">基础结构：</span>
+                            <span><em><span class="example-highlight">She</span> <span class="example-highlight">sent</span> <span class="example-highlight">me</span> <span class="example-highlight">a letter</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">带to的转换形式：</span>
+                            <span><em><span class="example-highlight">He</span> <span class="example-highlight">taught</span> <span class="example-highlight">English</span> <span class="example-highlight">to us</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">带for的转换形式：</span>
+                            <span><em><span class="example-highlight">Mother</span> <span class="example-highlight">bought</span> <span class="example-highlight">a toy</span> <span class="example-highlight">for my brother</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">较长宾语后置：</span>
+                            <span><em><span class="example-highlight">I</span> <span class="example-highlight">gave</span> <span class="example-highlight">a book</span> <span class="example-highlight">to the girl who sits next to me</span>.</em></span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-sm text-gray-500">常用双宾动词：</span>
+                            <span class="text-gray-600">bring, buy, give, lend, make, pass, read, send, show, teach, tell, write</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 主谓宾补结构示例 -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover md:col-span-2">
+                    <h4 class="text-xl font-semibold mb-4 text-dark flex items-center">
+                        <span class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center mr-2 text-sm">5</span>
+                        主谓宾补结构 (S + V + O + C)
+                    </h4>
+                    <p class="mb-4 text-gray-600">主语 + 动词 + 宾语 + 补语，补语补充说明宾语的状态或身份：</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <ul class="space-y-3">
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">名词作宾补：</span>
+                                <span><em><span class="example-highlight">We</span> <span class="example-highlight">elected</span> <span class="example-highlight">him</span> <span class="example-highlight">monitor</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">形容词作宾补：</span>
+                                <span><em><span class="example-highlight">The news</span> <span class="example-highlight">made</span> <span class="example-highlight">her</span> <span class="example-highlight">sad</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">不定式作宾补：</span>
+                                <span><em><span class="example-highlight">I</span> <span class="example-highlight">want</span> <span class="example-highlight">you</span> <span class="example-highlight">to stay</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">分词作宾补：</span>
+                                <span><em><span class="example-highlight">I</span> <span class="example-highlight">saw</span> <span class="example-highlight">them</span> <span class="example-highlight">playing football</span>.</em></span>
+                            </li>
+                        </ul>
+                        <ul class="space-y-3">
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">介词短语作宾补：</span>
+                                <span><em><span class="example-highlight">We</span> <span class="example-highlight">found</span> <span class="example-highlight">the cat</span> <span class="example-highlight">under the bed</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">副词作宾补：</span>
+                                <span><em><span class="example-highlight">He</span> <span class="example-highlight">left</span> <span class="example-highlight">the door</span> <span class="example-highlight">open</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">被动语态中的主补：</span>
+                                <span><em><span class="example-highlight">He</span> <span class="example-highlight">was elected</span> <span class="example-highlight">president</span>.</em></span>
+                            </li>
+                            <li class="flex flex-col">
+                                <span class="text-sm text-gray-500">常用宾补动词：</span>
+                                <span class="text-gray-600">appoint, believe, consider, elect, find, keep, make, name, see, want</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15道练习题部分 -->
+        <section id="test" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-primary flex items-center">
+                <i class="fa fa-pencil mr-3"></i>练习题（共15题）
+            </h3>
+            
+            <!-- 1-5题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">1. 判断下列句子属于哪种基本句型</h3>
+                        <p class="italic text-gray-700 mb-4">The children are playing.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓结构 (S + V)</p>
+                        <p class="text-gray-600">解析：The children（主语）+ are playing（谓语，不及物动词），句子结构完整。</p>
+                    </div>
+                </div>
+
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">2. 判断下列句子属于哪种基本句型</h3>
+                        <p class="italic text-gray-700 mb-4">She looks beautiful.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主系表结构 (S + V + P)</p>
+                        <p class="text-gray-600">解析：She（主语）+ looks（系动词）+ beautiful（表语），系动词后接表语说明主语特征。</p>
+                    </div>
+                </div>
+
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">3. 判断下列句子属于哪种基本句型</h3>
+                        <p class="italic text-gray-700 mb-4">He bought a new car.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓宾结构 (S + V + O)</p>
+                        <p class="text-gray-600">解析：He（主语）+ bought（及物动词）+ a new car（宾语），宾语是动作的承受者。</p>
+                    </div>
+                </div>
+
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">4. 判断下列句子属于哪种基本句型</h3>
+                        <p class="italic text-gray-700 mb-4">They elected him chairman.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓宾补结构 (S + V + O + C)</p>
+                        <p class="text-gray-600">解析：They（主语）+ elected（谓语）+ him（宾语）+ chairman（补语），补语说明宾语的身份。</p>
+                    </div>
+                </div>
+
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">5. 判断下列句子属于哪种基本句型</h3>
+                        <p class="italic text-gray-700 mb-4">I will tell you a secret.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓双宾结构 (S + V + IO + DO)</p>
+                        <p class="text-gray-600">解析：I（主语）+ will tell（谓语）+ you（间接宾语）+ a secret（直接宾语），包含两个宾语。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6-10题 -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">6. 分析句子成分并指出句型</h3>
+                        <p class="italic text-gray-700 mb-4">The old man walks slowly in the park.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓结构 (S + V)</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语(S)：The old man</li>
+                            <li>谓语(V)：walks</li>
+                            <li>状语：slowly（方式）、in the park（地点）</li>
+                        </ul>
+                        <p class="text-gray-600 mt-2">解析：核心结构是主谓，状语仅起修饰作用，不改变基本句型。</p>
+                    </div>
+                </div>
+
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">7. 分析句子成分并指出句型</h3>
+                        <p class="italic text-gray-700 mb-4">Her father gave her a valuable necklace.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓双宾结构 (S + V + IO + DO)</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语(S)：Her father</li>
+                            <li>谓语(V)：gave</li>
+                            <li>间接宾语(IO)：her</li>
+                            <li>直接宾语(DO)：a valuable necklace</li>
+                        </ul>
+                        <p class="text-gray-600 mt-2">解析：可转换为"Her father gave a valuable necklace to her"。</p>
+                    </div>
+                </div>
+
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">8. 分析句子成分并指出句型</h3>
+                        <p class="italic text-gray-700 mb-4">We consider the plan very practical.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓宾补结构 (S + V + O + C)</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>主语(S)：We</li>
+                            <li>谓语(V)：consider</li>
+                            <li>宾语(O)：the plan</li>
+                            <li>补语(C)：very practical</li>
+                        </ul>
+                        <p class="text-gray-600 mt-2">解析："very practical"补充说明宾语"the plan"的特征。</p>
+                    </div>
+                </div>
+
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">9. 下列句子属于哪种句型？并改正错误</h3>
+                        <p class="italic text-gray-700 mb-4">The food smells deliciously.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主系表结构 (S + V + P)</p>
+                        <p class="text-gray-600 mb-2">错误分析：smell是系动词，后面应接形容词作表语，而非副词。</p>
+                        <p class="text-gray-600">正确句子：The food smells delicious.</p>
+                    </div>
+                </div>
+
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">10. 下列句子属于哪种句型？并改正错误</h3>
+                        <p class="italic text-gray-700 mb-4">He arrived Shanghai yesterday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：主谓结构 (S + V)</p>
+                        <p class="text-gray-600 mb-2">错误分析：arrive是不及物动词，不能直接接宾语，需加介词in/at。</p>
+                        <p class="text-gray-600">正确句子：He arrived in Shanghai yesterday.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11-15题 -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">11. 根据所给句型补全句子</h3>
+                        <p class="italic text-gray-700 mb-4">主谓宾结构 (S + V + O)：She ______ (read) a ______ (有趣的书).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：She reads a funny book.</p>
+                        <p class="text-gray-600">解析：She（主语）+ reads（谓语，及物动词）+ a funny book（宾语），构成完整的主谓宾结构。</p>
+                    </div>
+                </div>
+
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">12. 根据所给句型补全句子</h3>
+                        <p class="italic text-gray-700 mb-4">主系表结构 (S + V + P)：The weather ______ (变得) ______ (寒冷) in winter.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The weather becomes cold in winter.</p>
+                        <p class="text-gray-600">解析：The weather（主语）+ becomes（系动词）+ cold（表语），构成主系表结构。</p>
+                    </div>
+                </div>
+
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">13. 将下列句子转换为双宾语的另一种形式</h3>
+                        <p class="italic text-gray-700 mb-4">My mother cooked me a delicious meal.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：My mother cooked a delicious meal for me.</p>
+                        <p class="text-gray-600">解析：cook是可接for的双宾动词，转换结构为"主语 + 动词 + 直接宾语 + for + 间接宾语"。</p>
+                    </div>
+                </div>
+
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">14. 判断下列两句句型是否相同，并说明原因</h3>
+                        <p class="italic text-gray-700 mb-2">A. She made a cake.</p>
+                        <p class="italic text-gray-700 mb-4">B. She made him happy.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：句型不同</p>
+                        <ul class="list-disc pl-5 text-gray-600">
+                            <li>A句是主谓宾结构(S + V + O)：a cake是动作made的承受者</li>
+                            <li>B句是主谓宾补结构(S + V + O + C)：happy补充说明宾语him的状态</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow overflow-hidden card-hover md:col-span-2">
+                    <div class="p-5">
+                        <h3 class="font-semibold mb-3">15. 分析复杂句的核心句型</h3>
+                        <p class="italic text-gray-700 mb-4">On a beautiful morning, my best friend gave me a very interesting storybook which I had wanted for a long time.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-gray-50 p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：核心句型是主谓双宾结构 (S + V + IO + DO)</p>
+                        <ul class="list-disc pl-5 text-gray-600 mb-2">
+                            <li>主语(S)：my best friend</li>
+                            <li>谓语(V)：gave</li>
+                            <li>间接宾语(IO)：me</li>
+                            <li>直接宾语(DO)：a very interesting storybook</li>
+                            <li>修饰成分：On a beautiful morning（时间状语）、which引导的定语从句（修饰storybook）</li>
+                        </ul>
+                        <p class="text-gray-600">解析：复杂句是在基本句型基础上添加修饰成分（状语、定语等）构成的，但核心句型不变。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-sitemap text-primary text-xl"></i>
+                        <span class="font-bold">英语基本句型学习指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">掌握五大句型，构建正确句子</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-question-circle"></i> 帮助
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-envelope"></i> 联系我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 解析答案的显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

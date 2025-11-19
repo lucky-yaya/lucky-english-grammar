@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语疑问句完全指南 | Interrogative Sentences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#3B82F6',
+                        accent: '#6366F1',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .question-mark {
+                position: relative;
+                padding-left: 2rem;
+            }
+            .question-mark::before {
+                content: "?";
+                position: absolute;
+                left: 0;
+                top: -0.3rem;
+                font-size: 1.5rem;
+                font-weight: bold;
+                color: #10B981;
+            }
+            .rule-box {
+                border-left: 4px solid #10B981;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);
+            }
+            .highlight {
+                background-color: rgba(16, 185, 129, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 100px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 160px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+                table th:nth-child(4), table td:nth-child(4) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-question-circle text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语疑问句指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">类型</a>
+                <a href="#structures" class="text-gray-600 hover:text-primary transition-colors">结构</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-accent/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语疑问句详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握疑问句的类型、结构和用法，提升英语交流与理解能力</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>疑问句是用来提出问题、寻求信息或确认某事的句子类型</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>疑问句概述
+                </h3>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-light rounded-lg p-5">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-flag text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">定义</h4>
+                        <p class="text-gray-600">疑问句（Interrogative Sentence）是用来提出问题，以期得到信息或确认的句子，通常以问号(?)结尾。</p>
+                    </div>
+                    
+                    <div class="bg-light rounded-lg p-5">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-check-square-o text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">特征</h4>
+                        <p class="text-gray-600">通常将助动词、情态动词或be动词置于主语之前，语调在句末上升，书面形式以问号结尾。</p>
+                    </div>
+                    
+                    <div class="bg-light rounded-lg p-5">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa fa-comments text-primary text-xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">功能</h4>
+                        <p class="text-gray-600">用于获取信息、确认事实、寻求帮助、提出建议等，是日常交流中不可或缺的句子类型。</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-5 bg-primary/5 rounded-lg">
+                    <h4 class="font-semibold text-lg mb-3 text-gray-800">基本例句对比</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <p class="font-medium text-gray-700">陈述句（Declarative）</p>
+                            <p class="italic mt-1">She is a teacher.</p>
+                            <p class="italic mt-1">They will come tomorrow.</p>
+                            <p class="italic mt-1">He likes playing football.</p>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-700">疑问句（Interrogative）</p>
+                            <p class="italic mt-1 question-mark">Is she a teacher?</p>
+                            <p class="italic mt-1 question-mark">Will they come tomorrow?</p>
+                            <p class="italic mt-1 question-mark">Does he like playing football?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 疑问句类型 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sitemap text-primary mr-3"></i>疑问句的主要类型
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 一般疑问句 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>1. 一般疑问句 (General Question)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                            <p class="text-gray-600">用于询问一件事情是否属实，通常用yes或no回答，也称为"是非疑问句"。</p>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">助动词/情态动词/Be动词 + 主语 + 谓语 + 其他成分？</p>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li class="question-mark"><em><span class="highlight">Is</span> this your book?</em> — Yes, it is.</li>
+                                <li class="question-mark"><em><span class="highlight">Do</span> you speak English?</em> — No, I don't.</li>
+                                <li class="question-mark"><em><span class="highlight">Can</span> she play the piano?</em> — Yes, she can.</li>
+                                <li class="question-mark"><em><span class="highlight">Will</span> they attend the meeting?</em> — I think so.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 特殊疑问句 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-question-circle mr-2"></i>2. 特殊疑问句 (Special Question)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                            <p class="text-gray-600">用于询问具体信息（如人、物、时间、地点、方式等），以疑问词开头。</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">常用疑问词</h5>
+                            <div class="grid grid-cols-2 gap-2">
+                                <div class="bg-light p-2 rounded"><span class="font-medium">what</span> — 什么</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">who</span> — 谁</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">whom</span> — 谁（宾格）</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">whose</span> — 谁的</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">which</span> — 哪一个</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">when</span> — 何时</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">where</span> — 何地</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">why</span> — 为什么</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">how</span> — 如何</div>
+                                <div class="bg-light p-2 rounded"><span class="font-medium">how many/much</span> — 多少</div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">疑问词 + 助动词/情态动词/Be动词 + 主语 + 其他成分？</p>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li class="question-mark"><em><span class="highlight">What</span> is your name?</em> — My name is Tom.</li>
+                                <li class="question-mark"><em><span class="highlight">Where</span> do you live?</em> — I live in Beijing.</li>
+                                <li class="question-mark"><em><span class="highlight">How</span> does this machine work?</em> — Let me show you.</li>
+                                <li class="question-mark"><em><span class="highlight">Why</span> did she leave early?</em> — She was not feeling well.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 选择疑问句 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-list-ul mr-2"></i>3. 选择疑问句 (Alternative Question)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                            <p class="text-gray-600">提供两个或多个选项，询问其中哪一个是正确的，不能用yes/no回答，而应选择其中一项回答。</p>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">一般疑问句 + <span class="highlight">or</span> + 选择部分？</p>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded mt-1">特殊疑问句 + 选择部分 + <span class="highlight">or</span> + 选择部分？</p>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li class="question-mark"><em>Would you like <span class="highlight">tea or coffee</span>?</em> — Coffee, please.</li>
+                                <li class="question-mark"><em>Do you prefer <span class="highlight">reading or watching TV</span>?</em> — I prefer reading.</li>
+                                <li class="question-mark"><em><span class="highlight">Which</span> season do you like best, <span class="highlight">spring or autumn</span>?</em> — I like autumn best.</li>
+                                <li class="question-mark"><em>Will you go there <span class="highlight">by bus or by train</span>?</em> — By train.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 反意疑问句 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-exchange mr-2"></i>4. 反意疑问句 (Tag Question)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">功能</h5>
+                            <p class="text-gray-600">由一个陈述句和一个简短的疑问句组成，用于确认陈述的内容是否正确，或寻求对方的同意。</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">基本规则</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>前肯后否：陈述句为肯定，疑问句部分用否定</li>
+                                <li>前否后肯：陈述句为否定，疑问句部分用肯定</li>
+                                <li>人称和时态前后保持一致</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">陈述句, + 简短疑问(助动词/Be动词 + 主语)？</p>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li class="question-mark"><em>You are a student, <span class="highlight">aren't you</span>?</em> — Yes, I am.</li>
+                                <li class="question-mark"><em>He can't swim, <span class="highlight">can he</span>?</em> — No, he can't.</li>
+                                <li class="question-mark"><em>She didn't go to school, <span class="highlight">did she</span>?</em> — No, she was ill.</li>
+                                <li class="question-mark"><em>They will come, <span class="highlight">won't they</span>?</em> — I think so.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 疑问句结构详解 -->
+        <section id="structures" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-cogs text-primary mr-3"></i>疑问句结构详解
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">不同时态的疑问句结构</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">时态</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">陈述句</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">一般疑问句</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">特殊疑问句 (what)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm font-medium text-gray-700">一般现在时</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">He plays football.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Does he play football?</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">What does he play?</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm font-medium text-gray-700">一般过去时</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She went to Paris.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Did she go to Paris?</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Where did she go?</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm font-medium text-gray-700">一般将来时</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">They will arrive at 5pm.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Will they arrive at 5pm?</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">When will they arrive?</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm font-medium text-gray-700">现在进行时</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I am reading a book.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Are you reading a book?</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">What are you reading?</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm font-medium text-gray-700">现在完成时</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">We have finished the work.</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Have you finished the work?</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">What have you finished?</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="mt-8">
+                    <h4 class="text-xl font-semibold mb-4 text-gray-800">特殊结构与注意事项</h4>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-light p-5 rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-3">含情态动词的疑问句</h5>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><em>Can you speak French?</em></li>
+                                <li><em>May I borrow your pen?</em></li>
+                                <li><em>Must we finish it today?</em></li>
+                                <li><em>Should I call him now?</em></li>
+                                <li class="mt-3 text-sm italic">结构：情态动词 + 主语 + 动词原形 + ...?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-light p-5 rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-3">反意疑问句的特殊情况</h5>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><em>Let's go, shall we?</em>（Let's开头用shall we）</li>
+                                <li><em>He has few friends, has he?</em>（含否定词用肯定疑问）</li>
+                                <li><em>Nothing is wrong, is it?</em>（指物的不定代词用it）</li>
+                                <li><em>I'm late, aren't I?</em>（I'm后用aren't I）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 疑问句练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>疑问句练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 将下列陈述句改为一般疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">They live in London.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Do they live in London?</p>
+                        <p class="text-gray-600">解析：一般现在时，主语为复数，借助助动词do置于句首构成疑问句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 对划线部分提问（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">She bought <span class="underline">a new dress</span> yesterday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：What did she buy yesterday?</p>
+                        <p class="text-gray-600">解析：对事物提问用what，一般过去时需借助助动词did，动词还原为原形。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 完成下列反意疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">You haven't seen this movie, ______?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：have you</p>
+                        <p class="text-gray-600">解析：前半句是否定形式（haven't），后半句用肯定形式，保持时态一致。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 改为选择疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">She likes tea.（用coffee作为选项）</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Does she like tea or coffee?</p>
+                        <p class="text-gray-600">解析：一般现在时的选择疑问句，借助助动词does，用or连接两个选项。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 对划线部分提问（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">They go to the gym <span class="underline">three times a week</span>.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How often do they go to the gym?</p>
+                        <p class="text-gray-600">解析：对频率提问用how often，一般现在时复数主语借助助动词do。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 翻译句子（一般疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">他正在写一封电子邮件吗？</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Is he writing an email?</p>
+                        <p class="text-gray-600">解析：现在进行时的疑问句，将be动词is置于主语he之前。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 翻译句子（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">你为什么想换工作？</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Why do you want to change your job?</p>
+                        <p class="text-gray-600">解析：对原因提问用why，一般现在时借助助动词do构成疑问句。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 完成下列反意疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">Let's have a meeting, ______?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：shall we</p>
+                        <p class="text-gray-600">解析：以Let's（包括说话者和听者）开头的祈使句，反意疑问部分用shall we。</p>
+                    </div>
+                </div>
+
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 将下列陈述句改为一般疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">He has finished his homework.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Has he finished his homework?</p>
+                        <p class="text-gray-600">解析：现在完成时的疑问句，将助动词has置于主语he之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 对划线部分提问（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">The meeting will start <span class="underline">at 3 o'clock</span>.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：When will the meeting start?</p>
+                        <p class="text-gray-600">解析：对时间提问用when，一般将来时将助动词will置于主语之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 完成下列反意疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">This is your first visit to Shanghai, ______?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：isn't it</p>
+                        <p class="text-gray-600">解析：前半句是肯定形式，后半句用否定形式，主语this在疑问部分用it代替。</p>
+                    </div>
+                </div>
+
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 改为选择疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">They will travel to Japan.（用Korea作为选项）</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Will they travel to Japan or Korea?</p>
+                        <p class="text-gray-600">解析：一般将来时的选择疑问句，将助动词will置于句首，用or连接两个选项。</p>
+                    </div>
+                </div>
+
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 对划线部分提问（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4"><span class="underline">John</span> helped me with my project.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Who helped you with your project?</p>
+                        <p class="text-gray-600">解析：对人提问用who，在特殊疑问句中作主语时，语序不变。</p>
+                    </div>
+                </div>
+
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 翻译句子（一般疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">他们已经收到我的邮件了吗？</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Have they received my email?</p>
+                        <p class="text-gray-600">解析：现在完成时的疑问句，将助动词have置于主语they之前。</p>
+                    </div>
+                </div>
+
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 翻译句子（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">你觉得这部电影怎么样？</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：What do you think of this movie?</p>
+                        <p class="text-gray-600">解析：询问对事物的看法用what do you think of...的固定结构。</p>
+                    </div>
+                </div>
+
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 完成下列反意疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">She can speak three languages, ______?</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：can't she</p>
+                        <p class="text-gray-600">解析：前半句含情态动词can且为肯定形式，后半句用can't + 主语she。</p>
+                    </div>
+                </div>
+
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 改为选择疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">He is studying math.（用physics作为选项）</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Is he studying math or physics?</p>
+                        <p class="text-gray-600">解析：现在进行时的选择疑问句，将be动词is置于句首，用or连接两个选项。</p>
+                    </div>
+                </div>
+
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 对划线部分提问（特殊疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">The book costs <span class="underline">50 dollars</span>.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：How much does the book cost?</p>
+                        <p class="text-gray-600">解析：对价格（不可数名词）提问用how much，一般现在时第三人称单数借助助动词does。</p>
+                    </div>
+                </div>
+
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 将下列陈述句改为一般疑问句</h4>
+                        <p class="italic text-gray-700 mb-4">We should attend the lecture.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Should we attend the lecture?</p>
+                        <p class="text-gray-600">解析：含情态动词should的陈述句变疑问句，将should置于句首。</p>
+                    </div>
+                </div>
+
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（反意疑问句）</h4>
+                        <p class="italic text-gray-700 mb-4">他们不会迟到，对吗？</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：They won't be late, will they?</p>
+                        <p class="text-gray-600">解析：前半句是否定形式（won't），后半句用肯定形式will they，保持时态一致。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-question-circle text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语疑问句指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握英语疑问句的类型、结构与用法</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

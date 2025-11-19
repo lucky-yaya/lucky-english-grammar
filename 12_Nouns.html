@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语名词完全指南 | English Nouns</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#34D399',
+                        accent: '#6EE7B7',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .noun-highlight {
+                color: #10B981;
+                font-weight: bold;
+            }
+            .rule-box {
+                border-left: 4px solid #10B981;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-cube text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语名词指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">名词类型</a>
+                <a href="#forms" class="text-gray-600 hover:text-primary transition-colors">名词形式</a>
+                <a href="#usage" class="text-gray-600 hover:text-primary transition-colors">用法规则</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语名词详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握名词的分类、数的变化和用法规则</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>名词是表示人、事物、地点、抽象概念等的词类</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>名词概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是名词？</h4>
+                        <p class="text-gray-600 mb-4">名词(Noun)是英语中最基本的词类之一，用来表示<strong>人、事物、地点、抽象概念、品质或行为</strong>等。名词在句子中可以充当主语、宾语、表语、定语等多种成分，是构成句子的基本要素。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">名词的功能示例</h5>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示人：<span class="italic"><span class="noun-highlight">teacher</span>, <span class="noun-highlight">student</span>, <span class="noun-highlight">doctor</span></span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示事物：<span class="italic"><span class="noun-highlight">book</span>, <span class="noun-highlight">computer</span>, <span class="noun-highlight">car</span></span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示地点：<span class="italic"><span class="noun-highlight">school</span>, <span class="noun-highlight">city</span>, <span class="noun-highlight">country</span></span></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                                    <span>表示抽象概念：<span class="italic"><span class="noun-highlight">love</span>, <span class="noun-highlight">happiness</span>, <span class="noun-highlight">freedom</span></span></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">名词在句子中的作用</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">1. 作主语</h5>
+                                <p class="text-sm text-gray-600 mb-1">表示句子描述的主体</p>
+                                <p class="italic"><span class="noun-highlight">The dog</span> is barking.</p>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">2. 作宾语</h5>
+                                <p class="text-sm text-gray-600 mb-1">表示动作的承受者</p>
+                                <p class="italic">She is reading <span class="noun-highlight">a book</span>.</p>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">3. 作表语</h5>
+                                <p class="text-sm text-gray-600 mb-1">说明主语的身份或状态</p>
+                                <p class="italic">He is <span class="noun-highlight">a teacher</span>.</p>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h5 class="font-medium text-gray-800 mb-2">4. 作定语</h5>
+                                <p class="text-sm text-gray-600 mb-1">修饰另一个名词</p>
+                                <p class="italic">This is a <span class="noun-highlight">school</span> bus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 名词的类型 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sitemap text-primary mr-3"></i>名词的类型
+            </h3>
+            
+            <p class="text-gray-600 mb-6">英语名词可以根据不同的标准进行分类，主要有以下几种类型：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- 专有名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-star text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">专有名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>表示特定的人、地方、组织等的专有名称</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>首字母通常大写，一般不加冠词</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2"><span class="noun-highlight">John</span> is my friend.</p>
+                        <p class="italic"><span class="noun-highlight">Beijing</span> is the capital of China.</p>
+                    </div>
+                </div>
+                
+                <!-- 普通名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-users text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">普通名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>表示一类人、事物或抽象概念的名称</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>首字母不大写，可加冠词</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2>A <span class="noun-highlight">teacher</span> teaches students.</p>
+                        <p class="italic">I bought a new <span class="noun-highlight">book</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 可数名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-calculator text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">可数名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>可以计数的名词</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>有单数和复数形式</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2>I have a <span class="noun-highlight">pen</span>.</p>
+                        <p class="italic">She has three <span class="noun-highlight">books</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 不可数名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-tint text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">不可数名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>不能计数或难以计数的名词</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>只有单数形式，没有复数形式</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2>We need some <span class="noun-highlight">water</span>.</p>
+                        <p class="italic>She has much <span class="noun-highlight">knowledge</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 具体名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-couch text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">具体名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>表示可以通过感官感知的具体事物</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>多为可数名词，有具体形态</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2>The <span class="noun-highlight">table</span> is made of wood.</p>
+                        <p class="italic">He bought a new <span class="noun-highlight">car</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 抽象名词 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-heart text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">抽象名词</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">定义：</span>表示抽象概念、品质、情感等的名词</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">特点：</span>多为不可数名词，无具体形态</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2"><span class="noun-highlight">Love</span> is a beautiful thing.</p>
+                        <p class="italic">He has great <span class="noun-highlight">courage</span>.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">名词类型与特点对照表</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">名词类型</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">主要特点</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">专有名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示特定的人、地方或组织，首字母大写</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">London</span>, <span class="noun-highlight">Apple Inc.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">普通名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示一类人或事物，首字母不大写</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">city</span>, <span class="noun-highlight">company</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">可数名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">可以计数，有单复数形式</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">book</span> → <span class="noun-highlight">books</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">不可数名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">不能计数，只有单数形式</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">water</span>, <span class="noun-highlight">information</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">具体名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示可感知的具体事物</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">chair</span>, <span class="noun-highlight">tree</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">抽象名词</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">表示抽象概念或情感</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="noun-highlight">happiness</span>, <span class="noun-highlight">freedom</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 名词的形式 -->
+        <section id="forms" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-exchange text-primary mr-3"></i>名词的形式
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">可数名词的复数形式</h4>
+                    <p class="text-gray-600 mb-6">大多数可数名词有单数和复数两种形式，复数形式的构成有规则变化和不规则变化：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 规则变化</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 一般情况下加-s：<span class="noun-highlight">book</span> → <span class="noun-highlight">books</span></li>
+                                <li>• 以s, x, ch, sh结尾的加-es：<span class="noun-highlight">bus</span> → <span class="noun-highlight">buses</span></li>
+                                <li>• 以辅音字母+y结尾的，变y为i加-es：<span class="noun-highlight">city</span> → <span class="noun-highlight">cities</span></li>
+                                <li>• 以o结尾的多数加-es：<span class="noun-highlight">potato</span> → <span class="noun-highlight">potatoes</span></li>
+                                <li>• 以f或fe结尾的，变f/fe为v加-es：<span class="noun-highlight">leaf</span> → <span class="noun-highlight">leaves</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 不规则变化</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 完全变化：<span class="noun-highlight">man</span> → <span class="noun-highlight">men</span>, <span class="noun-highlight">woman</span> → <span class="noun-highlight">women</span></li>
+                                <li>• 单复数同形：<span class="noun-highlight">sheep</span> → <span class="noun-highlight">sheep</span>, <span class="noun-highlight">deer</span> → <span class="noun-highlight">deer</span></li>
+                                <li>• 其他特殊变化：<span class="noun-highlight">child</span> → <span class="noun-highlight">children</span>, <span class="noun-highlight">foot</span> → <span class="noun-highlight">feet</span></li>
+                                <li>• 外来词复数：<span class="noun-highlight">crisis</span> → <span class="noun-highlight">crises</span>, <span class="noun-highlight">phenomenon</span> → <span class="noun-highlight">phenomena</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">名词的所有格形式</h4>
+                    <p class="text-gray-600 mb-6">名词的所有格表示所属关系，通常用来表示"……的"，有以下几种构成方式：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 单数名词的所有格</h5>
+                            <p class="text-sm text-gray-600 mb-2">在词尾加-'s</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="italic"><span class="noun-highlight">John's</span> book（约翰的书）</p>
+                                <p class="italic"><span class="noun-highlight">the girl's</span> bag（女孩的包）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 复数名词的所有格</h5>
+                            <p class="text-sm text-gray-600 mb-2">以s结尾的复数名词只加-'；不以s结尾的加-'s</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="italic"><span class="noun-highlight">the students'</span> classroom（学生们的教室）</p>
+                                <p class="italic"><span class="noun-highlight">the children's</span> toys（孩子们的玩具）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 其他所有格形式</h5>
+                            <p class="text-sm text-gray-600 mb-2">表示无生命事物的所有关系，常用of结构</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="italic">the cover <span class="noun-highlight">of the book</span>（书的封面）</p>
+                                <p class="italic">the roof <span class="noun-highlight">of the house</span>（房子的屋顶）</p>
+                                <p class="italic">双重所有格：a friend <span class="noun-highlight">of my father's</span>（我父亲的一个朋友）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 名词的用法规则 -->
+        <section id="usage" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-check-square-o text-primary mr-3"></i>名词的用法规则
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">冠词与名词的搭配</h4>
+                    <p class="text-gray-600 mb-6">冠词(a, an, the)与名词的搭配有特定规则，不同类型的名词使用不同的冠词：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 不定冠词a/an的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于单数可数名词前，表示泛指"一个"</li>
+                                <li>• a用于辅音音素开头的词前：<span class="noun-highlight">a book</span>, <span class="noun-highlight">a university</span></li>
+                                <li>• an用于元音音素开头的词前：<span class="noun-highlight">an apple</span>, <span class="noun-highlight">an hour</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 定冠词the的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 用于特指的人或事物前：<span class="noun-highlight">the book</span> on the desk</li>
+                                <li>• 用于独一无二的事物前：<span class="noun-highlight">the sun</span>, <span class="noun-highlight">the moon</span></li>
+                                <li>• 用于复数可数名词前表示泛指一类事物：<span class="noun-highlight">the computer</span> has changed our life</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 零冠词的用法</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 复数可数名词表示泛指：<span class="noun-highlight">Books</span> are our good friends.</li>
+                                <li>• 不可数名词表示泛指：<span class="noun-highlight">Water</span> is essential for life.</li>
+                                <li>• 专有名词前：<span class="noun-highlight">China</span>, <span class="noun-highlight">London</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">数量词与名词的搭配</h4>
+                    <p class="text-gray-600 mb-6">不同类型的名词需要搭配不同的数量词，可数名词和不可数名词在这方面有明显区别：</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 与可数名词搭配的数量词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• many: <span class="noun-highlight">many books</span>（很多书）</li>
+                                <li>• few/a few: <span class="noun-highlight">a few friends</span>（几个朋友）</li>
+                                <li>• several: <span class="noun-highlight">several students</span>（几个学生）</li>
+                                <li>• a number of: <span class="noun-highlight">a number of cars</span>（许多汽车）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 与不可数名词搭配的数量词</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• much: <span class="noun-highlight">much water</span>（很多水）</li>
+                                <li>• little/a little: <span class="noun-highlight">a little money</span>（一点钱）</li>
+                                <li>• a great deal of: <span class="noun-highlight">a great deal of time</span>（大量时间）</li>
+                                <li>• a lot of: <span class="noun-highlight">a lot of information</span>（很多信息）</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 不可数名词的量化表达</h5>
+                            <p class="text-sm text-gray-600 mb-2">不可数名词可以通过"数词+量词+of"结构来量化：</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• a cup of <span class="noun-highlight">tea</span>（一杯茶）</li>
+                                <li>• two bottles of <span class="noun-highlight">milk</span>（两瓶牛奶）</li>
+                                <li>• three pieces of <span class="noun-highlight">paper</span>（三张纸）</li>
+                                <li>• a loaf of <span class="noun-highlight">bread</span>（一条面包）</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 名词练习题 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>名词练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 写出下列名词的复数形式</h4>
+                        <p class="italic text-gray-700 mb-4">box → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：boxes</p>
+                        <p class="text-gray-600">解析：以x结尾的名词变复数时加-es，所以box的复数形式是boxes。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 写出下列名词的复数形式</h4>
+                        <p class="italic text-gray-700 mb-4">child → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：children</p>
+                        <p class="text-gray-600">解析：child是不规则变化的名词，其复数形式是children，不是childs。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 写出下列名词的所有格形式</h4>
+                        <p class="italic text-gray-700 mb-4">the girl → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the girl's</p>
+                        <p class="text-gray-600">解析：单数名词的所有格形式是在词尾加-'s，所以the girl的所有格是the girl's。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 写出下列名词的所有格形式</h4>
+                        <p class="italic text-gray-700 mb-4">the students → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：the students'</p>
+                        <p class="text-gray-600">解析：以s结尾的复数名词的所有格形式只加-'，所以the students的所有格是the students'。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">She is ______ (a / an) university student.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a</p>
+                        <p class="text-gray-600">解析：虽然university以元音字母u开头，但发音以辅音音素/j/开头，所以用a而不是an。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的数量词</h4>
+                        <p class="italic text-gray-700 mb-4">There are ______ (many / much) books on the shelf.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：many</p>
+                        <p class="text-gray-600">解析：books是可数名词复数形式，many用于修饰可数名词，much用于修饰不可数名词，所以选many。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的数量词</h4>
+                        <p class="italic text-gray-700 mb-4">I need ______ (a few / a little) water.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：a little</p>
+                        <p class="text-gray-600">解析：water是不可数名词，a little用于修饰不可数名词，a few用于修饰可数名词，所以选a little。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 识别名词类型</h4>
+                        <p class="italic text-gray-700 mb-4">"happiness" 是：</p>
+                        <p class="italic text-gray-700 mb-4">A. 可数名词 &nbsp;&nbsp; B. 抽象名词 &nbsp;&nbsp; C. 专有名词</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：happiness表示抽象的情感概念，没有具体形态，属于抽象名词，也是不可数名词。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 识别名词类型</h4>
+                        <p class="italic text-gray-700 mb-4">"Paris" 是：</p>
+                        <p class="italic text-gray-700 mb-4">A. 普通名词 &nbsp;&nbsp; B. 具体名词 &nbsp;&nbsp; C. 专有名词</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：C</p>
+                        <p class="text-gray-600">解析：Paris是特定城市的名称，首字母大写，属于专有名词，特指法国首都巴黎。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的名词形式</h4>
+                        <p class="italic text-gray-700 mb-4">I have two ______ (sister / sisters).</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：sisters</p>
+                        <p class="text-gray-600">解析：数词two表示复数概念，后面接可数名词的复数形式，所以用sisters。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. three piece of paper &nbsp;&nbsp; B. three pieces of paper</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：paper是不可数名词，需要用量词piece来量化，数词three后面的量词要用复数形式pieces，所以正确表达是three pieces of paper。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 写出下列名词的复数形式</h4>
+                        <p class="italic text-gray-700 mb-4">foot → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：feet</p>
+                        <p class="text-gray-600">解析：foot是不规则变化的名词，其复数形式是feet，不是foots。类似的还有tooth→teeth。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的冠词</h4>
+                        <p class="italic text-gray-700 mb-4">______ (The / A) sun is shining brightly.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：The</p>
+                        <p class="text-gray-600">解析：sun（太阳）是独一无二的事物，前面要用定冠词the。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的名词形式</h4>
+                        <p class="italic text-gray-700 mb-4">This is ______ (John / John's) car.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：John's</p>
+                        <p class="text-gray-600">解析：这里表示所属关系"约翰的车"，要用名词的所有格形式John's。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 写出下列名词的复数形式</h4>
+                        <p class="italic text-gray-700 mb-4">baby → ______</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：babies</p>
+                        <p class="text-gray-600">解析：以辅音字母+y结尾的名词变复数时，先变y为i，再加-es，所以baby的复数形式是babies。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（注意名词形式）</h4>
+                        <p class="italic text-gray-700 mb-4">桌子上有三个西红柿。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are three tomatoes on the table.</p>
+                        <p class="text-gray-600">解析："西红柿"的英文是tomato，以o结尾的名词变复数时加-es，所以用tomatoes。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（注意名词所有格）</h4>
+                        <p class="italic text-gray-700 mb-4">这是我弟弟的房间。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：This is my brother's room.</p>
+                        <p class="text-gray-600">解析：表示"我弟弟的"要用名词所有格形式brother's，构成名词所有格时在单数名词后加-'s。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（注意数量表达）</h4>
+                        <p class="italic text-gray-700 mb-4">我想要两杯咖啡。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I would like two cups of coffee.</p>
+                        <p class="text-gray-600">解析：coffee是不可数名词，需要用量词cup来量化，数词two后面的量词要用复数形式cups。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 选择正确的表达</h4>
+                        <p class="italic text-gray-700 mb-4">A. the door of the room &nbsp;&nbsp; B. the room's door</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：A</p>
+                        <p class="text-gray-600">解析：表示无生命事物的所有关系时，通常用of结构而不是-'s所有格，所以"房间的门"正确表达是the door of the room。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（注意名词复数）</h4>
+                        <p class="italic text-gray-700 mb-4">那些女人是老师。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Those women are teachers.</p>
+                        <p class="text-gray-600">解析："女人"的复数是women（不规则变化），"老师"的复数是teachers（规则变化加-s）。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-cube text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语名词指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握名词的分类、数的变化和用法规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

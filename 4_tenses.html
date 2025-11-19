@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语时态完全指南 | English Tenses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .tense-icon {
+                width: 12px;
+                height: 12px;
+                border-radius: 50%;
+                display: inline-block;
+                margin-right: 6px;
+            }
+            .rule-box {
+                border-left: 4px solid #3B82F6;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.15);
+            }
+            .highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .time-line {
+                position: relative;
+            }
+            .time-line::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 15px;
+                height: 100%;
+                width: 2px;
+                background-color: #3B82F6;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-clock-o text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语时态指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#present" class="text-gray-600 hover:text-primary transition-colors">现在时态</a>
+                <a href="#past" class="text-gray-600 hover:text-primary transition-colors">过去时态</a>
+                <a href="#future" class="text-gray-600 hover:text-primary transition-colors">将来时态</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-accent/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语时态详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握英语中12种主要时态的用法、结构和时间标志词</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>时态是表示动作发生时间和状态的动词形式</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>时态概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是时态？</h4>
+                        <p class="text-gray-600 mb-4">时态(Tense)是英语中表示动作发生的<strong>时间</strong>和<strong>状态</strong>的动词形式。英语时态通过动词的变化来体现，主要分为三个时间维度和四种动作状态。</p>
+                        
+                        <div class="bg-light p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">时态的两个核心要素</h5>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fa fa-calendar text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <span class="font-medium">时间</span>
+                                        <p class="text-sm text-gray-600">分为现在(Present)、过去(Past)和将来(Future)三大时间维度</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-refresh text-primary mt-1 mr-3"></i>
+                                    <div>
+                                        <span class="font-medium">状态</span>
+                                        <p class="text-sm text-gray-600">分为一般(Simple)、进行(Continuous)、完成(Perfect)和完成进行(Perfect Continuous)四种动作状态</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">英语的12种主要时态</h4>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-primary"></span>
+                                <span>一般现在时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-primary"></span>
+                                <span>现在进行时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-primary"></span>
+                                <span>现在完成时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-primary"></span>
+                                <span>现在完成进行时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-red-500"></span>
+                                <span>一般过去时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-red-500"></span>
+                                <span>过去进行时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-red-500"></span>
+                                <span>过去完成时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-red-500"></span>
+                                <span>过去完成进行时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-accent"></span>
+                                <span>一般将来时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-accent"></span>
+                                <span>将来进行时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-accent"></span>
+                                <span>将来完成时</span>
+                            </div>
+                            <div class="bg-light p-3 rounded-lg flex items-center">
+                                <span class="tense-icon bg-accent"></span>
+                                <span>将来完成进行时</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-primary/5 rounded-lg">
+                            <p class="text-sm text-gray-700 italic">
+                                <i class="fa fa-lightbulb-o text-accent mr-2"></i>
+                                提示：掌握时态的关键是理解动作发生的时间和状态，以及相应的时间状语标志词。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="time-line pl-10 relative">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">时间线表示</h4>
+                    
+                    <div class="relative mb-8">
+                        <div class="absolute -left-10 top-1 w-7 h-7 rounded-full bg-primary flex items-center justify-center text-white text-xs">
+                            <i class="fa fa-arrow-right"></i>
+                        </div>
+                        <h5 class="font-medium text-lg mb-2">现在 (Present)</h5>
+                        <p class="text-gray-600">表示当前时间点或现阶段发生的动作或存在的状态</p>
+                    </div>
+                    
+                    <div class="relative mb-8">
+                        <div class="absolute -left-10 top-1 w-7 h-7 rounded-full bg-red-500 flex items-center justify-center text-white text-xs">
+                            <i class="fa fa-arrow-left"></i>
+                        </div>
+                        <h5 class="font-medium text-lg mb-2">过去 (Past)</h5>
+                        <p class="text-gray-600">表示在现在时间点之前发生的动作或存在的状态</p>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="absolute -left-10 top-1 w-7 h-7 rounded-full bg-accent flex items-center justify-center text-white text-xs">
+                            <i class="fa fa-arrow-right"></i>
+                        </div>
+                        <h5 class="font-medium text-lg mb-2">将来 (Future)</h5>
+                        <p class="text-gray-600">表示在现在时间点之后将要发生的动作或存在的状态</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 现在时态 -->
+        <section id="present" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-clock-o text-primary mr-3"></i>现在时态 (Present Tenses)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 一般现在时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>1. 一般现在时 (Simple Present)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示经常性或习惯性的动作</li>
+                                <li>表示客观事实或普遍真理</li>
+                                <li>表示现在的状态或特征</li>
+                                <li>表示按计划或时刻表将要发生的动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + 动词原形(第三人称单数加s/es)</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">always</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">usually</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">often</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">sometimes</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">every day/week</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">never</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>She <span class="highlight">goes</span> to school every day.</em></li>
+                                <li><em>The earth <span class="highlight">circles</span> the sun.</em></li>
+                                <li><em>I <span class="highlight">like</span> chocolate ice cream.</em></li>
+                                <li><em>The train <span class="highlight">leaves</span> at 8 o'clock.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 现在进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-spinner mr-2"></i>2. 现在进行时 (Present Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示现在正在进行的动作</li>
+                                <li>表示现阶段正在进行但说话时不一定在做的动作</li>
+                                <li>表示按计划近期将要发生的动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + am/is/are + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">now</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">at the moment</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">currently</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">right now</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">am reading</span> a book now.</em></li>
+                                <li><em>She <span class="highlight">is studying</span> French this semester.</em></li>
+                                <li><em>They <span class="highlight">are playing</span> football in the park.</em></li>
+                                <li><em>We <span class="highlight">are leaving</span> for Beijing tomorrow.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 现在完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>3. 现在完成时 (Present Perfect)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示过去发生的动作对现在造成的影响或结果</li>
+                                <li>表示从过去开始一直持续到现在的动作或状态</li>
+                                <li>表示过去发生的动作，但不明确指出具体时间</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + have/has + 动词过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">already</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">yet</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">just</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">ever</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">never</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">since</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">for</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">so far</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">have finished</span> my homework.</em></li>
+                                <li><em>She <span class="highlight">has lived</span> here for 10 years.</em></li>
+                                <li><em>They <span class="highlight">have visited</span> Paris twice.</em></li>
+                                <li><em>We <span class="highlight">have never seen</span> this movie before.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 现在完成进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-repeat mr-2"></i>4. 现在完成进行时 (Present Perfect Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示从过去开始一直持续到现在的动作，可能仍在进行</li>
+                                <li>强调动作的持续性、重复性或暂时性</li>
+                                <li>表示过去的动作对现在造成的影响或结果</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + have/has + been + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">since</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">for</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">all day</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">recently</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">lately</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>It <span class="highlight">has been raining</span> since this morning.</em></li>
+                                <li><em>He <span class="highlight">has been working</span> on this project for weeks.</em></li>
+                                <li><em>They <span class="highlight">have been studying</span> all day.</em></li>
+                                <li><em>She <span class="highlight">has been learning</span> to play the piano recently.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 过去时态 -->
+        <section id="past" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-history text-red-500 mr-3"></i>过去时态 (Past Tenses)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 一般过去时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-red-500 text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>1. 一般过去时 (Simple Past)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示过去某个时间发生的动作或存在的状态</li>
+                                <li>表示过去经常或习惯性的动作</li>
+                                <li>表示在过去时间里发生的一系列动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-red-500">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + 动词过去式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">yesterday</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">last week/month/year</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">ago</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">in 2010</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">this morning</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>She <span class="highlight">went</span> to the park yesterday.</em></li>
+                                <li><em>I <span class="highlight">lived</span> in London for 5 years.</em></li>
+                                <li><em>They <span class="highlight">watched</span> a movie last night.</em></li>
+                                <li><em>He <span class="highlight">studied</span> hard and <span class="highlight">passed</span> the exam.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 过去进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-red-500 text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-spinner mr-2"></i>2. 过去进行时 (Past Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示过去某个时间正在进行的动作</li>
+                                <li>表示过去某段时间内正在进行的动作</li>
+                                <li>描述一个背景动作，被另一个短动作打断</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-red-500">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + was/were + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">at 8 o'clock last night</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">this time yesterday</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">when</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">while</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">was reading</span> a book at 9 pm last night.</em></li>
+                                <li><em>They <span class="highlight">were playing</span> football when it rained.</em></li>
+                                <li><em>She <span class="highlight">was studying</span> while her brother <span class="highlight">was watching</span> TV.</em></li>
+                                <li><em>We <span class="highlight">were traveling</span> in Europe this time last year.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 过去完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-red-500 text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>3. 过去完成时 (Past Perfect)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示在过去某个时间或动作之前已经完成的动作</li>
+                                <li>表示过去某一时间开始并持续到过去另一时间的动作</li>
+                                <li>用于hardly...when, no sooner...than等固定句型中</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-red-500">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + had + 动词过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">before</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">after</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by the time</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">when</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">already</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>She <span class="highlight">had finished</span> her homework before her mother came back.</em></li>
+                                <li><em>They <span class="highlight">had lived</span> in Paris for 10 years when I met them.</em></li>
+                                <li><em>I <span class="highlight">had never seen</span> such a beautiful place before I visited Switzerland.</em></li>
+                                <li><em>He <span class="highlight">had left</span> when I arrived at the station.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 过去完成进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-red-500 text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-repeat mr-2"></i>4. 过去完成进行时 (Past Perfect Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示在过去某个时间之前开始并持续到该时间的动作</li>
+                                <li>强调动作的持续性和未完成性</li>
+                                <li>说明过去某个时间点之前一直在进行的动作及其结果</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-red-500">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + had + been + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">for</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">since</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">before</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">when</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>He <span class="highlight">had been working</span> for 12 hours when I saw him.</em></li>
+                                <li><em>They <span class="highlight">had been studying</span> English for 3 years before they went to the US.</em></li>
+                                <li><em>She <span class="highlight">had been waiting</span> for 2 hours when the bus finally arrived.</em></li>
+                                <li><em>It <span class="highlight">had been raining</span> for days, so the ground was very wet.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 将来时态 -->
+        <section id="future" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-rocket text-accent mr-3"></i>将来时态 (Future Tenses)
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 一般将来时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-accent text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check-circle mr-2"></i>1. 一般将来时 (Simple Future)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示将来发生的动作或存在的状态</li>
+                                <li>表示将来的计划或安排</li>
+                                <li>表示预测或习惯性的将来动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-accent">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + will/shall + 动词原形</p>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded mt-1">主语 + am/is/are + going to + 动词原形</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">tomorrow</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">next week/month/year</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">soon</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">in the future</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">in 2025</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">will go</span> to the supermarket tomorrow.</em></li>
+                                <li><em>She <span class="highlight">is going to visit</span> her grandparents next week.</em></li>
+                                <li><em>They <span class="highlight">will probably buy</span> a new car soon.</em></li>
+                                <li><em>The train <span class="highlight">will arrive</span> at 8 o'clock this evening.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 将来进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-accent text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-spinner mr-2"></i>2. 将来进行时 (Future Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示将来某个时间正在进行的动作</li>
+                                <li>表示按计划在将来某段时间内持续进行的动作</li>
+                                <li>表示预料中即将发生的动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-accent">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + will + be + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">at 8 o'clock tomorrow</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">this time next week</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">tomorrow morning/afternoon</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">while</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">will be working</span> at 9 pm tomorrow.</em></li>
+                                <li><em>She <span class="highlight">will be studying</span> this time next week.</em></li>
+                                <li><em>They <span class="highlight">will be traveling</span> to Japan next month.</em></li>
+                                <li><em>We <span class="highlight">will be having</span> dinner when you arrive.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 将来完成时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-accent text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-check mr-2"></i>3. 将来完成时 (Future Perfect)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示在将来某个时间之前已经完成的动作</li>
+                                <li>表示到将来某一时间为止已经完成的动作</li>
+                                <li>强调动作的完成时间和结果</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-accent">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + will + have + 动词过去分词</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by the time</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">before</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by then</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>I <span class="highlight">will have finished</span> this project by Friday.</em></li>
+                                <li><em>She <span class="highlight">will have graduated</span> from university by next year.</em></li>
+                                <li><em>They <span class="highlight">will have lived</span> here for 10 years by 2025.</em></li>
+                                <li><em>We <span class="highlight">will have arrived</span> in Paris by the time you get this message.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 将来完成进行时 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-accent text-white p-4">
+                        <h4 class="text-xl font-semibold flex items-center">
+                            <i class="fa fa-repeat mr-2"></i>4. 将来完成进行时 (Future Perfect Continuous)
+                        </h4>
+                    </div>
+                    <div class="p-6">
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">用法</h5>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-1">
+                                <li>表示在将来某个时间之前开始并持续到该时间的动作</li>
+                                <li>强调动作的持续性和未完成性</li>
+                                <li>说明到将来某一时间点为止一直在进行的动作</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4 rule-box pl-4 py-1 border-accent">
+                            <h5 class="font-medium text-gray-700 mb-2">结构</h5>
+                            <p class="text-gray-600 font-mono bg-light p-2 rounded">主语 + will + have + been + 动词-ing形式</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-medium text-gray-700 mb-2">时间标志词</h5>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">for</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">since</span>
+                                <span class="bg-light px-3 py-1 rounded-full text-sm">by the time</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                            <ul class="space-y-2">
+                                <li><em>He <span class="highlight">will have been working</span> here for 5 years by next month.</em></li>
+                                <li><em>They <span class="highlight">will have been studying</span> English for 3 years by the end of this term.</em></li>
+                                <li><em>She <span class="highlight">will have been teaching</span> at this school for 20 years by 2030.</em></li>
+                                <li><em>We <span class="highlight">will have been waiting</span> for 2 hours by the time the train arrives.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 时态练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>时态练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">She usually ______ (go) to work by bus.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：goes</p>
+                        <p class="text-gray-600">解析：由usually可知，本句用一般现在时，主语she是第三人称单数，所以动词go后加es。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">They ______ (watch) a movie at the moment.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：are watching</p>
+                        <p class="text-gray-600">解析：由at the moment可知，本句用现在进行时，主语they是复数，所以用are watching。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (finish) my homework already.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：have finished</p>
+                        <p class="text-gray-600">解析：由already可知，本句用现在完成时，主语I后用have，finish的过去分词是finished。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">He ______ (live) in this city for 10 years.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has lived</p>
+                        <p class="text-gray-600">解析：由for 10 years可知，本句用现在完成时，主语he是第三人称单数，所以用has lived。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (go) to the park yesterday.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：went</p>
+                        <p class="text-gray-600">解析：由yesterday可知，本句用一般过去时，go的过去式是went。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">They ______ (play) football when it started to rain.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：were playing</p>
+                        <p class="text-gray-600">解析：表示过去某个时间正在进行的动作，用过去进行时，主语they是复数，所以用were playing。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (already, eat) when he came.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：had already eaten</p>
+                        <p class="text-gray-600">解析：表示在过去某个动作之前已经完成的动作，用过去完成时，所以用had already eaten。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">We ______ (travel) to Japan next month.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will travel / are going to travel</p>
+                        <p class="text-gray-600">解析：由next month可知，本句用一般将来时，可以用will + 动词原形或be going to + 动词原形。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (study) English at this time tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will be studying</p>
+                        <p class="text-gray-600">解析：由at this time tomorrow可知，本句用将来进行时，表示将来某个时间正在进行的动作。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">They ______ (finish) the project by the end of this month.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will have finished</p>
+                        <p class="text-gray-600">解析：由by the end of this month可知，本句用将来完成时，表示到将来某一时间为止已经完成的动作。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的时态填空</h4>
+                        <p class="italic text-gray-700 mb-4">He ______ (has been working / worked) here since 2010.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has been working</p>
+                        <p class="text-gray-600">解析：由since 2010可知，本句表示从过去开始一直持续到现在的动作，用现在完成进行时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的时态填空</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (was reading / read) a book when the phone rang.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：was reading</p>
+                        <p class="text-gray-600">解析：表示过去某个时间正在进行的动作被另一个短动作打断，用过去进行时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的时态填空</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (will have been teaching / will teach) for 30 years by 2030.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will have been teaching</p>
+                        <p class="text-gray-600">解析：表示到将来某一时间点为止一直在进行的动作，用将来完成进行时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 翻译句子</h4>
+                        <p class="italic text-gray-700 mb-4">他们已经学习英语五年了。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：They have been studying English for five years.</p>
+                        <p class="text-gray-600">解析：表示从过去开始一直持续到现在的动作，用现在完成进行时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 翻译句子</h4>
+                        <p class="italic text-gray-700 mb-4">我到达时，他们已经离开了。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：They had left when I arrived.</p>
+                        <p class="text-gray-600">解析：表示在过去某个动作之前已经完成的动作，用过去完成时。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 指出句子使用的时态</h4>
+                        <p class="italic text-gray-700 mb-4">We are going to visit our grandparents next weekend.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：一般将来时 (Simple Future)</p>
+                        <p class="text-gray-600">解析：句子用了be going to结构，表示将来的计划或安排，是一般将来时的一种形式。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 指出句子使用的时态</h4>
+                        <p class="italic text-gray-700 mb-4">She has been waiting for you all morning.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：现在完成进行时 (Present Perfect Continuous)</p>
+                        <p class="text-gray-600">解析：句子结构为have been + 动词-ing形式，表示从过去开始一直持续到现在的动作。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 指出句子使用的时态</h4>
+                        <p class="italic text-gray-700 mb-4">They had been working on the project for months before they finally completed it.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：过去完成进行时 (Past Perfect Continuous)</p>
+                        <p class="text-gray-600">解析：句子结构为had been + 动词-ing形式，表示在过去某个时间之前开始并持续到该时间的动作。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">The earth ______ (circle) the sun.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：circles</p>
+                        <p class="text-gray-600">解析：表示客观事实或普遍真理，用一般现在时，主语the earth是第三人称单数，所以动词circle后加s。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 用括号内动词的适当形式填空</h4>
+                        <p class="italic text-gray-700 mb-4">By next summer, we ______ (live) in this house for 15 years.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will have been living</p>
+                        <p class="text-gray-600">解析：由By next summer可知，本句表示到将来某一时间点为止一直在进行的动作，用将来完成进行时。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-clock-o text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语时态指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握英语12种主要时态的用法与结构</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语主谓一致完全指南 | Subject-Verb Agreement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .agree-icon {
+                width: 12px;
+                height: 12px;
+                border-radius: 50%;
+                display: inline-block;
+                margin-right: 6px;
+            }
+            .rule-box {
+                border-left: 4px solid #3B82F6;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.15);
+            }
+            .highlight {
+                background-color: rgba(59, 130, 246, 0.1);
+                padding: 0 4px;
+                border-radius: 3px;
+                font-weight: 500;
+            }
+            .example-correct {
+                border-left: 4px solid #10B981;
+            }
+            .example-incorrect {
+                border-left: 4px solid #EF4444;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-balance-scale text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语主谓一致指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#basic-rules" class="text-gray-600 hover:text-primary transition-colors">基本规则</a>
+                <a href="#special-cases" class="text-gray-600 hover:text-primary transition-colors">特殊情况</a>
+                <a href="#common-mistakes" class="text-gray-600 hover:text-primary transition-colors">常见错误</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-accent/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语主谓一致详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握主语与谓语动词在人称和数上的一致规则</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>主谓一致是英语语法的基础，确保句子结构正确</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>主谓一致概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是主谓一致？</h4>
+                        <p class="text-gray-600 mb-4">主谓一致(Subject-Verb Agreement)是指句子中的谓语动词必须在<strong>人称</strong>和<strong>数</strong>上与主语保持一致。</p>
+                        <p class="text-gray-600 mb-4">这是英语语法的基本规则之一，正确掌握主谓一致有助于确保句子结构完整、意思清晰。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">核心原则</h5>
+                            <p class="text-gray-600 mb-2"><i class="fa fa-check-circle text-primary mr-2"></i><strong>人称一致</strong>：谓语动词的形式要与主语的人称(第一、第二、第三人称)保持一致</p>
+                            <p class="text-gray-600"><i class="fa fa-check-circle text-primary mr-2"></i><strong>数的一致</strong>：谓语动词的形式要与主语的数(单数、复数)保持一致</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">为什么主谓一致很重要？</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">确保句子语法正确</p>
+                                    <p class="text-sm text-gray-600">主谓一致是英语语法的基础要求，是构成正确句子的必要条件</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">提高表达清晰度</p>
+                                    <p class="text-sm text-gray-600">正确的主谓一致能帮助读者或听者准确理解句子含义</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">增强语言专业性</p>
+                                    <p class="text-sm text-gray-600">掌握主谓一致规则能使你的英语表达更规范、更专业</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">基础示例对比</h5>
+                            <div class="space-y-3">
+                                <div class="example-correct pl-4 py-2 bg-green-50">
+                                    <p class="text-sm"><span class="text-gray-700">正确：</span>She <span class="highlight">plays</span> tennis.（她打网球。）</p>
+                                </div>
+                                <div class="example-incorrect pl-4 py-2 bg-red-50">
+                                    <p class="text-sm"><span class="text-gray-700">错误：</span>She <span class="highlight">play</span> tennis.</p>
+                                </div>
+                                <div class="example-correct pl-4 py-2 bg-green-50">
+                                    <p class="text-sm"><span class="text-gray-700">正确：</span>They <span class="highlight">play</span> tennis.（他们打网球。）</p>
+                                </div>
+                                <div class="example-incorrect pl-4 py-2 bg-red-50">
+                                    <p class="text-sm"><span class="text-gray-700">错误：</span>They <span class="highlight">plays</span> tennis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 基本规则 -->
+        <section id="basic-rules" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-list-alt text-primary mr-3"></i>主谓一致基本规则
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-5 text-gray-800 flex items-center">
+                        <span class="agree-icon bg-primary"></span>单数主语用单数动词
+                    </h4>
+                    
+                    <p class="text-gray-600 mb-4">第三人称单数主语(he, she, it及单数名词)后接动词的第三人称单数形式。</p>
+                    
+                    <div class="rule-box pl-4 py-1 mb-4">
+                        <p class="text-gray-600 font-mono bg-light p-2 rounded">单数主语 + 动词-s/-es</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><em>He <span class="highlight">works</span> in a hospital.</em></li>
+                            <li><em>She <span class="highlight">studies</span> English every day.</em></li>
+                            <li><em>The dog <span class="highlight">barks</span> loudly.</em></li>
+                            <li><em>This book <span class="highlight">explains</span> grammar rules.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-5 text-gray-800 flex items-center">
+                        <span class="agree-icon bg-primary"></span>复数主语用复数动词
+                    </h4>
+                    
+                    <p class="text-gray-600 mb-4">复数主语(we, you, they及复数名词)后接动词原形，不加-s/-es。</p>
+                    
+                    <div class="rule-box pl-4 py-1 mb-4">
+                        <p class="text-gray-600 font-mono bg-light p-2 rounded">复数主语 + 动词原形</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><em>They <span class="highlight">work</span> in a hospital.</em></li>
+                            <li><em>We <span class="highlight">study</span> English every day.</em></li>
+                            <li><em>The dogs <span class="highlight">bark</span> loudly.</em></li>
+                            <li><em>These books <span class="highlight">explain</span> grammar rules.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-5 text-gray-800 flex items-center">
+                        <span class="agree-icon bg-primary"></span>第一、二人称主语
+                    </h4>
+                    
+                    <p class="text-gray-600 mb-4">第一人称(I, we)和第二人称(you)后接动词原形，不加-s/-es。</p>
+                    
+                    <div class="rule-box pl-4 py-1 mb-4">
+                        <p class="text-gray-600 font-mono bg-light p-2 rounded">I/You/We + 动词原形</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><em>I <span class="highlight">like</span> coffee.</em></li>
+                            <li><em>You <span class="highlight">know</span> the answer.</em></li>
+                            <li><em>We <span class="highlight">live</span> in this city.</em></li>
+                            <li><em>You <span class="highlight">are</span> my best friend.</em></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6 card-hover">
+                    <h4 class="text-xl font-semibold mb-5 text-gray-800 flex items-center">
+                        <span class="agree-icon bg-primary"></span>there be句型
+                    </h4>
+                    
+                    <p class="text-gray-600 mb-4">在there be句型中，动词be的形式与后面的主语保持一致(就近原则)。</p>
+                    
+                    <div class="rule-box pl-4 py-1 mb-4">
+                        <p class="text-gray-600 font-mono bg-light p-2 rounded">There + is/are + 主语</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><em>There <span class="highlight">is</span> a book on the table.</em></li>
+                            <li><em>There <span class="highlight">are</span> many students in the classroom.</em></li>
+                            <li><em>There <span class="highlight">is</span> a pen and two pencils in the box.</em></li>
+                            <li><em>There <span class="highlight">are</span> two pencils and a pen in the box.</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特殊情况 -->
+        <section id="special-cases" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-puzzle-piece text-primary mr-3"></i>主谓一致特殊情况
+            </h3>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- 并列主语 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">并列主语</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">由and连接的并列主语</p>
+                                    <p class="text-gray-600">通常用复数动词，但指同一人或事物时用单数</p>
+                                    <p class="italic mt-1">She and I <span class="highlight">are</span> friends.</p>
+                                    <p class="italic">The teacher and writer <span class="highlight">is</span> here.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">由or/nor连接的并列主语</p>
+                                    <p class="text-gray-600">动词与最近的主语保持一致(就近原则)</p>
+                                    <p class="italic mt-1">Either he or I <span class="highlight">am</span> wrong.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 集体名词 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">集体名词</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">视为整体时</p>
+                                    <p class="text-gray-600">用单数动词(如family, team, class等)</p>
+                                    <p class="italic mt-1">The team <span class="highlight">is</span> playing well.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">强调个体成员时</p>
+                                    <p class="text-gray-600">用复数动词</p>
+                                    <p class="italic mt-1">The team <span class="highlight">are</span> having a meeting.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 不定代词 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">不定代词</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">单数不定代词</p>
+                                    <p class="text-gray-600">each, every, someone, anyone等用单数动词</p>
+                                    <p class="italic mt-1">Everyone <span class="highlight">is</span> here.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">复数不定代词</p>
+                                    <p class="text-gray-600">both, few, many, several等用复数动词</p>
+                                    <p class="italic mt-1">Few <span class="highlight">know</span> the answer.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 数量表达 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">数量表达</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">表示时间、金钱、距离等</p>
+                                    <p class="text-gray-600">通常视为整体，用单数动词</p>
+                                    <p class="italic mt-1">Ten years <span class="highlight">is</span> a long time.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">分数和百分数</p>
+                                    <p class="text-gray-600">动词与后面的名词保持一致</p>
+                                    <p class="italic mt-1">Two-thirds of the students <span class="highlight">are</span> here.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 以-s结尾的名词 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">以-s结尾的名词</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">单数名词以-s结尾</p>
+                                    <p class="text-gray-600">news, physics等用单数动词</p>
+                                    <p class="italic mt-1">The news <span class="highlight">is</span> good.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">复数名词以-s结尾</p>
+                                    <p class="text-gray-600">clothes, scissors等用复数动词</p>
+                                    <p class="italic mt-1">The scissors <span class="highlight">are</span> sharp.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 定语从句中的主谓一致 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-primary text-white p-4">
+                        <h4 class="text-lg font-semibold">定语从句</h4>
+                    </div>
+                    <div class="p-5">
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">关系代词作主语时</p>
+                                    <p class="text-gray-600">动词与先行词保持一致</p>
+                                    <p class="italic mt-1">He is one of the students who <span class="highlight">study</span> hard.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-angle-right text-primary mt-1 mr-2"></i>
+                                <div>
+                                    <p class="font-medium">有the only修饰时</p>
+                                    <p class="text-gray-600">动词用单数形式</p>
+                                    <p class="italic mt-1">He is the only one who <span class="highlight">knows</span> the truth.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 常见错误 -->
+        <section id="common-mistakes" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-exclamation-triangle text-primary mr-3"></i>常见错误与注意事项
+            </h3>
+            
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 text-gray-800">需要避免的常见错误</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">1</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">受插入语影响</h5>
+                                    <p class="text-gray-600 text-sm">主语和谓语之间有插入语时，容易忽略主谓一致</p>
+                                    <div class="mt-2 space-y-1">
+                                        <p class="text-sm example-correct pl-3 py-1 bg-green-50">
+                                            <em>The girl, along with her parents, <span class="highlight">is</span> here.</em>
+                                        </p>
+                                        <p class="text-sm example-incorrect pl-3 py-1 bg-red-50">
+                                            <em>The girl, along with her parents, <span class="highlight">are</span> here.</em>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">2</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">误判主语单复数</h5>
+                                    <p class="text-gray-600 text-sm">对形式上是复数但意义上是单数的名词判断错误</p>
+                                    <div class="mt-2 space-y-1">
+                                        <p class="text-sm example-correct pl-3 py-1 bg-green-50">
+                                            <em>Physics <span class="highlight">is</span> my favorite subject.</em>
+                                        </p>
+                                        <p class="text-sm example-incorrect pl-3 py-1 bg-red-50">
+                                            <em>Physics <span class="highlight">are</span> my favorite subject.</em>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">3</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">不定代词使用错误</h5>
+                                    <p class="text-gray-600 text-sm">错误使用不定代词后的动词形式</p>
+                                    <div class="mt-2 space-y-1">
+                                        <p class="text-sm example-correct pl-3 py-1 bg-green-50">
+                                            <em>Everyone <span class="highlight">has</span> a chance to win.</em>
+                                        </p>
+                                        <p class="text-sm example-incorrect pl-3 py-1 bg-red-50">
+                                            <em>Everyone <span class="highlight">have</span> a chance to win.</em>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-6 text-gray-800">实用技巧与总结</h4>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">1</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">确定真正的主语</h5>
+                                    <p class="text-gray-600 text-sm">找出句子中真正的主语，不要被修饰语或插入语误导</p>
+                                    <p class="text-sm italic mt-1">The list of names <span class="highlight">is</span> on the desk.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">2</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">注意意义一致</h5>
+                                    <p class="text-gray-600 text-sm">有时要根据主语所表达的意义而非形式来确定动词</p>
+                                    <p class="text-sm italic mt-1">The class <span class="highlight">are</span> discussing the problem.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-4 flex-shrink-0">
+                                    <span class="font-bold text-primary">3</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800 mb-1">特殊情况要牢记</h5>
+                                    <p class="text-gray-600 text-sm">重点记忆那些不符合一般规则的特殊情况</p>
+                                    <p class="text-sm italic mt-1">There <span class="highlight">is</span> a pen and two books on the table.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg mt-4">
+                                <h5 class="font-medium text-gray-800 mb-2">主谓一致口诀</h5>
+                                <p class="text-sm text-gray-600 italic">
+                                    主谓一致要注意，人称数上需统一；<br>
+                                    单数主语单动词，复数主语复动词；<br>
+                                    特殊情况多留意，意义一致是关键；<br>
+                                    不定代词常单数，集体名词看含义。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 主谓一致练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>主谓一致练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">She ______ (play / plays) the piano very well.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：plays</p>
+                        <p class="text-gray-600">解析：主语she是第三人称单数，谓语动词要用第三人称单数形式plays。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">They ______ (live / lives) in a small village.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：live</p>
+                        <p class="text-gray-600">解析：主语they是复数，谓语动词要用原形live。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (am / is) a student.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：am</p>
+                        <p class="text-gray-600">解析：主语I是第一人称单数，be动词要用am。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">There ______ (is / are) three books on the shelf.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：are</p>
+                        <p class="text-gray-600">解析：there be句型中，动词与后面的主语保持一致，three books是复数，所以用are。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">My brother and I ______ (go / goes) to the same school.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：go</p>
+                        <p class="text-gray-600">解析：由and连接的并列主语my brother and I是复数，谓语动词用原形go。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">Either you or he ______ (is / are) wrong.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is</p>
+                        <p class="text-gray-600">解析：由either...or连接的并列主语，动词与最近的主语保持一致，he是单数，所以用is。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">The family ______ (is / are) having dinner together.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：are</p>
+                        <p class="text-gray-600">解析：集体名词family在这里强调家庭成员，视为复数，所以用are。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">Everyone ______ (has / have) a chance to speak.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has</p>
+                        <p class="text-gray-600">解析：不定代词everyone视为单数，谓语动词要用第三人称单数形式has。</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">Ten dollars ______ (is / are) enough for the book.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is</p>
+                        <p class="text-gray-600">解析：表示金钱的数量短语通常视为一个整体，用单数动词is。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">Physics ______ (is / are) a difficult subject for me.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：is</p>
+                        <p class="text-gray-600">解析：虽然physics以-s结尾，但它是单数名词，谓语动词用is。</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">The news ______ (was / were) very exciting.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：was</p>
+                        <p class="text-gray-600">解析：news是不可数名词，视为单数，谓语动词用was。</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">Two-thirds of the work ______ (has / have) been done.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：has</p>
+                        <p class="text-gray-600">解析：分数后的动词形式与of后的名词保持一致，work是不可数名词，用has。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">The scissors ______ (is / are) on the table.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：are</p>
+                        <p class="text-gray-600">解析：scissors是复数名词，谓语动词用are。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">He is one of the boys who ______ (play / plays) football well.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：play</p>
+                        <p class="text-gray-600">解析：定语从句的先行词是boys(复数)，所以动词用play。</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 选择正确的动词形式</h4>
+                        <p class="italic text-gray-700 mb-4">The teacher, as well as the students, ______ (was / were) present.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：was</p>
+                        <p class="text-gray-600">解析：主语是the teacher，as well as the students是插入语，不影响主谓一致，所以用was。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 改正句子中的错误</h4>
+                        <p class="italic text-gray-700 mb-4">My father and mother is workers.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：My father and mother are workers.</p>
+                        <p class="text-gray-600">解析：主语是复数(my father and mother)，谓语动词应该用are，而不是is。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 改正句子中的错误</h4>
+                        <p class="italic text-gray-700 mb-4">There is two apples on the table.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：There are two apples on the table.</p>
+                        <p class="text-gray-600">解析：there be句型中，动词与后面的主语(two apples)保持一致，应该用are。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子</h4>
+                        <p class="italic text-gray-700 mb-4">他的家人都很友好。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：His family are very friendly.</p>
+                        <p class="text-gray-600">解析：这里family指家庭成员，视为复数，所以谓语动词用are。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子</h4>
+                        <p class="italic text-gray-700 mb-4">每个人都应该遵守规则。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Everyone should follow the rules.</p>
+                        <p class="text-gray-600">解析：不定代词everyone是单数，后面的情态动词should没有人称变化，直接接动词原形。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子</h4>
+                        <p class="italic text-gray-700 mb-4">不仅学生，老师也喜欢这个活动。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Not only the students but also the teacher likes this activity.</p>
+                        <p class="text-gray-600">解析：not only...but also连接并列主语时，动词与最近的主语(teacher)保持一致，用likes。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-balance-scale text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语主谓一致指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握主语与谓语动词的一致规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

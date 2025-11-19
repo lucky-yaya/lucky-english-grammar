@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语状语从句完全指南 | Adverbial Clauses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#DC2626',
+                        secondary: '#EF4444',
+                        accent: '#F87171',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .subordinator {
+                color: #DC2626;
+                font-weight: bold;
+            }
+            .adverbial-clause {
+                position: relative;
+                padding: 0 8px;
+            }
+            .adverbial-clause:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                width: 2px;
+                background-color: #EF4444;
+            }
+            .rule-box {
+                border-left: 4px solid #DC2626;
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(220, 38, 38, 0.15);
+            }
+            /* 移动端表格优化 */
+            @media (max-width: 768px) {
+                table th, table td {
+                    padding: 0.75rem 0.5rem !important;
+                    font-size: 0.875rem;
+                }
+                table th:first-child, table td:first-child {
+                    min-width: 120px;
+                }
+                table th:nth-child(2), table td:nth-child(2) {
+                    min-width: 180px;
+                }
+                table th:nth-child(3), table td:nth-child(3) {
+                    min-width: 160px;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <i class="fa fa-arrows-h text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold text-gray-800">英语状语从句指南</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition-colors">概述</a>
+                <a href="#types" class="text-gray-600 hover:text-primary transition-colors">从句类型</a>
+                <a href="#tense" class="text-gray-600 hover:text-primary transition-colors">时态呼应</a>
+                <a href="#rules" class="text-gray-600 hover:text-primary transition-colors">注意事项</a>
+                <a href="#exercises" class="text-gray-600 hover:text-primary transition-colors">练习</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 头部横幅 -->
+        <div class="bg-gradient-to-r from-primary/90 to-secondary/90 text-white rounded-2xl p-8 md:p-12 mb-12 shadow-lg">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold mb-4">英语状语从句详解</h2>
+                <p class="text-lg md:text-xl opacity-90">掌握时间、地点、原因、条件等各类状语从句的用法</p>
+                <div class="mt-8 inline-flex items-center bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa fa-info-circle mr-2"></i>
+                    <span>状语从句修饰动词、形容词或副词，说明时间、地点、原因、条件等</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概述部分 -->
+        <section id="overview" class="mb-16">
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+                    <i class="fa fa-book text-primary mr-3"></i>状语从句概述
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">什么是状语从句？</h4>
+                        <p class="text-gray-600 mb-4">状语从句(Adverbial Clause)是一种<strong>副词性从句</strong>，在复合句中充当状语，修饰主句中的动词、形容词或副词，用来表示时间、地点、原因、条件、让步、方式、比较、目的或结果等。</p>
+                        <p class="text-gray-600 mb-4">状语从句不能独立成句，必须依赖主句而存在，通过从属连词(subordinating conjunctions)与主句连接。</p>
+                        
+                        <div class="bg-primary/5 p-5 rounded-lg mt-6">
+                            <h5 class="font-medium text-gray-700 mb-3">状语从句的基本结构</h5>
+                            <div class="rule-box pl-4 py-1 mb-4">
+                                <p class="text-gray-600 font-mono bg-light p-3 rounded-lg">主句 + 从属连词 + 状语从句</p>
+                                <p class="text-gray-600 font-mono bg-light p-3 rounded-lg mt-2">或：从属连词 + 状语从句 + 主句</p>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">I will go</span> <span class="subordinator">when</span> <span class="adverbial-clause">I finish my work.</span></p>
+                                <p class="italic"><span class="subordinator">When</span> <span class="adverbial-clause">I finish my work</span>, <span class="main-clause">I will go.</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-gray-800">状语从句的特点与作用</h4>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">由从属连词引导</p>
+                                    <p class="text-sm text-gray-600">每个类型的状语从句都有特定的从属连词</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">位置灵活</p>
+                                    <p class="text-sm text-gray-600">可位于主句前（用逗号隔开）或主句后</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">有完整的主谓结构</p>
+                                    <p class="text-sm text-gray-600">但不能独立成句，必须依附于主句</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-0.5 mr-3 flex-shrink-0">
+                                    <i class="fa fa-check text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">表达丰富含义</p>
+                                    <p class="text-sm text-gray-600">可表示时间、地点、原因、条件等多种语义关系</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-700 mb-3">状语从句 vs 副词</h5>
+                            <div class="grid grid-cols-2 gap-3 text-sm">
+                                <div>
+                                    <p class="text-gray-500">用副词修饰</p>
+                                    <p class="italic">He runs <span class="text-primary">quickly</span>.</p>
+                                    <p class="italic">She arrived <span class="text-primary">yesterday</span>.</p>
+                                </div>
+                                <div>
+                                    <p class="text-gray-500">用状语从句修饰</p>
+                                    <p class="italic">He runs <span class="subordinator">as if</span> <span class="adverbial-clause">he were flying</span>.</p>
+                                    <p class="italic">She arrived <span class="subordinator">when</span> <span class="adverbial-clause">the party began</span>.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 状语从句的类型 -->
+        <section id="types" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-sitemap text-primary mr-3"></i>状语从句的类型
+            </h3>
+            
+            <p class="text-gray-600 mb-6">根据表达的意义不同，状语从句可分为以下九种类型，每种类型都有其特定的从属连词：</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- 时间状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-clock-o text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">时间状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的时间</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>when, while, as, before, after, until, since, as soon as等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2"><span class="subordinator">When</span> <span class="adverbial-clause">I was young</span>, I lived in Paris.</p>
+                        <p class="italic"><span class="subordinator">While</span> <span class="adverbial-clause">she was reading</span>, the phone rang.</p>
+                    </div>
+                </div>
+                
+                <!-- 地点状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-map-marker text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">地点状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的地点</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>where, wherever</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He lives <span class="subordinator">where</span> <span class="adverbial-clause">the climate is mild</span>.</p>
+                        <p class="italic"><span class="subordinator">Wherever</span> <span class="adverbial-clause">you go</span>, I will follow you.</p>
+                    </div>
+                </div>
+                
+                <!-- 原因状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-question-circle text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">原因状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的原因</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>because, since, as, now that等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">She didn't go to school <span class="subordinator">because</span> <span class="adverbial-clause">she was ill</span>.</p>
+                        <p class="italic"><span class="subordinator">Since</span> <span class="adverbial-clause">you are busy</span>, I will go alone.</p>
+                    </div>
+                </div>
+                
+                <!-- 条件状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-exclamation-triangle text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">条件状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的条件</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>if, unless, as long as, in case等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2"><span class="subordinator">If</span> <span class="adverbial-clause">it rains tomorrow</span>, we will stay at home.</p>
+                        <p class="italic">You will fail <span class="subordinator">unless</span> <span class="adverbial-clause">you work hard</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 让步状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-hand-stop-o text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">让步状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示让步或转折关系</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>though, although, even if, even though, while等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2"><span class="subordinator">Although</span> <span class="adverbial-clause">he is poor</span>, he is happy.</p>
+                        <p class="italic"><span class="subordinator">Even if</span> <span class="adverbial-clause">it rains</span>, we will go.</p>
+                    </div>
+                </div>
+                
+                <!-- 方式状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-cog text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">方式状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的方式</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>as, as if, as though</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">Please do <span class="subordinator">as</span> <span class="adverbial-clause">I told you</span>.</p>
+                        <p class="italic">He talks <span class="subordinator">as if</span> <span class="adverbial-clause">he knew everything</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 比较状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-balance-scale text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">比较状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示比较关系</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>than, as...as, not so...as, the...the等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">She is taller <span class="subordinator">than</span> <span class="adverbial-clause">her brother is</span>.</p>
+                        <p class="italic">He runs <span class="subordinator">as</span> fast <span class="subordinator">as</span> <span class="adverbial-clause">I do</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 目的状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-bullseye text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">目的状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作发生的目的</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>so that, in order that, lest等</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He studies hard <span class="subordinator">so that</span> <span class="adverbial-clause">he can pass the exam</span>.</p>
+                        <p class="italic">I speak loudly <span class="subordinator">in order that</span> <span class="adverbial-clause">everyone can hear</span>.</p>
+                    </div>
+                </div>
+                
+                <!-- 结果状语从句 -->
+                <div class="bg-white rounded-lg shadow p-5 card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-3">
+                            <i class="fa fa-flag-checkered text-primary"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800">结果状语从句</h4>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 mb-2"><span class="font-medium">功能：</span>表示动作产生的结果</p>
+                        <p class="text-sm text-gray-600"><span class="font-medium">常用连词：</span>so...that, such...that</p>
+                    </div>
+                    
+                    <div class="p-3 bg-light rounded text-sm">
+                        <h5 class="font-medium text-gray-700 mb-2">例句</h5>
+                        <p class="italic mb-2">He is <span class="subordinator">so</span> clever <span class="subordinator">that</span> <span class="adverbial-clause">everyone likes him</span>.</p>
+                        <p class="italic">It was <span class="subordinator">such</span> a hot day <span class="subordinator">that</span> <span class="adverbial-clause">we stayed indoors</span>.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h4 class="text-xl font-semibold mb-6 text-gray-800">状语从句类型与连词对照表</h4>
+                
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">从句类型</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">常用连词</th>
+                                <th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">时间状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">when, while, as, before, after</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="subordinator">When</span> <span class="adverbial-clause">I arrived</span>, he was reading.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">地点状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">where, wherever</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Stay <span class="subordinator">where</span> <span class="adverbial-clause">you are</span>.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">原因状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">because, since, as</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I was late <span class="subordinator">because</span> <span class="adverbial-clause">I missed the bus</span>.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">条件状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">if, unless, as long as</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="subordinator">If</span> <span class="adverbial-clause">you study</span>, you will learn.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">让步状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">though, although, even if</td>
+                                <td class="px-4 py-3 text-sm text-gray-600"><span class="subordinator">Though</span> <span class="adverbial-clause">he tried</span>, he failed.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">方式状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">as, as if, as though</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">Do <span class="subordinator">as</span> <span class="adverbial-clause">I do</span>.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">比较状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">than, as...as, the...the</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">She is older <span class="subordinator">than</span> <span class="adverbial-clause">she looks</span>.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">目的状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">so that, in order that</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">I study <span class="subordinator">so that</span> <span class="adverbial-clause">I can succeed</span>.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-600">结果状语从句</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">so...that, such...that</td>
+                                <td class="px-4 py-3 text-sm text-gray-600">It was <span class="subordinator">so</span> cold <span class="subordinator">that</span> <span class="adverbial-clause">we stayed home</span>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 状语从句的时态呼应 -->
+        <section id="tense" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-clock-o text-primary mr-3"></i>状语从句的时态呼应
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">时间和条件状语从句的时态规则</h4>
+                    <p class="text-gray-600 mb-6">在时间状语从句和条件状语从句中，通常用现在时表示将来意义，而不是将来时，这一规则被称为"主将从现"。</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 主句用一般将来时</h5>
+                            <p class="text-sm text-gray-600 mb-2">从句用一般现在时表示将来</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">I will call you</span> <span class="subordinator">when</span> <span class="adverbial-clause">I arrive</span>.（时间状语从句）</p>
+                                <p class="italic"><span class="main-clause">We will go picnic</span> <span class="subordinator">if</span> <span class="adverbial-clause">it is fine tomorrow</span>.（条件状语从句）</p>
+                                <p class="text-red-500 text-xs mt-1">× I will call you when I will arrive.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 主句用情态动词</h5>
+                            <p class="text-sm text-gray-600 mb-2">从句用一般现在时表示将来</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">You must wait</span> <span class="subordinator">until</span> <span class="adverbial-clause">he comes back</span>.</p>
+                                <p class="italic"><span class="main-clause">She can leave</span> <span class="subordinator">if</span> <span class="adverbial-clause">she finishes her work</span>.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 主句用祈使句</h5>
+                            <p class="text-sm text-gray-600 mb-2">从句用一般现在时表示将来</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">Tell him to come</span> <span class="subordinator">when</span> <span class="adverbial-clause">he arrives</span>.</p>
+                                <p class="italic"><span class="main-clause">Don't open the door</span> <span class="subordinator">unless</span> <span class="adverbial-clause">you know the person</span>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">其他类型状语从句的时态</h4>
+                    <p class="text-gray-600 mb-6">其他类型的状语从句（如原因、让步、方式等）时态通常根据实际情况和逻辑关系来确定，没有固定的时态规则。</p>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 原因状语从句</h5>
+                            <p class="text-sm text-gray-600 mb-2">时态根据主句时态和实际情况确定</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">He is late</span> <span class="subordinator">because</span> <span class="adverbial-clause">he missed the bus</span>.（主现从过）</p>
+                                <p class="italic"><span class="main-clause">He was late</span> <span class="subordinator">because</span> <span class="adverbial-clause">he had missed the bus</span>.（主过从过完）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. 让步状语从句</h5>
+                            <p class="text-sm text-gray-600 mb-2">时态通常与主句保持一致或根据逻辑确定</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic"><span class="main-clause">Though he works hard</span>, <span class="main-clause">he doesn't get good grades</span>.（主现从现）</p>
+                                <p class="italic"><span class="subordinator">Even though</span> <span class="adverbial-clause">he was tired</span>, <span class="main-clause">he kept working</span>.（主过从过）</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. 方式状语从句的虚拟语气</h5>
+                            <p class="text-sm text-gray-600 mb-2">as if/though引导的从句常用虚拟语气表示非真实情况</p>
+                            <div class="space-y-2 text-sm">
+                                <p class="italic">He talks <span class="subordinator">as if</span> <span class="adverbial-clause">he knew everything</span>.（与现在事实相反）</p>
+                                <p class="italic">She cried <span class="subordinator">as though</span> <span class="adverbial-clause">she had seen a ghost</span>.（与过去事实相反）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 状语从句的注意事项 -->
+        <section id="rules" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-exclamation-circle text-primary mr-3"></i>状语从句的注意事项
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">常见错误与避免方法</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. 时间/条件从句中误用将来时</h5>
+                            <p class="text-sm text-gray-600 mb-2">牢记"主将从现"规则，从句中不用will表示将来</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× I will go out if it will stop raining.</p>
+                                <p class="text-green-600 italic">√ I will go out if it stops raining.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. because与so连用</h5>
+                            <p class="text-sm text-gray-600 mb-2">because和so都是连词，不能在同一个句子中同时使用</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× Because he was ill, so he didn't go to school.</p>
+                                <p class="text-green-600 italic">√ Because he was ill, he didn't go to school.</p>
+                                <p class="text-green-600 italic">√ He was ill, so he didn't go to school.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. though/although与but连用</h5>
+                            <p class="text-sm text-gray-600 mb-2">though/although和but都是连词，不能在同一个句子中同时使用</p>
+                            <div class="space-y-1 text-sm">
+                                <p class="text-red-500 italic">× Although he is rich, but he is not happy.</p>
+                                <p class="text-green-600 italic">√ Although he is rich, he is not happy.</p>
+                                <p class="text-green-600 italic">√ He is rich, but he is not happy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h4 class="text-xl font-semibold mb-6 text-gray-800">特殊用法与难点解析</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">1. while与when的区别</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• while引导的从句常用进行时态，表示一段持续的时间</li>
+                                <li class="italic"><span class="subordinator">While</span> <span class="adverbial-clause">she was cooking</span>, I was reading.</li>
+                                <li>• when引导的从句可用于各种时态，表示时间点或时间段</li>
+                                <li class="italic"><span class="subordinator">When</span> <span class="adverbial-clause">I arrived</span>, she was cooking.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">2. so...that与such...that的区别</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• so + 形容词/副词 + that</li>
+                                <li class="italic">He ran <span class="subordinator">so</span> fast <span class="subordinator">that</span> <span class="adverbial-clause">no one could catch him</span>.</li>
+                                <li>• such + a/an + 形容词 + 单数可数名词 + that</li>
+                                <li class="italic">It was <span class="subordinator">such</span> a difficult problem <span class="subordinator">that</span> <span class="adverbial-clause">I couldn't solve it</span>.</li>
+                                <li>• such + 形容词 + 不可数名词/复数名词 + that</li>
+                                <li class="italic">They are <span class="subordinator">such</span> kind people <span class="subordinator">that</span> <span class="adverbial-clause">everyone likes them</span>.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-light rounded-lg">
+                            <h5 class="font-medium text-gray-800 mb-2">3. as if/though的虚拟语气</h5>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li>• 表示与现在事实相反：从句用一般过去时（be动词用were）</li>
+                                <li class="italic">He acts <span class="subordinator">as if</span> <span class="adverbial-clause">he were a king</span>.</li>
+                                <li>• 表示与过去事实相反：从句用过去完成时</li>
+                                <li class="italic">She talked <span class="subordinator">as though</span> <span class="adverbial-clause">she had known him for years</span>.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 状语从句练习 -->
+        <section id="exercises" class="mb-10">
+            <h3 class="text-2xl font-bold mb-8 text-gray-800 flex items-center">
+                <i class="fa fa-pencil text-primary mr-3"></i>状语从句练习题（共20题）
+            </h3>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 题1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">1. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">I will go to the park ______ it doesn't rain tomorrow.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans1">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans1" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：if</p>
+                        <p class="text-gray-600">解析：这是一个条件状语从句，表示"如果明天不下雨"，应使用if引导。注意遵循"主将从现"规则，从句用一般现在时表示将来。</p>
+                    </div>
+                </div>
+                
+                <!-- 题2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">2. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">She didn't attend the meeting ______ she was ill.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans2">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans2" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：because</p>
+                        <p class="text-gray-600">解析：这是一个原因状语从句，表示"因为她生病了"，应使用because引导。because强调直接原因，语气较强。</p>
+                    </div>
+                </div>
+                
+                <!-- 题3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">3. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He was reading ______ his wife was cooking.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans3">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans3" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：while</p>
+                        <p class="text-gray-600">解析：这是一个时间状语从句，表示两个同时进行的持续性动作，应使用while引导。while常与进行时态连用。</p>
+                    </div>
+                </div>
+                
+                <!-- 题4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">4. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">______ he is rich, he lives a simple life.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans4">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans4" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Although 或 Though</p>
+                        <p class="text-gray-600">解析：这是一个让步状语从句，表示"虽然他很富有"，应使用although或though引导。注意不能与but连用。</p>
+                    </div>
+                </div>
+                
+                <!-- 题5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">5. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. I will call you when I will arrive. <br> B. I will call you when I arrive.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans5">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans5" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：时间状语从句中应遵循"主将从现"规则，从句用一般现在时表示将来，不能用will。选项A错误地在从句中使用了will。</p>
+                    </div>
+                </div>
+                
+                <!-- 题6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">6. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. Because he was tired, so he went to bed early. <br> B. Because he was tired, he went to bed early.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans6">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans6" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：because和so都是连词，不能在同一个句子中同时使用。选项A同时使用了because和so，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">7. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He speaks ______ he knows everything.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans7">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans7" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：as if 或 as though</p>
+                        <p class="text-gray-600">解析：这是一个方式状语从句，表示"好像他什么都知道"，应使用as if或as though引导。这种表达通常含有虚拟语气的意味。</p>
+                    </div>
+                </div>
+                
+                <!-- 题8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">8. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">She is ______ a kind girl ______ everyone likes her.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans8">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans8" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：such...that</p>
+                        <p class="text-gray-600">解析：这是一个结果状语从句，修饰可数名词girl，应使用"such...that"结构。句意为"她是一个如此善良的女孩，以至于每个人都喜欢她。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题9 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">9. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He studies hard ______ he can pass the exam.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans9">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans9" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：so that 或 in order that</p>
+                        <p class="text-gray-600">解析：这是一个目的状语从句，表示"为了能通过考试"，应使用so that或in order that引导。目的状语从句中常含有情态动词can, may等。</p>
+                    </div>
+                </div>
+                
+                <!-- 题10 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">10. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">______ you work harder, you will not succeed.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans10">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans10" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Unless</p>
+                        <p class="text-gray-600">解析：这是一个条件状语从句，unless表示"除非"，相当于"if...not"。句意为"除非你更努力工作，否则你不会成功。"相当于"If you do not work harder, you will not succeed."</p>
+                    </div>
+                </div>
+                
+                <!-- 题11 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">11. 选择正确的时态</h4>
+                        <p class="italic text-gray-700 mb-4">I ______ (will go / go) to the party if I ______ (will have / have) time.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans11">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans11" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：will go; have</p>
+                        <p class="text-gray-600">解析：条件状语从句遵循"主将从现"规则，主句用一般将来时(will go)，从句用一般现在时(have)表示将来。句意为"如果我有时间，我会去参加聚会。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题12 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">12. 选择正确的句子</h4>
+                        <p class="italic text-gray-700 mb-4">A. Though he is young, but he is very experienced. <br> B. Though he is young, he is very experienced.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans12">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans12" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：B</p>
+                        <p class="text-gray-600">解析：though和but都是连词，不能在同一个句子中同时使用。选项A同时使用了though和but，是错误的。</p>
+                    </div>
+                </div>
+                
+                <!-- 题13 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">13. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">______ you are free, please come to see me.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans13">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans13" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：When</p>
+                        <p class="text-gray-600">解析：这是一个时间状语从句，表示"当你有空的时候"，应使用when引导。when可以表示时间点或时间段，适用范围较广。</p>
+                    </div>
+                </div>
+                
+                <!-- 题14 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">14. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">He is ______ tall ______ he can touch the ceiling.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans14">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans14" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：so...that</p>
+                        <p class="text-gray-600">解析：这是一个结果状语从句，修饰形容词tall，应使用"so...that"结构。句意为"他是如此之高，以至于能碰到天花板。"</p>
+                    </div>
+                </div>
+                
+                <!-- 题15 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">15. 用合适的连词填空</h4>
+                        <p class="italic text-gray-700 mb-4">______ you go, I will follow you.</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans15">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans15" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Wherever</p>
+                        <p class="text-gray-600">解析：这是一个地点状语从句，表示"无论你去哪里"，应使用wherever引导。wherever表示强调，相当于"no matter where"。</p>
+                    </div>
+                </div>
+                
+                <!-- 题16 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">16. 翻译句子（使用时间状语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">我到达北京时会给你打电话。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans16">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans16" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：I will call you when I arrive in Beijing.</p>
+                        <p class="text-gray-600">解析：使用when引导时间状语从句，遵循"主将从现"规则，主句用一般将来时，从句用一般现在时表示将来。</p>
+                    </div>
+                </div>
+                
+                <!-- 题17 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">17. 翻译句子（使用条件状语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">如果你努力学习，你就会通过考试。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans17">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans17" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：If you study hard, you will pass the exam.</p>
+                        <p class="text-gray-600">解析：使用if引导条件状语从句，遵循"主将从现"规则，主句用一般将来时，从句用一般现在时表示将来。</p>
+                    </div>
+                </div>
+                
+                <!-- 题18 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">18. 翻译句子（使用让步状语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">虽然他年纪大了，但他仍然努力工作。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans18">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans18" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：Although he is old, he still works hard.</p>
+                        <p class="text-gray-600">解析：使用although引导让步状语从句，注意不能与but连用。前后句之间存在转折关系。</p>
+                    </div>
+                </div>
+                
+                <!-- 题19 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">19. 翻译句子（使用结果状语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">天气如此之冷，以至于我们呆在家里。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans19">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans19" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：It was so cold that we stayed at home.</p>
+                        <p class="text-gray-600">解析：使用"so...that"结构引导结果状语从句，so修饰形容词cold，表示"如此之冷，以至于..."。</p>
+                    </div>
+                </div>
+                
+                <!-- 题20 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
+                    <div class="p-5">
+                        <h4 class="font-semibold mb-3">20. 翻译句子（使用目的状语从句）</h4>
+                        <p class="italic text-gray-700 mb-4">他努力工作是为了能养活家人。</p>
+                        <button class="show-answer text-primary hover:text-primary/80 flex items-center text-sm" data-target="ans20">
+                            <span>查看答案</span>
+                            <i class="fa fa-angle-down ml-1 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    <div id="ans20" class="hidden bg-light p-4 border-t border-gray-100 text-sm">
+                        <p class="font-medium mb-1">答案：He works hard so that he can support his family.</p>
+                        <p class="text-gray-600">解析：使用so that引导目的状语从句，表示"为了能..."，从句中常用情态动词can。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fa fa-arrows-h text-primary text-xl"></i>
+                        <span class="font-bold text-lg">英语状语从句指南</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">全面掌握状语从句的类型、连词与用法规则</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-arrow-up"></i> 返回顶部
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fa fa-info-circle"></i> 关于我们
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                &copy; 2025 英语语法学习资源 | 版权所有
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 答案显示/隐藏功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.show-answer');
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const answerElement = document.getElementById(targetId);
+                    const icon = this.querySelector('i');
+                    
+                    // 切换答案显示状态
+                    answerElement.classList.toggle('hidden');
+                    
+                    // 旋转图标
+                    if (answerElement.classList.contains('hidden')) {
+                        icon.style.transform = 'rotate(0deg)';
+                        this.querySelector('span').textContent = '查看答案';
+                    } else {
+                        icon.style.transform = 'rotate(180deg)';
+                        this.querySelector('span').textContent = '收起答案';
+                    }
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 返回顶部按钮功能
+            document.querySelector('a[href="#"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
